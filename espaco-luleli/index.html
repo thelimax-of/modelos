@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="modelo" content="sob-medida">
+<title>Espaço LuLeLi · Chácara com buffet completo em Tupã/SP</title>
+<meta name="description" content="Espaço LuLeLi: chácara para eventos com buffet completo em Tupã/SP. Área verde, piscina, espaço kids, doces e cascata de chocolate. Chame no WhatsApp.">
+<meta name="theme-color" content="#12201a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,400;1,9..144,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --noite:#12201a; --noite2:#1b2e24; --folha:#2f5a3f; --luz:#f6c768; --luz2:#ffe2a3;
+    --rosa:#e8789a; --rosa-esc:#b9466b; --creme:#fbf6ee; --tinta:#1d211e; --cinza:#5d655f;
+    --wa:#1fa855; --wa-esc:#168a45;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Figtree,system-ui,sans-serif;color:var(--tinta);background:var(--creme);line-height:1.55;font-size:17px}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--luz);outline-offset:3px;border-radius:4px}
+  h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.08;margin:0}
+  .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+  svg.i{width:1.25em;height:1.25em;fill:currentColor;flex:none}
+
+  /* faixa de modelo */
+  .demo{background:var(--rosa-esc);color:#fff;text-align:center;font-size:13.5px;padding:7px 14px;font-weight:500}
+
+  /* topo */
+  header{position:absolute;left:0;right:0;z-index:20}
+  .topo{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0}
+  .marca{text-decoration:none;color:#fff;display:flex;flex-direction:column;line-height:1}
+  .marca small{font-size:12px;letter-spacing:.18em;font-weight:600;color:var(--luz2);margin-bottom:4px}
+  .marca b{font-family:Fraunces,serif;font-size:30px;font-weight:700;font-style:italic}
+  .marca b span{color:var(--luz)}
+  nav{display:flex;gap:22px;align-items:center}
+  nav a.l{color:#fff;text-decoration:none;font-weight:500;font-size:15.5px;opacity:.9}
+  nav a.l:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+  .btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:16px;padding:14px 22px;border-radius:10px;transition:transform .15s ease,background .15s ease}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-wa{background:var(--wa);color:#fff}
+  .btn-wa:hover{background:var(--wa-esc)}
+  .btn-sm{padding:10px 16px;font-size:15px}
+  .btn-cl{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55)}
+  .btn-cl:hover{border-color:#fff}
+
+  /* hero */
+  .hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--noite)}
+  .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,18,14,.72) 0%,rgba(10,18,14,.15) 34%,rgba(10,18,14,.35) 50%,rgba(10,18,14,.9) 100%)}
+  .varal{position:absolute;left:0;right:0;top:82px;height:92px;z-index:2;pointer-events:none}
+  .varal svg{width:100%;height:100%}
+  .lamp ellipse{filter:drop-shadow(0 0 5px #ffd27a) drop-shadow(0 0 12px rgba(255,200,110,.7))}
+  .hero .wrap{text-shadow:0 1px 14px rgba(0,0,0,.55)}
+  .lamp{animation:pisca 3.2s ease-in-out infinite}
+  @keyframes pisca{0%,100%{opacity:1}50%{opacity:.45}}
+  .hero .wrap{position:relative;z-index:3;padding:0 0 64px}
+  .kicker{display:inline-flex;align-items:center;gap:10px;font-weight:600;color:var(--luz2);font-size:15px;margin-bottom:16px}
+  .kicker::before{content:"";width:34px;height:2px;background:var(--luz)}
+  .hero h1{font-size:clamp(42px,6.2vw,80px);max-width:12ch;letter-spacing:-.01em}
+  .hero h1 em{font-weight:400;color:var(--luz)}
+  .hero p.sub{font-size:clamp(17px,1.6vw,20px);max-width:46ch;margin:18px 0 28px;color:#eef1ec}
+  .acoes{display:flex;flex-wrap:wrap;gap:12px}
+  .provas{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:30px;font-size:15px;color:#e9ece7}
+  .provas span{display:flex;align-items:center;gap:8px}
+  .provas b{color:var(--luz);font-size:18px}
+
+  /* seções */
+  section{padding:92px 0}
+  .tit{max-width:640px;margin-bottom:40px}
+  .tit .k{color:var(--rosa-esc);font-weight:700;font-size:15px;margin-bottom:10px;display:block}
+  .tit h2{font-size:clamp(34px,4.4vw,54px)}
+  .tit h2 em{font-weight:400;color:var(--folha)}
+  .tit p{color:var(--cinza);margin:14px 0 0;font-size:18px}
+  .nota{font-size:13.5px;color:var(--cinza);font-style:italic;margin-top:18px}
+
+  /* chácara: mosaico */
+  .mosaico{display:grid;grid-template-columns:1.5fr 1fr;grid-template-rows:280px 280px;gap:14px}
+  .mosaico figure{margin:0;position:relative;border-radius:14px;overflow:hidden;background:#ddd}
+  .mosaico figure:first-child{grid-row:span 2}
+  .mosaico img{width:100%;height:100%;object-fit:cover}
+  .mosaico figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 20px 18px;background:linear-gradient(transparent,rgba(8,16,12,.82));color:#fff}
+  .mosaico figcaption b{font-family:Fraunces,serif;font-size:26px;display:block}
+  .mosaico figcaption span{font-size:15px;opacity:.92}
+
+  /* cozinha (destaques do Instagram) */
+  .cozinha{background:var(--noite);color:#fff;position:relative}
+  .cozinha .tit .k{color:var(--rosa)}
+  .cozinha .tit h2 em{color:var(--luz)}
+  .cozinha .tit p,.cozinha .nota{color:#c9d2cc}
+  .grade{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .card{background:var(--noite2);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .card img{aspect-ratio:4/3.4;width:100%;object-fit:cover}
+  .card .c{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .card h3{font-size:24px}
+  .card p{margin:0;color:#c9d2cc;font-size:15.5px;flex:1}
+  .card a{margin-top:8px;display:inline-flex;align-items:center;gap:8px;color:var(--luz2);font-weight:700;text-decoration:none;font-size:15px}
+  .card a:hover{text-decoration:underline;text-underline-offset:4px}
+  .card a svg{fill:var(--wa);width:20px;height:20px}
+  .selo-ig{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--luz2);margin-top:12px}
+  .selo-ig svg{width:16px;height:16px;fill:currentColor}
+
+  /* tipos de festa */
+  .festas{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .lista{list-style:none;margin:0;padding:0;border-top:1px solid #dcd5c8}
+  .lista li{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;border-bottom:1px solid #dcd5c8}
+  .lista li b{font-family:Fraunces,serif;font-size:clamp(22px,2.4vw,30px);font-weight:500}
+  .lista li a{color:var(--wa-esc);font-weight:700;text-decoration:none;font-size:15px;display:inline-flex;gap:6px;align-items:center;white-space:nowrap}
+  .lista li a svg{width:18px;height:18px;fill:var(--wa)}
+  .festas .foto{border-radius:14px;overflow:hidden;aspect-ratio:4/5}
+  .festas .foto img{width:100%;height:100%;object-fit:cover}
+
+  /* passos */
+  .passos{background:#f2ebdf}
+  .ps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;counter-reset:p}
+  .ps div{border-left:3px solid var(--luz);padding:4px 0 4px 20px}
+  .ps div::before{counter-increment:p;content:counter(p);font-family:Fraunces,serif;font-style:italic;font-size:44px;color:var(--rosa-esc);display:block;line-height:1;margin-bottom:8px}
+  .ps h3{font-size:24px;margin-bottom:6px}
+  .ps p{margin:0;color:var(--cinza)}
+
+  /* faixa instagram */
+  .insta{position:relative;color:#fff;padding:120px 0;overflow:hidden}
+  .insta>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .insta::after{content:"";position:absolute;inset:0;background:rgba(10,18,14,.62)}
+  .insta .wrap{position:relative;z-index:2;text-align:center}
+  .insta .num{font-family:Fraunces,serif;font-size:clamp(64px,10vw,130px);color:var(--luz);line-height:1;font-weight:700}
+  .insta p{font-size:20px;margin:8px auto 26px;max-width:36ch}
+
+  /* local */
+  .local{display:grid;grid-template-columns:1fr 1.3fr;gap:40px;align-items:stretch}
+  .local iframe{width:100%;height:100%;min-height:340px;border:0;border-radius:14px}
+  .info dl{margin:0 0 24px}
+  .info dt{font-weight:700;color:var(--rosa-esc);font-size:14px;margin-top:18px}
+  .info dd{margin:4px 0 0;font-size:18px}
+  .info .acoes .btn-cl{color:var(--tinta);border-color:#b9b2a5}
+
+  /* fechamento */
+  .fim{background:var(--noite);color:#fff;text-align:center;padding:96px 0 84px;position:relative;overflow:hidden}
+  .fim .varal{position:absolute;top:0;height:90px}
+  .fim h2{font-size:clamp(36px,5vw,64px);margin:30px 0 14px}
+  .fim h2 em{font-weight:400;color:var(--luz)}
+  .fim p{color:#c9d2cc;margin:0 0 28px;font-size:18px}
+  footer{background:#0b140f;color:#9aa69e;font-size:14px;padding:26px 0 90px}
+  footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+  .flutuante{position:fixed;right:18px;bottom:18px;z-index:50;width:62px;height:62px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px -6px rgba(0,0,0,.5);transition:transform .15s ease}
+  .flutuante:hover{transform:scale(1.07)}
+  .flutuante svg{width:33px;height:33px;fill:#fff}
+
+  @media (max-width:980px){
+    nav a.l{display:none}
+    .grade{grid-template-columns:repeat(2,1fr)}
+    .festas,.local{grid-template-columns:1fr;gap:32px}
+    .festas .foto{aspect-ratio:16/10}
+  }
+  @media (max-width:640px){
+    body{font-size:16px}
+    section{padding:68px 0}
+    .marca b{font-size:25px}
+    .varal{top:70px;height:70px}
+    .hero{min-height:88vh}
+    .hero .wrap{padding-bottom:40px}
+    .hero h1{font-size:44px}
+    .mosaico{grid-template-columns:1fr 1fr;grid-template-rows:240px 170px}
+    .mosaico figure:first-child{grid-column:span 2;grid-row:auto}
+    .mosaico figcaption{padding:30px 12px 12px}
+    .mosaico figcaption b{font-size:20px}
+    .mosaico figure:not(:first-child) figcaption span{display:none}
+    .grade{gap:12px}
+    .card .c{padding:14px}
+    .card h3{font-size:20px}
+    .card p{font-size:14.5px}
+    .ps{grid-template-columns:1fr}
+    .lista li{flex-direction:column;align-items:flex-start;gap:4px}
+    .btn-topo span{display:none}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .lamp{animation:none}
+    .btn,.flutuante{transition:none}
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 32 32"><path d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.75A12.96 12.96 0 0 0 16.04 29C23.2 29 29 23.18 29 16S23.2 3 16.04 3Zm0 23.8c-1.95 0-3.86-.52-5.53-1.51l-.4-.24-3.96 1.04 1.06-3.86-.26-.4A10.76 10.76 0 0 1 5.23 16c0-5.96 4.85-10.8 10.81-10.8 5.95 0 10.78 4.84 10.78 10.8 0 5.96-4.83 10.8-10.78 10.8Zm5.92-8.08c-.32-.16-1.92-.95-2.22-1.06-.3-.11-.51-.16-.73.16-.21.32-.84 1.06-1.03 1.27-.19.22-.38.24-.7.08-.32-.16-1.37-.5-2.6-1.6-.96-.86-1.61-1.92-1.8-2.24-.19-.32-.02-.5.14-.66.15-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.57-.08-.16-.73-1.75-1-2.4-.26-.63-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.69 0 1.58 1.16 3.12 1.32 3.33.16.22 2.28 3.48 5.53 4.88.77.33 1.37.53 1.84.68.77.25 1.48.21 2.04.13.62-.09 1.92-.78 2.19-1.54.27-.76.27-1.41.19-1.54-.08-.14-.3-.22-.62-.38Z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2Zm0 4.6a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4Zm0 8.6a3.4 3.4 0 1 1 0-6.8 3.4 3.4 0 0 1 0 6.8Zm5.4-9.9a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4Z"/></symbol>
+  <symbol id="pino" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></symbol>
+</svg>
+
+<div class="demo">Modelo demonstrativo feito por Daniel para Espaço LuLeLi. Ainda não é o site oficial.</div>
+
+<header>
+  <div class="wrap topo">
+    <a class="marca" href="#inicio" aria-label="Espaço LuLeLi, início"><small>ESPAÇO</small><b>Lu<span>Le</span>Li</b></a>
+    <nav aria-label="Seções">
+      <a class="l" href="#chacara">A chácara</a>
+      <a class="l" href="#buffet">Buffet e doces</a>
+      <a class="l" href="#festas">Festas</a>
+      <a class="l" href="#local">Onde fica</a>
+      <a class="btn btn-wa btn-sm btn-topo" href="https://wa.me/5514996897627?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20datas%20no%20Espa%C3%A7o%20LuLeLi." target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#wa"/></svg><span>WhatsApp</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero" style="padding:0">
+    <img src="fotos/hero.jpg" alt="Festa à noite numa chácara, mesas sob árvores com varal de luzes" fetchpriority="high">
+    <div class="varal" aria-hidden="true"><svg class="garland" viewBox="0 0 1200 120" preserveAspectRatio="xMidYMin slice"></svg></div>
+    <div class="wrap">
+      <span class="kicker">Chácara com buffet completo · Tupã/SP</span>
+      <h1>Seu evento dos sonhos <em>começa aqui.</em></h1>
+      <p class="sub">Área verde, piscina, espaço kids e buffet próprio no mesmo lugar. Você chama os convidados; a gente cuida do resto.</p>
+      <div class="acoes">
+        <a class="btn btn-wa" href="https://wa.me/5514996897627?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20as%20datas%20dispon%C3%ADveis%20no%20Espa%C3%A7o%20LuLeLi." target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#wa"/></svg>Consultar datas no WhatsApp</a>
+        <a class="btn btn-cl" href="https://www.instagram.com/chacara.luleli/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#ig"/></svg>Ver festas no Instagram</a>
+      </div>
+      <div class="provas">
+        <span><b>1.987</b> seguidores no @chacara.luleli</span>
+        <span><b>Buffet</b> completo da casa</span>
+        <span><b>Doces</b> e cascata de chocolate</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="chacara">
+    <div class="wrap">
+      <div class="tit">
+        <span class="k">A chácara</span>
+        <h2>Espaço de sobra pra festa <em>e pra criançada.</em></h2>
+        <p>Gramado, sombra, piscina e um cantinho só das crianças. Os adultos curtem a festa sossegados e os pequenos não querem ir embora.</p>
+      </div>
+      <div class="mosaico">
+        <figure><img src="fotos/gramado.jpg" alt="Mesas com toalha branca montadas no gramado ao ar livre" loading="lazy"><figcaption><b>Área verde</b><span>Gramado amplo para montar a festa ao ar livre.</span></figcaption></figure>
+        <figure><img src="fotos/piscina.jpg" alt="Piscina com cadeiras ao lado do jardim" loading="lazy"><figcaption><b>Piscina</b><span>Pra refrescar nos dias de calor.</span></figcaption></figure>
+        <figure><img src="fotos/kids.jpg" alt="Área de brinquedos para crianças" loading="lazy"><figcaption><b>Espaço kids</b><span>Diversão garantida para os pequenos.</span></figcaption></figure>
+      </div>
+      <p class="nota">Fotos ilustrativas. No site final entram as fotos da própria chácara.</p>
+    </div>
+  </section>
+
+  <section class="cozinha" id="buffet">
+    <div class="wrap">
+      <div class="tit">
+        <span class="k">Buffet, doces e decoração</span>
+        <h2>Tudo feito pela casa, <em>pra adoçar a sua festa.</em></h2>
+        <p>Buffet próprio, doces, cascata de chocolate e decoração. Um só contato para resolver a festa inteira.</p>
+      </div>
+      <div class="grade">
+        <article class="card"><img src="fotos/buffet.jpg" alt="Bandeja de salgadinhos de festa" loading="lazy"><div class="c"><h3>Buffet</h3><p>Buffet completo servido na chácara, do salgado ao prato principal.</p><a href="https://wa.me/5514996897627?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20o%20buffet%20do%20Espa%C3%A7o%20LuLeLi." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Pedir cardápio</a></div></article>
+        <article class="card"><img src="fotos/cascata.jpg" alt="Cascata de chocolate em mesa de festa" loading="lazy" style="object-position:30% 50%"><div class="c"><h3>Cascata de chocolate</h3><p>A fonte de chocolate que vira o ponto de encontro da festa.</p><a href="https://wa.me/5514996897627?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20a%20cascata%20de%20chocolate." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Quero a cascata</a></div></article>
+        <article class="card"><img src="fotos/doces.jpg" alt="Bandeja com doces e morangos com chocolate" loading="lazy"><div class="c"><h3>Doces</h3><p>Doces de festa e morangos com chocolate feitos pela casa.</p><a href="https://wa.me/5514996897627?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20os%20doces." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Ver opções de doces</a></div></article>
+        <article class="card"><img src="fotos/decoracao.jpg" alt="Arranjo de flores em mesa de evento" loading="lazy"><div class="c"><h3>Decorações</h3><p>Mesa e ambiente decorados no tema que você escolher.</p><a href="https://wa.me/5514996897627?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20a%20decora%C3%A7%C3%A3o." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Falar sobre o tema</a></div></article>
+      </div>
+      <span class="selo-ig"><svg aria-hidden="true"><use href="#ig"/></svg>Buffet, Cascata, Doces e Decorações são os destaques do Instagram da casa.</span>
+      <p class="nota">Descrições de exemplo e fotos ilustrativas. No site final entram o cardápio e as fotos reais.</p>
+    </div>
+  </section>
+
+  <section id="festas">
+    <div class="wrap festas">
+      <div>
+        <div class="tit">
+          <span class="k">Para que festa?</span>
+          <h2>De aniversário a casamento, <em>cabe aqui.</em></h2>
+        </div>
+        <ul class="lista">
+          <li><b>Aniversário infantil</b><a href="https://wa.me/5514996897627?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20anivers%C3%A1rio%20infantil%20no%20Espa%C3%A7o%20LuLeLi." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Consultar</a></li>
+          <li><b>Casamento e noivado</b><a href="https://wa.me/5514996897627?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20casamento%20no%20Espa%C3%A7o%20LuLeLi." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Consultar</a></li>
+          <li><b>15 anos</b><a href="https://wa.me/5514996897627?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20festa%20de%2015%20anos%20no%20Espa%C3%A7o%20LuLeLi." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Consultar</a></li>
+          <li><b>Chá de bebê e revelação</b><a href="https://wa.me/5514996897627?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20ch%C3%A1%20de%20beb%C3%AA%20no%20Espa%C3%A7o%20LuLeLi." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Consultar</a></li>
+          <li><b>Confraternização</b><a href="https://wa.me/5514996897627?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20confraterniza%C3%A7%C3%A3o%20no%20Espa%C3%A7o%20LuLeLi." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>Consultar</a></li>
+        </ul>
+        <p class="nota">Texto de exemplo. No site final entram os tipos de evento que a chácara recebe.</p>
+      </div>
+      <div class="foto"><img src="fotos/mesa-gramado.jpg" alt="Mesa de doces montada no gramado entre árvores" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="passos">
+    <div class="wrap">
+      <div class="tit"><span class="k">Como fechar</span><h2>Três passos até <em>a sua data.</em></h2></div>
+      <div class="ps">
+        <div><h3>Chame no WhatsApp</h3><p>Conte o tipo de festa, a data e quantos convidados.</p></div>
+        <div><h3>Conheça a chácara</h3><p>Agende uma visita e veja o espaço de perto.</p></div>
+        <div><h3>Reserve a data</h3><p>Escolha buffet, doces e decoração e é só curtir.</p></div>
+      </div>
+      <p class="nota">Texto de exemplo. No site final entra o passo a passo da casa.</p>
+    </div>
+  </section>
+
+  <section class="insta">
+    <img src="fotos/luzes.jpg" alt="Espaço de festa com luzes, flores secas e aquecedor" loading="lazy">
+    <div class="wrap">
+      <div class="num">1.987</div>
+      <p>pessoas acompanham as festas da chácara no Instagram. Veja as mais recentes.</p>
+      <a class="btn btn-wa" style="background:#fff;color:var(--tinta)" href="https://www.instagram.com/chacara.luleli/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#ig"/></svg>@chacara.luleli</a>
+    </div>
+  </section>
+
+  <section id="local">
+    <div class="wrap local">
+      <div class="info">
+        <div class="tit" style="margin-bottom:10px"><span class="k">Onde fica</span><h2>Em Tupã, <em>pertinho de você.</em></h2></div>
+        <dl>
+          <dt>Endereço</dt><dd>Tupã/SP<br><small style="color:var(--cinza);font-style:italic">Endereço de exemplo. No site final entra o endereço da chácara.</small></dd>
+          <dt>WhatsApp</dt><dd>(14) 99689-7627</dd>
+          <dt>Instagram</dt><dd>@chacara.luleli</dd>
+        </dl>
+        <div class="acoes">
+          <a class="btn btn-wa" href="https://wa.me/5514996897627?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20visita%20%C3%A0%20ch%C3%A1cara." target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#wa"/></svg>Agendar visita</a>
+          <a class="btn btn-cl" href="https://www.google.com/maps/dir/?api=1&amp;destination=Tup%C3%A3%2C%20SP" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#pino"/></svg>Traçar rota</a>
+        </div>
+      </div>
+      <iframe title="Mapa: Tupã/SP" src="https://www.google.com/maps?q=Tup%C3%A3%20SP&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+  <section class="fim">
+    <div class="varal" aria-hidden="true"><svg class="garland" viewBox="0 0 1200 120" preserveAspectRatio="xMidYMin slice"></svg></div>
+    <div class="wrap">
+      <h2>Bora acender as luzes <em>da sua festa?</em></h2>
+      <p>Chame agora e veja as datas livres no Espaço LuLeLi.</p>
+      <a class="btn btn-wa" href="https://wa.me/5514996897627?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20as%20datas%20dispon%C3%ADveis%20no%20Espa%C3%A7o%20LuLeLi." target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#wa"/></svg>Chamar no WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Espaço LuLeLi · Chácara com buffet completo · Tupã/SP</span>
+    <span>Fotos ilustrativas: Unsplash. Modelo feito por Daniel.</span>
+  </div>
+</footer>
+
+<a class="flutuante" href="https://wa.me/5514996897627?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20fazer%20uma%20festa%20no%20Espa%C3%A7o%20LuLeLi." target="_blank" rel="noopener" aria-label="Falar com o Espaço LuLeLi no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+
+<script>
+  // Varal de luzes: fio caído em arcos com lâmpadas acesas
+  (function(){
+    var NS='http://www.w3.org/2000/svg';
+    document.querySelectorAll('svg.garland').forEach(function(svg){
+      var d='M-20 10', spans=[[-20,300],[300,620],[620,900],[900,1220]];
+      spans.forEach(function(s){ var mx=(s[0]+s[1])/2; d+=' Q'+mx+' 95 '+s[1]+' 10'; });
+      var p=document.createElementNS(NS,'path');
+      p.setAttribute('d',d); p.setAttribute('fill','none'); p.setAttribute('stroke','rgba(20,20,16,.85)'); p.setAttribute('stroke-width','2');
+      svg.appendChild(p);
+      var L=p.getTotalLength(), n=34;
+      for(var i=1;i<n;i++){
+        var pt=p.getPointAtLength(L*i/n);
+        var g=document.createElementNS(NS,'g'); g.setAttribute('class','lamp'); g.style.animationDelay=(i%5)*0.55+'s';
+        g.innerHTML='<circle cx="'+pt.x+'" cy="'+(pt.y+9)+'" r="13" fill="rgba(255,214,130,.16)"/>'+
+                    '<rect x="'+(pt.x-2.5)+'" y="'+(pt.y-1)+'" width="5" height="5" fill="#2a2a22"/>'+
+                    '<ellipse cx="'+pt.x+'" cy="'+(pt.y+9)+'" rx="5" ry="6.5" fill="'+(i%4===0?'#f7a3bb':'#ffe2a3')+'"/>';
+        svg.appendChild(g);
+      }
+    });
+  })();
+</script>
+</body>
+</html>
