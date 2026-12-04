@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="modelo" content="sob-medida">
+<title>Diverkids Locação de Brinquedos | São José do Rio Pardo - SP e região</title>
+<meta name="description" content="Diverkids: aluguel de Carretinha Playground, Escalada Radical, Cama Elástica e Tobogã Slide para festas em São José do Rio Pardo - SP e região. Nota 5,0 no Google com 112 avaliações. Peça seu orçamento no WhatsApp.">
+<meta property="og:title" content="Diverkids · Locação de brinquedos em São José do Rio Pardo - SP">
+<meta property="og:description" content="Nota 5,0 no Google com 112 avaliações. Carretinha Playground, Escalada Radical, Cama Elástica e Tobogã Slide. Orçamento rapidinho no WhatsApp.">
+<meta property="og:image" content="fotos/hero.jpg">
+<meta name="theme-color" content="#1765d8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* cores tiradas do mundo dos brinquedos da Diverkids: lona laranja, azul do inflável, amarelo do escorregador, asfalto da estrada */
+    --laranja:#ff6b1a;
+    --laranja-texto:#c2410c;
+    --azul:#1765d8;
+    --azul-esc:#0f3a82;
+    --amarelo:#ffc531;
+    --asfalto:#2a2d35;
+    --asfalto-2:#363a44;
+    --creme:#fff7ea;
+    --creme-2:#ffeed2;
+    --tinta:#1d2230;
+    --suave:#545b6b;
+    --placa:#0d6b3c;
+    --wa:#25d366;
+    --wa-btn:#168a42;
+    --raio:12px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"DM Sans",system-ui,sans-serif;color:var(--tinta);background:var(--creme);line-height:1.55;font-size:17px;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  h1,h2,h3{font-family:"Fredoka",system-ui,sans-serif;line-height:1.05;margin:0;font-weight:700;letter-spacing:-.01em}
+  .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+  :focus-visible{outline:3px solid var(--amarelo);outline-offset:3px;border-radius:6px}
+  .wa-ico{width:1.25em;height:1.25em;fill:currentColor;flex:none}
+
+  /* faixa do modelo */
+  .faixa{background:var(--tinta);color:#fff;font-size:13.5px;text-align:center;padding:8px 14px;line-height:1.35}
+
+  /* topo */
+  header{position:sticky;top:0;z-index:40;background:rgba(255,247,234,.94);backdrop-filter:blur(8px);border-bottom:1px solid rgba(29,34,48,.08)}
+  .topo{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 0}
+  .marca{display:flex;flex-direction:column;text-decoration:none;line-height:1}
+  .marca b{font-family:"Fredoka",sans-serif;font-size:30px;font-weight:700;letter-spacing:-.02em}
+  .marca b .d1{color:var(--laranja)}
+  .marca b .d2{color:var(--azul)}
+  .marca small{font-size:12.5px;color:var(--suave);margin-top:3px;letter-spacing:.01em}
+  .topo nav{display:flex;gap:22px;font-weight:500;font-size:15.5px}
+  .topo nav a{text-decoration:none;color:var(--tinta)}
+  .topo nav a:hover{color:var(--azul)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:700;text-decoration:none;border-radius:10px;padding:14px 20px;font-size:16.5px;line-height:1.1;border:0;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,background .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-wa{background:var(--wa-btn);color:#fff;box-shadow:0 4px 0 #0d5c2b}
+  .btn-wa:hover{box-shadow:0 6px 0 #0d5c2b}
+  .btn-sec{background:#fff;color:var(--tinta);box-shadow:0 4px 0 rgba(0,0,0,.18)}
+  .btn-peq{padding:10px 14px;font-size:15px}
+  @media (max-width:860px){.topo nav{display:none}}
+  @media (max-width:420px){.topo .btn-peq span{display:none}.marca b{font-size:27px}}
+
+  /* hero */
+  .hero{position:relative;min-height:min(calc(100svh - 110px),820px);min-height:min(calc(100vh - 110px),820px);display:flex;align-items:flex-start;overflow:hidden;color:#fff;isolation:isolate}
+  .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:38% 60%;z-index:-2}
+  .hero::before{content:"";position:absolute;inset:0;z-index:-1;
+    background:radial-gradient(130% 100% at 0% 10%,rgba(9,30,74,.88) 0%,rgba(9,30,74,.66) 42%,rgba(9,30,74,0) 74%)}
+  .hero-txt{padding:clamp(34px,6vw,72px) 0 40px;max-width:600px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:14.5px;background:var(--amarelo);color:var(--tinta);padding:6px 12px;border-radius:6px;margin-bottom:18px}
+  .hero h1{font-size:clamp(44px,6.6vw,82px);text-shadow:0 2px 18px rgba(0,0,0,.25)}
+  .hero h1 em{font-style:normal;color:var(--amarelo)}
+  .hero p.lead{font-size:clamp(17px,1.6vw,20px);max-width:500px;margin:18px 0 26px;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+  .hero .acoes{display:flex;flex-wrap:wrap;gap:12px}
+  .nota-hero{display:flex;align-items:center;gap:10px;margin-top:22px;font-weight:500;font-size:15.5px;text-shadow:0 1px 8px rgba(0,0,0,.45)}
+  .estrelas{color:var(--amarelo);letter-spacing:2px;font-size:18px}
+  @media (max-width:640px){
+    .hero{min-height:calc(100svh - 100px)}
+    .hero>img{object-position:30% 70%}
+    .hero::before{background:linear-gradient(180deg,rgba(9,30,74,.88) 0%,rgba(9,30,74,.62) 42%,rgba(9,30,74,0) 66%)}
+    .hero-txt{padding-top:28px}
+    .hero p.lead{margin:14px 0 20px}
+    .hero .acoes .btn-sec{display:none}
+  }
+
+  /* prova social */
+  .provas{background:var(--azul);color:#fff}
+  .provas ul{list-style:none;margin:0;padding:22px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .provas li{display:flex;flex-direction:column;gap:2px;padding-left:16px;border-left:3px solid var(--amarelo)}
+  .provas strong{font-family:"Fredoka",sans-serif;font-size:32px;line-height:1}
+  .provas span{font-size:14.5px;opacity:.92}
+  @media (max-width:860px){.provas ul{grid-template-columns:repeat(2,1fr)}}
+
+  section{padding:clamp(64px,8vw,104px) 0}
+  .tit{max-width:680px;margin-bottom:38px}
+  .tit .sobre{font-weight:700;color:var(--laranja-texto);font-size:15px;margin:0 0 10px}
+  .tit h2{font-size:clamp(34px,4.6vw,54px)}
+  .tit p{color:var(--suave);margin:14px 0 0;font-size:18px}
+  .aviso{font-size:13.5px;color:var(--suave);font-style:italic;margin-top:18px}
+
+  /* brinquedos */
+  .grade{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .card{background:#fff;border-radius:var(--raio);overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 rgba(0,0,0,.05),0 14px 30px -18px rgba(23,40,90,.35)}
+  .card figure{margin:0;aspect-ratio:4/5;overflow:hidden;position:relative}
+  .card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .card:hover figure img{transform:scale(1.04)}
+  .card .info{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .card h3{font-size:25px}
+  .card p{margin:0;color:var(--suave);font-size:15.5px;flex:1}
+  .card .lnk{display:inline-flex;align-items:center;gap:8px;margin-top:6px;font-weight:700;color:var(--wa-btn);text-decoration:none;font-size:15.5px}
+  .card .lnk:hover{text-decoration:underline}
+  .card:nth-child(1) h3{color:var(--laranja-texto)}
+  .card:nth-child(2) h3{color:var(--azul)}
+  .card:nth-child(3) h3{color:#7a3fd1}
+  .card:nth-child(4) h3{color:var(--placa)}
+  .infla{margin-top:26px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;background:var(--creme-2);border-radius:var(--raio);padding:18px 22px}
+  .infla p{margin:0;font-weight:500}
+  @media (max-width:1000px){.grade{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:520px){
+    .grade{gap:12px}
+    .card .info{padding:12px 12px 14px;gap:6px}
+    .card h3{font-size:20px}
+    .card p{font-size:14px}
+    .card .lnk{font-size:14px}
+  }
+
+  /* a estrada: elemento da marca */
+  .estrada{position:relative;background:var(--asfalto);color:#fff;padding:0;overflow:hidden}
+  .estrada .frase{padding:44px 0 26px;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px}
+  .estrada .frase h2{font-size:clamp(30px,4.2vw,50px);max-width:720px}
+  .estrada .frase h2 em{font-style:normal;color:var(--amarelo)}
+  .estrada .frase p{margin:0;opacity:.8;font-size:15px;max-width:320px}
+  .pista{position:relative;height:190px;border-top:4px solid #f4f1ea;border-bottom:4px solid #f4f1ea;background:var(--asfalto-2)}
+  .pista::before{content:"";position:absolute;left:0;right:0;top:24%;height:6px;margin-top:-3px;
+    background:repeating-linear-gradient(90deg,var(--amarelo) 0 46px,transparent 46px 86px)}
+  .veiculo{position:absolute;left:0;bottom:14px;width:330px;height:auto;will-change:transform;transform:translateX(3vw)}
+  .estrada .rodape{padding:14px 0 30px;font-size:14px;opacity:.75}
+  @media (max-width:640px){.pista{height:140px}.veiculo{width:240px;bottom:10px}}
+
+  /* como pedir: marcos de quilômetro */
+  .km{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:km}
+  .marco{background:#fff;border-radius:var(--raio);padding:24px 22px 24px;position:relative;box-shadow:0 14px 30px -20px rgba(23,40,90,.4)}
+  .marco .placa-km{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;width:66px;height:78px;border-radius:10px 10px 4px 4px;background:var(--placa);color:#fff;border:3px solid #fff;outline:2px solid var(--placa);font-family:"Fredoka",sans-serif;line-height:1;margin-bottom:16px}
+  .marco .placa-km small{font-size:13px;font-weight:600;opacity:.85}
+  .marco .placa-km b{font-size:32px}
+  .marco h3{font-size:25px;margin-bottom:6px}
+  .marco p{margin:0;color:var(--suave);font-size:15.5px}
+  .como-cta{margin-top:30px;display:flex;flex-wrap:wrap;align-items:center;gap:16px}
+  .como-cta p{margin:0;color:var(--suave);font-size:15px}
+  @media (max-width:760px){.km{grid-template-columns:1fr}.marco{display:grid;grid-template-columns:auto 1fr;column-gap:18px;align-items:center}.marco .placa-km{grid-row:span 2;margin:0}}
+
+  /* avaliações */
+  .aval{background:#fff}
+  .aval-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:stretch}
+  .nota-grande{background:var(--creme-2);border-radius:var(--raio);padding:34px 32px;display:flex;flex-direction:column;justify-content:center}
+  .nota-grande .num{font-family:"Fredoka",sans-serif;font-size:clamp(84px,11vw,132px);line-height:.9;color:var(--azul)}
+  .nota-grande .estrelas{font-size:28px;margin:6px 0 10px}
+  .nota-grande p{margin:0 0 20px;font-size:18px}
+  .lado{display:flex;flex-direction:column;gap:18px}
+  .insta{display:flex;align-items:center;gap:18px;background:var(--tinta);color:#fff;border-radius:var(--raio);padding:24px;text-decoration:none}
+  .insta svg{width:46px;height:46px;flex:none}
+  .insta b{font-family:"Fredoka",sans-serif;font-size:26px;display:block;line-height:1.1}
+  .insta span{opacity:.85;font-size:15px}
+  .insta:hover b{color:var(--amarelo)}
+  .depo{border:2px dashed #d9cdb6;border-radius:var(--raio);padding:22px;color:var(--suave);font-size:15.5px;flex:1}
+  .depo p{margin:0}
+  .depo p+p{margin-top:8px}
+  @media (max-width:860px){.aval-grid{grid-template-columns:1fr}}
+
+  /* fotos */
+  .galeria{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:repeat(2,minmax(180px,250px));gap:14px}
+  .galeria figure{margin:0;border-radius:var(--raio);overflow:hidden}
+  .galeria img{width:100%;height:100%;object-fit:cover}
+  .galeria .f1{grid-row:span 2}
+  .galeria .f4{grid-column:span 2}
+  @media (max-width:640px){.galeria{grid-template-columns:1fr 1fr;grid-template-rows:auto}.galeria .f1{grid-row:auto;grid-column:span 2;aspect-ratio:3/2}.galeria .f2,.galeria .f3{aspect-ratio:1}.galeria .f4{aspect-ratio:3/2}}
+
+  /* onde atende */
+  .onde{background:var(--creme-2)}
+  .onde-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:32px;align-items:center}
+  .placa-verde{background:var(--placa);color:#fff;border-radius:14px;padding:22px 26px;border:4px solid #fff;outline:3px solid var(--placa);max-width:440px;margin-bottom:26px;box-shadow:0 18px 30px -18px rgba(0,0,0,.5)}
+  .placa-verde .linha{display:flex;align-items:center;justify-content:space-between;gap:14px;font-family:"Fredoka",sans-serif;font-weight:600;font-size:clamp(22px,2.6vw,30px);line-height:1.1}
+  .placa-verde .linha+.linha{border-top:2px solid rgba(255,255,255,.5);margin-top:14px;padding-top:14px;font-size:clamp(19px,2.1vw,24px)}
+  .placa-verde svg{width:34px;height:34px;flex:none}
+  .onde p{font-size:17.5px;margin:0 0 22px}
+  .onde .acoes{display:flex;flex-wrap:wrap;gap:12px}
+  .mapa{border-radius:var(--raio);overflow:hidden;box-shadow:0 18px 34px -20px rgba(0,0,0,.45);background:#ddd;aspect-ratio:4/3}
+  .mapa iframe{width:100%;height:100%;border:0;display:block}
+  .atend{font-size:15px;color:var(--suave);margin-top:16px}
+  @media (max-width:860px){.onde-grid{grid-template-columns:1fr}}
+
+  /* chamada final */
+  .final{background:var(--laranja);color:#fff;text-align:center;padding:72px 0}
+  .final h2{font-size:clamp(36px,5vw,60px);max-width:820px;margin:0 auto}
+  .final p{font-size:18.5px;max-width:560px;margin:16px auto 28px}
+  .final .btn-wa{font-size:18px;padding:16px 24px}
+
+  footer{background:var(--tinta);color:#d6d9e0;padding:38px 0 96px;font-size:14.5px}
+  footer .cols{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px}
+  footer b{color:#fff;font-family:"Fredoka",sans-serif;font-size:22px;font-weight:600}
+  footer a{color:#fff}
+  footer p{margin:4px 0}
+  footer .cred{margin-top:24px;padding-top:16px;border-top:1px solid rgba(255,255,255,.12);opacity:.8}
+
+  /* botão flutuante */
+  .wa-flut{position:fixed;right:18px;bottom:18px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 10px 24px -6px rgba(0,0,0,.45);transition:transform .15s}
+  .wa-flut:hover{transform:scale(1.07)}
+  .wa-flut svg{width:34px;height:34px;fill:#fff}
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition:none!important;animation:none!important}
+    .veiculo{transform:none!important;left:50%;margin-left:-165px}
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 32 32"><path d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.75A12.96 12.96 0 0 0 16.04 29C23.2 29 29 23.18 29 16S23.2 3 16.04 3Zm0 23.8c-1.95 0-3.86-.52-5.53-1.51l-.4-.24-3.96 1.04 1.06-3.86-.26-.4A10.76 10.76 0 0 1 5.23 16c0-5.96 4.85-10.8 10.81-10.8 5.95 0 10.78 4.84 10.78 10.8 0 5.96-4.83 10.8-10.78 10.8Zm5.92-8.08c-.32-.16-1.92-.95-2.22-1.06-.3-.11-.51-.16-.73.16-.21.32-.84 1.06-1.03 1.27-.19.22-.38.24-.7.08-.32-.16-1.37-.5-2.6-1.6-.96-.86-1.61-1.92-1.8-2.24-.19-.32-.02-.5.14-.66.15-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.57-.08-.16-.73-1.75-1-2.4-.26-.63-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.69 0 1.58 1.16 3.12 1.32 3.33.16.22 2.28 3.48 5.53 4.88.77.33 1.37.53 1.84.68.77.25 1.48.21 2.04.13.62-.09 1.92-.78 2.19-1.54.27-.76.27-1.41.19-1.54-.08-.14-.3-.22-.62-.38Z"/></symbol>
+</svg>
+
+<div class="faixa">Modelo demonstrativo feito por Daniel para Diverkids Locação de Brinquedos. Ainda não é o site oficial.</div>
+
+<header>
+  <div class="wrap topo">
+    <a class="marca" href="#inicio" aria-label="Diverkids, início">
+      <b><span class="d1">Diver</span><span class="d2">kids</span></b>
+      <small>Locação de brinquedos</small>
+    </a>
+    <nav aria-label="Seções">
+      <a href="#brinquedos">Brinquedos</a>
+      <a href="#como">Como pedir</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#onde">Onde atendemos</a>
+    </nav>
+    <a class="btn btn-wa btn-peq" href="https://wa.me/5519993576108?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg><span>Orçamento</span></a>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero" aria-label="Apresentação" style="padding:0">
+    <img src="fotos/hero.jpg" alt="Crianças se divertindo em um tobogã inflável" fetchpriority="high">
+    <div class="wrap">
+      <div class="hero-txt">
+        <span class="eyebrow">São José do Rio Pardo - SP e região</span>
+        <h1>A diversão vai<br> <em>até a sua festa.</em></h1>
+        <p class="lead">Carretinha Playground, Escalada Radical, Cama Elástica e Tobogã Slide para aniversários e eventos. Você escolhe o brinquedo e quantas horas quer, e a Diverkids leva.</p>
+        <div class="acoes">
+          <a class="btn btn-wa" href="https://wa.me/5519993576108?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento no WhatsApp</a>
+          <a class="btn btn-sec" href="#brinquedos">Ver os brinquedos</a>
+        </div>
+        <div class="nota-hero"><span class="estrelas" aria-hidden="true">★★★★★</span><span>5,0 no Google · 112 avaliações</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="provas" aria-label="Números da Diverkids">
+    <ul class="wrap">
+      <li><strong>5,0</strong><span>nota no Google</span></li>
+      <li><strong>112</strong><span>avaliações de clientes</span></li>
+      <li><strong>2,4 mil</strong><span>seguidores no Instagram</span></li>
+      <li><strong>4</strong><span>brinquedos para a sua festa</span></li>
+    </ul>
+  </div>
+
+  <section id="brinquedos">
+    <div class="wrap">
+      <div class="tit">
+        <p class="sobre">Os brinquedos</p>
+        <h2>Escolha o queridinho da criançada</h2>
+        <p>Cada brinquedo tem o botão pra chamar direto no WhatsApp. É só tocar e perguntar pela sua data.</p>
+      </div>
+      <div class="grade">
+        <article class="card">
+          <figure><img src="fotos/carretinha.jpg" alt="Parquinho colorido com escorregadores" loading="lazy"></figure>
+          <div class="info">
+            <h3>Carretinha Playground</h3>
+            <p>Um parquinho completo sobre rodas, que chega na festa pronto pra brincar.</p>
+            <a class="lnk" href="https://wa.me/5519993576108?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20a%20Carretinha%20Playground." target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="fotos/escalada.jpg" alt="Crianças subindo em uma parede de escalada" loading="lazy"></figure>
+          <div class="info">
+            <h3>Escalada Radical</h3>
+            <p>Parede de escalada pra subir, desafiar os amigos e comemorar lá no alto.</p>
+            <a class="lnk" href="https://wa.me/5519993576108?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20a%20Escalada%20Radical." target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="fotos/cama-elastica.jpg" alt="Menina pulando em uma cama elástica no quintal" loading="lazy"></figure>
+          <div class="info">
+            <h3>Cama Elástica</h3>
+            <p>O pula-pula que nunca sai de moda e segura a criançada a festa inteira.</p>
+            <a class="lnk" href="https://wa.me/5519993576108?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20a%20Cama%20El%C3%A1stica." target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="fotos/toboga.jpg" alt="Crianças brincando em um tobogã inflável no quintal" loading="lazy"></figure>
+          <div class="info">
+            <h3>Tobogã Slide</h3>
+            <p>Subir, escorregar e voltar pra fila: o tobogã que vira atração da festa.</p>
+            <a class="lnk" href="https://wa.me/5519993576108?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20o%20Tobog%C3%A3%20Slide." target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a>
+          </div>
+        </article>
+      </div>
+      <div class="infla">
+        <p>Também tem brinquedo inflável. Pergunte quais estão livres na sua data.</p>
+        <a class="btn btn-wa btn-peq" href="https://wa.me/5519993576108?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20quais%20brinquedos%20infl%C3%A1veis%20voc%C3%AAs%20t%C3%AAm." target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>Ver infláveis</a>
+      </div>
+      <p class="aviso">Fotos ilustrativas e descrições de exemplo. No site final entram as fotos e os detalhes dos brinquedos da Diverkids.</p>
+    </div>
+  </section>
+
+  <section class="estrada" aria-label="A Diverkids leva os brinquedos até você">
+    <div class="wrap frase">
+      <h2>Levamos alegria e diversão para os pequenos <em>em São José do Rio Pardo e região.</em></h2>
+      <p>Diga a data e a cidade da festa. O brinquedo vai até você.</p>
+    </div>
+    <div class="pista" aria-hidden="true">
+      <svg class="veiculo" viewBox="0 0 330 112" xmlns="http://www.w3.org/2000/svg">
+        <!-- carretinha com parquinho -->
+        <rect x="20" y="20" width="8" height="54" fill="#1765d8"/>
+        <rect x="88" y="20" width="8" height="54" fill="#1765d8"/>
+        <path d="M14 22 L58 4 L102 22 Z" fill="#ff6b1a"/>
+        <rect x="28" y="44" width="60" height="6" fill="#ffc531"/>
+        <path d="M96 46 C120 50 128 70 150 72 L150 78 C124 76 116 58 96 54 Z" fill="#ffc531"/>
+        <rect x="36" y="22" width="44" height="20" rx="3" fill="#7a3fd1"/>
+        <rect x="6" y="72" width="152" height="16" rx="3" fill="#ff6b1a"/>
+        <rect x="6" y="72" width="152" height="5" fill="#e2520a"/>
+        <circle cx="48" cy="92" r="13" fill="#1d2230"/><circle cx="48" cy="92" r="5" fill="#c9ccd4"/>
+        <circle cx="118" cy="92" r="13" fill="#1d2230"/><circle cx="118" cy="92" r="5" fill="#c9ccd4"/>
+        <rect x="158" y="80" width="22" height="4" fill="#9aa0ad"/>
+        <!-- carro -->
+        <path d="M178 60 L238 60 L254 34 L296 34 Q304 34 308 44 L316 60 Q324 62 324 72 L324 86 L178 86 Z" fill="#1765d8"/>
+        <path d="M258 40 L292 40 Q298 40 300 46 L306 58 L250 58 Z" fill="#cfe6ff"/>
+        <rect x="178" y="60" width="66" height="6" fill="#0f3a82"/>
+        <text x="196" y="80" font-family="Fredoka, sans-serif" font-weight="700" font-size="14" fill="#fff">Diverkids</text>
+        <rect x="316" y="66" width="8" height="6" rx="2" fill="#ffc531"/>
+        <circle cx="210" cy="92" r="13" fill="#1d2230"/><circle cx="210" cy="92" r="5" fill="#c9ccd4"/>
+        <circle cx="292" cy="92" r="13" fill="#1d2230"/><circle cx="292" cy="92" r="5" fill="#c9ccd4"/>
+      </svg>
+    </div>
+    <p class="wrap rodape">Desenho ilustrativo.</p>
+  </section>
+
+  <section id="como">
+    <div class="wrap">
+      <div class="tit">
+        <p class="sobre">Como pedir</p>
+        <h2>Orçamento rapidinho em 3 respostas</h2>
+        <p>É o que a Diverkids pergunta no WhatsApp. Mande as três de uma vez e a resposta vem mais rápido.</p>
+      </div>
+      <div class="km">
+        <div class="marco">
+          <span class="placa-km" aria-hidden="true"><small>km</small><b>1</b></span>
+          <h3>Data e cidade</h3>
+          <p>Quando é a festa e em qual cidade da região ela vai acontecer.</p>
+        </div>
+        <div class="marco">
+          <span class="placa-km" aria-hidden="true"><small>km</small><b>2</b></span>
+          <h3>Brinquedo(s) desejado(s)</h3>
+          <p>Carretinha Playground, Escalada Radical, Cama Elástica, Tobogã Slide ou mais de um.</p>
+        </div>
+        <div class="marco">
+          <span class="placa-km" aria-hidden="true"><small>km</small><b>3</b></span>
+          <h3>Quantidade de horas</h3>
+          <p>Por quanto tempo você quer o brinquedo na festa.</p>
+        </div>
+      </div>
+      <div class="como-cta">
+        <a class="btn btn-wa" href="https://wa.me/5519993576108?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento.%0AData%20e%20cidade%3A%0ABrinquedo%28s%29%20desejado%28s%29%3A%0AQuantidade%20de%20horas%3A%20" target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>Mandar no WhatsApp</a>
+        <p>A mensagem já vai com as três perguntas. É só completar.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="aval" id="avaliacoes">
+    <div class="wrap">
+      <div class="tit">
+        <p class="sobre">Quem já alugou</p>
+        <h2>Nota máxima de quem fez festa com a Diverkids</h2>
+      </div>
+      <div class="aval-grid">
+        <div class="nota-grande">
+          <div class="num">5,0</div>
+          <div class="estrelas" aria-label="5 de 5 estrelas">★★★★★</div>
+          <p><strong>112 avaliações no Google.</strong> Todas as estrelas que dá pra dar.</p>
+          <div><a class="btn btn-sec" href="https://share.google/YiAGXznieynbIlbMN" target="_blank" rel="noopener">Ler as avaliações no Google</a></div>
+        </div>
+        <div class="lado">
+          <a class="insta" href="https://www.instagram.com/diverkids85/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="#fff" stroke="none"/></svg>
+            <div><b>@diverkids85</b><span>2,4 mil seguidores acompanham as festas no Instagram</span></div>
+          </a>
+          <div class="depo">
+            <p><strong>Texto de exemplo.</strong> No site final entram aqui depoimentos reais dos clientes, tirados das avaliações do Google, com o nome de quem escreveu.</p>
+            <p>Também dá pra colocar fotos das festas que a Diverkids já atendeu.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fotos">
+    <div class="wrap">
+      <div class="tit">
+        <p class="sobre">Festa boa é assim</p>
+        <h2>Criançada pulando, subindo e escorregando</h2>
+      </div>
+      <div class="galeria">
+        <figure class="f1"><img src="fotos/g1.jpg" alt="Brinquedo inflável montado em um gramado" loading="lazy"></figure>
+        <figure class="f2"><img src="fotos/g2.jpg" alt="Criança pulando em um castelo inflável" loading="lazy"></figure>
+        <figure class="f3"><img src="fotos/g3.jpg" alt="Menino subindo em uma rede de corda" loading="lazy"></figure>
+        <figure class="f4"><img src="fotos/g4.jpg" alt="Dois brinquedos infláveis em um quintal" loading="lazy"></figure>
+      </div>
+      <p class="aviso">Fotos ilustrativas. No site final entram fotos das festas da Diverkids.</p>
+    </div>
+  </section>
+
+  <section class="onde" id="onde">
+    <div class="wrap onde-grid">
+      <div>
+        <div class="tit" style="margin-bottom:24px">
+          <p class="sobre">Onde atendemos</p>
+          <h2>São José do Rio Pardo e região</h2>
+        </div>
+        <div class="placa-verde" aria-hidden="true">
+          <div class="linha"><span>São José do Rio Pardo</span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V5M5 11l7-7 7 7"/></svg></div>
+          <div class="linha"><span>Cidades da região</span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 5l7 7-7 7"/></svg></div>
+        </div>
+        <p>A festa é em outra cidade aqui perto? Mande a data e a cidade no WhatsApp que a Diverkids confirma se consegue levar o brinquedo.</p>
+        <div class="acoes">
+          <a class="btn btn-wa" href="https://wa.me/5519993576108?text=Ol%C3%A1%21%20Vim%20pelo%20site.%20Voc%C3%AAs%20atendem%20festa%20na%20cidade%20de%20" target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>Atende minha cidade?</a>
+          <a class="btn btn-sec" href="https://www.google.com/maps?q=S%C3%A3o%20Jos%C3%A9%20do%20Rio%20Pardo%20-%20SP" target="_blank" rel="noopener">Abrir no mapa</a>
+        </div>
+        <p class="atend">Atendimento e orçamentos pelo WhatsApp (19) 99357-6108.</p>
+      </div>
+      <div class="mapa">
+        <iframe title="Mapa de São José do Rio Pardo - SP" src="https://www.google.com/maps?q=S%C3%A3o%20Jos%C3%A9%20do%20Rio%20Pardo%20-%20SP&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <h2>Garanta o brinquedo pra sua data</h2>
+      <p>Fim de ano e férias são as datas mais disputadas. Chame agora e pergunte se o brinquedo está livre.</p>
+      <a class="btn btn-wa" href="https://wa.me/5519993576108?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20saber%20se%20tem%20brinquedo%20livre%20na%20minha%20data." target="_blank" rel="noopener"><svg class="wa-ico" aria-hidden="true"><use href="#wa"/></svg>Chamar a Diverkids no WhatsApp</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <b>Diverkids Locação de Brinquedos</b>
+        <p>Carretinha Playground, Escalada Radical, Cama Elástica e Tobogã Slide.</p>
+        <p>São José do Rio Pardo - SP e região</p>
+      </div>
+      <div>
+        <p>WhatsApp: <a href="https://wa.me/5519993576108?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">(19) 99357-6108</a></p>
+        <p>Instagram: <a href="https://www.instagram.com/diverkids85/" target="_blank" rel="noopener">@diverkids85</a></p>
+      </div>
+    </div>
+    <p class="cred">Fotos ilustrativas: Unsplash. Modelo feito por Daniel.</p>
+  </div>
+</footer>
+
+<a class="wa-flut" href="https://wa.me/5519993576108?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Chamar a Diverkids no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+
+<script>
+  // carretinha andando pela estrada conforme a rolagem
+  (function(){
+    var reduz = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var pista = document.querySelector('.pista'), carro = document.querySelector('.veiculo');
+    if(!pista || !carro || reduz) return;
+    var pendente = false;
+    function move(){
+      pendente = false;
+      var r = pista.getBoundingClientRect(), vh = window.innerHeight;
+      var p = (vh - r.top) / (vh + r.height);
+      p = Math.max(0, Math.min(1, p));
+      var w = carro.getBoundingClientRect().width, largura = pista.clientWidth;
+      var pad = largura * 0.03; carro.style.transform = 'translateX(' + (pad + p * (largura - w - 2 * pad)) + 'px)';
+    }
+    function pede(){ if(!pendente){ pendente = true; requestAnimationFrame(move); } }
+    window.addEventListener('scroll', pede, {passive:true});
+    window.addEventListener('resize', pede);
+    move();
+  })();
+</script>
+</body>
+</html>
