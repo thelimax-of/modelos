@@ -1,0 +1,583 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="modelo" content="sob-medida">
+<title>Buffet New Balloon | Buffet infantil em Itu - SP</title>
+<meta name="description" content="Buffet New Balloon, buffet infantil na Vila Ianni, em Itu - SP. Kid Play de 2 andares com Looping e Tornado, mais de 40 opções no cardápio e nota 4,5 no Google com 224 avaliações. Orçamento pelo WhatsApp.">
+<meta property="og:title" content="Buffet New Balloon · Itu - SP">
+<meta property="og:description" content="Você sonha, e nós realizamos. Kid Play de 2 andares, Looping e Tornado. Orçamento pelo WhatsApp.">
+<meta property="og:image" content="logo.jpg">
+<meta name="theme-color" content="#5d2f7d">
+<link rel="icon" href="logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    /* cores tiradas do logo: B vermelho, A laranja, L amarelo, L verde, balões vermelho e azul, N roxo, cartola preta, cordinha cinza */
+    --vermelho:#e63b2e;
+    --laranja:#f28a1e;
+    --amarelo:#f7c31c;
+    --verde:#8cc63f;
+    --azul:#35a8dc;
+    --roxo:#5d2f7d;
+    --roxo-escuro:#3a1b50;
+    --cartola:#1d1b20;
+    --cordinha:#7a7680;
+    --papel:#fffaf3;
+    --tinta:#2a1d33;
+    --cinza:#655b6d;
+    --wa:#1fa855;
+    --wa-escuro:#178a45;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Nunito,system-ui,sans-serif;color:var(--tinta);background:var(--papel);line-height:1.55;font-size:17px}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  :focus-visible{outline:4px solid var(--azul);outline-offset:3px;border-radius:6px}
+  .wrap{width:min(1200px,100% - 40px);margin-inline:auto}
+  .ico{width:22px;height:22px;fill:currentColor;flex:none}
+
+  /* letras do logo, cada uma de uma cor */
+  .arco span{display:inline-block}
+  .arco span:nth-child(7n+1){color:var(--vermelho)}
+  .arco span:nth-child(7n+2){color:var(--laranja)}
+  .arco span:nth-child(7n+3){color:var(--amarelo)}
+  .arco span:nth-child(7n+4){color:var(--verde)}
+  .arco span:nth-child(7n+5){color:var(--vermelho)}
+  .arco span:nth-child(7n+6){color:var(--azul)}
+  .arco span:nth-child(7n+7){color:var(--roxo)}
+  .arco .esp{width:.25em}
+  .hero .arco span:nth-child(7n+7),.final .arco span:nth-child(7n+7){color:#c79af0}
+
+  .demo{background:var(--cartola);color:#fff;text-align:center;font-size:14px;padding:8px 14px;font-weight:600}
+
+  header{position:sticky;top:0;z-index:30;background:#fff;box-shadow:0 2px 0 rgba(93,47,125,.08)}
+  .topo{display:flex;align-items:center;gap:20px;min-height:76px}
+  .marca{display:block;width:172px;height:60px;overflow:hidden;flex:none}
+  .marca img{width:188px;max-width:none;margin:-69px 0 0 -8px}
+  nav{margin-left:auto}
+  nav ul{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+  nav a{text-decoration:none;font-weight:800;color:var(--roxo);padding:8px 12px;border-radius:10px;font-size:16px}
+  nav a:hover{background:#f4ecf8}
+
+  .btn{display:inline-flex;align-items:center;gap:10px;justify-content:center;text-decoration:none;font-weight:800;font-size:17px;line-height:1.2;
+    padding:15px 22px;border-radius:14px;border:0;transition:transform .15s, background .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-wa{background:var(--wa);color:#fff;box-shadow:0 6px 0 var(--wa-escuro)}
+  .btn-wa:hover{background:#22b65d}
+  .btn-wa:active{transform:translateY(4px);box-shadow:0 2px 0 var(--wa-escuro)}
+  .btn-claro{background:#fff;color:var(--roxo);box-shadow:0 6px 0 rgba(0,0,0,.18)}
+  .btn-roxo{background:var(--roxo);color:#fff;box-shadow:0 6px 0 var(--roxo-escuro)}
+  header .btn{padding:11px 16px;font-size:15px;box-shadow:0 4px 0 var(--wa-escuro)}
+
+  /* ===== HERO ===== */
+  .hero{position:relative;min-height:min(90vh,800px);display:flex;align-items:center;overflow:hidden;background:var(--roxo-escuro);color:#fff;isolation:isolate}
+  .hero .foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%;z-index:-2}
+  /* roxo do "N" do logo, só do lado do texto */
+  .hero .veu{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(58,27,80,.94) 0%,rgba(58,27,80,.84) 40%,rgba(58,27,80,.25) 70%,rgba(58,27,80,0) 100%)}
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);align-items:center;gap:30px;padding:64px 0 84px}
+  .chapeu{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:15px;color:#fff;margin:0 0 18px;background:rgba(255,255,255,.12);padding:7px 12px 7px 8px;border-radius:10px}
+  .chapeu svg{width:26px;height:22px}
+  .hero h1{margin:0;font-family:"Baloo 2",system-ui,sans-serif;font-weight:800;font-size:clamp(44px,6.6vw,88px);line-height:.95;letter-spacing:-.01em}
+  .hero h1 .arco{display:block;font-size:1.12em;margin-top:.04em;text-shadow:0 4px 0 rgba(0,0,0,.25)}
+  .hero .lead{font-size:clamp(17px,1.55vw,20px);max-width:560px;margin:22px 0 28px;color:#f3eaf8}
+  .acoes{display:flex;flex-wrap:wrap;gap:16px}
+  .provas{display:flex;flex-wrap:wrap;gap:12px;list-style:none;margin:34px 0 0;padding:0}
+  .provas li{background:#fff;color:var(--tinta);border-radius:14px;padding:10px 16px;font-size:14px;font-weight:700;line-height:1.2}
+  .provas b{display:block;font-family:"Baloo 2";font-weight:800;font-size:26px;line-height:1.1;color:var(--roxo)}
+  .provas .est{color:var(--amarelo);font-size:18px;letter-spacing:1px}
+
+  /* o elemento da casa: os dois balões do logo segurando o status */
+  .baloes{justify-self:center;display:flex;flex-direction:column;align-items:center;filter:drop-shadow(0 18px 24px rgba(0,0,0,.35))}
+  .baloes .par{width:220px;height:auto;animation:flutua 5s ease-in-out infinite}
+  .etiqueta{margin-top:-6px;background:#fff;color:var(--tinta);border-radius:14px;padding:12px 16px;text-align:center;min-width:210px;transform:rotate(-3deg);animation:balanca 5s ease-in-out infinite}
+  .etiqueta small{display:block;font-size:12px;font-weight:800;color:var(--cinza);letter-spacing:.03em}
+  .etiqueta strong{display:flex;align-items:center;justify-content:center;gap:8px;font-family:"Baloo 2";font-size:22px;line-height:1.2}
+  .etiqueta em{display:block;font-style:normal;font-size:14px;color:var(--cinza);font-weight:700}
+  .ponto{width:12px;height:12px;border-radius:50%;background:var(--cordinha);flex:none}
+  .aberto .ponto{background:var(--wa);box-shadow:0 0 0 4px rgba(31,168,85,.2)}
+  .aberto strong{color:var(--wa-escuro)}
+  .fechado .ponto{background:var(--vermelho)}
+  .fechado strong{color:var(--vermelho)}
+  @keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+  @keyframes balanca{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(2deg) translateY(-8px)}}
+
+  /* faixa de números com as cores do logo */
+  .numeros{background:#fff}
+  .numeros .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+  .num{padding:30px 16px 28px;text-align:center}
+  .num b{display:block;font-family:"Baloo 2";font-weight:800;font-size:clamp(44px,5vw,64px);line-height:1}
+  .num:nth-child(1) b{color:var(--vermelho)}
+  .num:nth-child(2) b{color:var(--laranja)}
+  .num:nth-child(3) b{color:var(--verde)}
+  .num:nth-child(4) b{color:var(--azul)}
+  .num p{margin:8px 0 0;font-weight:700;color:var(--cinza);font-size:16px;line-height:1.3}
+  .arcoiris{height:10px;background:linear-gradient(90deg,var(--vermelho) 0 14.28%,var(--laranja) 0 28.56%,var(--amarelo) 0 42.84%,var(--verde) 0 57.12%,var(--vermelho) 0 71.4%,var(--azul) 0 85.68%,var(--roxo) 0)}
+
+  section{padding:96px 0}
+  .titulo{max-width:760px;margin-bottom:44px}
+  .pre{display:inline-flex;align-items:center;gap:8px;font-weight:800;color:var(--vermelho);font-size:16px;margin-bottom:8px}
+  .pre svg{width:16px;height:22px}
+  h2{font-family:"Baloo 2";font-weight:800;font-size:clamp(36px,4.6vw,58px);line-height:1;margin:0;color:var(--roxo);letter-spacing:-.01em}
+  h2 em{font-style:normal;color:var(--vermelho)}
+  .titulo p{font-size:18px;color:var(--cinza);margin:14px 0 0}
+  .nota{font-size:14px;color:var(--cinza);margin-top:24px;font-style:italic}
+
+  /* KID PLAY: destaque */
+  .kid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;margin-bottom:72px}
+  .kid figure{margin:0;position:relative}
+  .kid figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:28px}
+  .andares{position:absolute;left:-14px;bottom:28px;background:var(--amarelo);color:var(--tinta);border-radius:16px;padding:12px 18px;font-family:"Baloo 2";font-weight:800;font-size:22px;line-height:1.05;box-shadow:0 8px 0 #d9a300}
+  .andares b{display:block;font-size:46px;color:var(--roxo)}
+  .kid h2 .arco{display:inline}
+  .kid p{color:var(--cinza);font-size:18px;margin:16px 0 0}
+  .kid ul{list-style:none;padding:0;margin:22px 0 28px;display:flex;flex-wrap:wrap;gap:8px}
+  .kid li{font-weight:800;font-size:15px;padding:6px 12px;border-radius:10px;background:#f4ecf8;color:var(--roxo)}
+
+  /* vitrine: 8 cartões, 4 por linha / 2 no celular */
+  .vitrine{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .item{display:flex;flex-direction:column;text-decoration:none;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 1px 0 rgba(42,29,51,.06),0 14px 30px -18px rgba(42,29,51,.35);transition:transform .2s}
+  .item:hover{transform:translateY(-4px)}
+  .item figure{margin:0;overflow:hidden}
+  .item img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .4s}
+  .item:hover img{transform:scale(1.05)}
+  .item .corpo{padding:16px 18px 18px;display:flex;flex-direction:column;gap:4px;flex:1}
+  .item h3{font-family:"Baloo 2";font-weight:800;font-size:24px;line-height:1.05;margin:0}
+  .item:nth-child(7n+1) h3{color:var(--vermelho)}
+  .item:nth-child(7n+2) h3{color:var(--laranja)}
+  .item:nth-child(7n+3) h3{color:#d9a300}
+  .item:nth-child(7n+4) h3{color:#5f9a1c}
+  .item:nth-child(7n+5) h3{color:var(--vermelho)}
+  .item:nth-child(7n+6) h3{color:#1f87b8}
+  .item:nth-child(7n+7) h3{color:var(--roxo)}
+  .item p{margin:0;color:var(--cinza);font-size:15px;line-height:1.4}
+  .chamar{margin-top:auto;padding-top:10px;display:inline-flex;align-items:center;gap:6px;font-weight:800;color:var(--wa-escuro);font-size:15px}
+  .chamar .ico{width:19px;height:19px}
+
+  /* CARDÁPIO: faixa roxa */
+  .roxo{background:var(--roxo);color:#fff}
+  .roxo h2{color:#fff}
+  .roxo h2 em{color:var(--amarelo)}
+  .roxo .pre{color:var(--amarelo)}
+  .cardapio{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center}
+  .cardapio .grande{font-family:"Baloo 2";font-weight:800;font-size:clamp(110px,14vw,190px);line-height:.85;color:var(--amarelo);display:block;margin-bottom:6px}
+  .cardapio p{font-size:18px;color:#efe4f5;margin:16px 0 28px;max-width:480px}
+  .cardapio .fotos{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .cardapio .fotos img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;border-radius:24px}
+  .cardapio .fotos img:last-child{margin-top:48px}
+  .roxo .nota{color:#d8c6e4}
+
+  /* GALERIA */
+  .galeria{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:230px;gap:14px}
+  .galeria figure{margin:0;border-radius:20px;overflow:hidden}
+  .galeria img{width:100%;height:100%;object-fit:cover}
+  .galeria .g1{grid-column:span 2;grid-row:span 2}
+  .galeria .g4{grid-column:span 2}
+
+  /* COMO FUNCIONA */
+  .passos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;list-style:none;padding:0;margin:0}
+  .passos li{background:#fff;border-radius:22px;padding:28px 26px;box-shadow:0 14px 30px -20px rgba(42,29,51,.35)}
+  .passos .n{display:grid;place-items:center;width:52px;height:60px;margin-bottom:12px}
+  .passos .n svg{width:46px;height:60px}
+  .passos h3{margin:0 0 6px;font-family:"Baloo 2";font-weight:800;font-size:25px;color:var(--roxo);line-height:1.1}
+  .passos p{margin:0;color:var(--cinza)}
+
+  /* PROVA SOCIAL */
+  .prova{display:grid;grid-template-columns:1.2fr 1fr;gap:24px}
+  .cartao{border-radius:28px;padding:36px;background:#fff;box-shadow:0 14px 30px -20px rgba(42,29,51,.35)}
+  .cartao.google{background:var(--amarelo)}
+  .cartao .grande{font-family:"Baloo 2";font-weight:800;font-size:clamp(84px,10vw,132px);line-height:.9;color:var(--roxo);display:block}
+  .cartao .estrelas{font-size:32px;color:var(--vermelho);letter-spacing:3px;display:block;margin:6px 0 4px}
+  .cartao h3{font-family:"Baloo 2";font-weight:800;font-size:30px;margin:6px 0 8px;color:var(--tinta);line-height:1.1}
+  .cartao p{margin:0 0 24px}
+  .cartao.ig .grande{color:var(--azul)}
+
+  /* ONDE + HORÁRIOS */
+  .onde{display:grid;grid-template-columns:1fr 1.1fr;gap:44px;align-items:start}
+  .status{display:inline-flex;align-items:center;gap:10px;background:#fff;border-radius:12px;padding:10px 14px;font-weight:800;margin:4px 0 18px}
+  .horas{width:100%;border-collapse:collapse;background:#fff;color:var(--tinta);border-radius:18px;overflow:hidden;font-size:16px}
+  .horas th,.horas td{padding:11px 16px;text-align:left;border-bottom:1px solid #f0e8f3}
+  .horas th{font-weight:800;color:var(--roxo);width:38%}
+  .horas tr:last-child th,.horas tr:last-child td{border-bottom:0}
+  .horas tr.hoje{background:#fff4cc}
+  .horas tr.hoje th::after{content:" · hoje";color:var(--vermelho);font-size:13px}
+  .onde dl{margin:26px 0 26px;display:grid;gap:14px}
+  .onde dt{font-weight:800;color:var(--vermelho);font-size:14px}
+  .onde dd{margin:2px 0 0;font-size:18px;font-weight:600}
+  .mapa iframe{width:100%;height:460px;border:0;border-radius:26px;display:block}
+  .mapa .acoes{margin-top:18px}
+
+  .final{background:var(--roxo-escuro);color:#fff;text-align:center;padding:96px 0;position:relative;overflow:hidden}
+  .final h2{color:#fff;font-size:clamp(38px,5.4vw,70px)}
+  .final h2 .arco{display:inline}
+  .final p{font-size:19px;margin:16px auto 30px;max-width:560px;color:#e8dcf0}
+  .final .acoes{justify-content:center}
+  .final .par{width:120px;margin:0 auto 18px;display:block}
+
+  footer{background:var(--cartola);color:#cfc8d6;font-size:15px;padding:30px 0 100px}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+  footer b{color:#fff}
+
+  .flutuante{position:fixed;right:18px;bottom:18px;z-index:50;width:64px;height:64px;border-radius:50%;background:var(--wa);display:grid;place-items:center;
+    box-shadow:0 10px 24px -6px rgba(0,0,0,.45);border:3px solid #fff}
+  .flutuante svg{width:34px;height:34px;fill:#fff}
+
+  @media (max-width:1040px){
+    nav{display:none}
+    header .btn{margin-left:auto}
+  }
+  @media (max-width:980px){
+    .hero .wrap{grid-template-columns:minmax(0,1fr) 200px}
+    .baloes .par{width:160px}
+    .etiqueta{min-width:0;width:200px}
+    .hero .veu{background:linear-gradient(90deg,rgba(58,27,80,.94) 0%,rgba(58,27,80,.86) 55%,rgba(58,27,80,.45) 100%)}
+    .numeros .wrap{grid-template-columns:repeat(2,1fr)}
+    .kid{grid-template-columns:1fr;gap:34px}
+    .vitrine{grid-template-columns:repeat(2,1fr)}
+    .cardapio{grid-template-columns:1fr;gap:36px}
+    .prova,.onde{grid-template-columns:1fr}
+    .galeria{grid-template-columns:repeat(2,1fr);grid-auto-rows:190px}
+  }
+  @media (max-width:760px){
+    .passos{grid-template-columns:1fr}
+  }
+  @media (max-width:640px){
+    body{font-size:16px}
+    section{padding:68px 0}
+    .marca{width:140px;height:54px}
+    .marca img{width:154px;margin:-57px 0 0 -7px}
+    header .btn span{display:none}
+    .hero{min-height:auto}
+    .hero .foto{object-position:62% 50%}
+    .hero .veu{background:linear-gradient(180deg,rgba(58,27,80,.35) 0%,rgba(58,27,80,.85) 34%,rgba(58,27,80,.95) 100%)}
+    .hero .wrap{grid-template-columns:1fr;padding:30px 0 56px;gap:0}
+    .baloes{order:-1;flex-direction:row;justify-self:start;gap:6px;margin-bottom:22px;filter:none}
+    .baloes .par{width:74px}
+    .etiqueta{width:auto;transform:none;animation:none;text-align:left;padding:10px 14px}
+    .etiqueta strong{justify-content:flex-start;font-size:19px}
+    .acoes .btn{width:100%}
+    .provas li{flex:1 1 40%}
+    .vitrine{gap:12px}
+    .item .corpo{padding:12px 12px 14px}
+    .item h3{font-size:20px}
+    .item p{font-size:14px}
+    .chamar{font-size:14px}
+    .andares{left:10px;bottom:14px;font-size:17px;padding:10px 14px}
+    .andares b{font-size:34px}
+    .cartao{padding:26px}
+    .mapa iframe{height:320px}
+    .galeria{grid-auto-rows:150px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{transition:none!important;animation:none!important}
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 32 32"><path d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.75A12.96 12.96 0 0 0 16.04 29C23.2 29 29 23.18 29 16S23.2 3 16.04 3Zm0 23.8c-1.95 0-3.86-.52-5.53-1.51l-.4-.24-3.96 1.04 1.06-3.86-.26-.4A10.76 10.76 0 0 1 5.23 16c0-5.96 4.85-10.8 10.81-10.8 5.95 0 10.78 4.84 10.78 10.8 0 5.96-4.83 10.8-10.78 10.8Zm5.92-8.08c-.32-.16-1.92-.95-2.22-1.06-.3-.11-.51-.16-.73.16-.21.32-.84 1.06-1.03 1.27-.19.22-.38.24-.7.08-.32-.16-1.37-.5-2.6-1.6-.96-.86-1.61-1.92-1.8-2.24-.19-.32-.02-.5.14-.66.15-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.57-.08-.16-.73-1.75-1-2.4-.26-.63-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.69 0 1.58 1.16 3.12 1.32 3.33.16.22 2.28 3.48 5.53 4.88.77.33 1.37.53 1.84.68.77.25 1.48.21 2.04.13.62-.09 1.92-.78 2.19-1.54.27-.76.27-1.41.19-1.54-.08-.14-.3-.22-.62-.38Z"/></symbol>
+  <!-- os dois balões do logo (vermelho e azul) com a cordinha enrolada -->
+  <symbol id="par" viewBox="0 0 220 300">
+    <path d="M78 152c-4 14 8 22 2 36s-14 18-6 32 18 14 14 30-10 22-4 34" fill="none" stroke="#c9c3cf" stroke-width="3" stroke-linecap="round"/>
+    <path d="M148 178c6 12-6 20 0 32s16 12 10 26-16 14-14 28 12 16 8 30" fill="none" stroke="#c9c3cf" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="80" cy="82" rx="62" ry="74" fill="#e63b2e"/>
+    <path d="M72 152l8 8 8-8z" fill="#b92a20"/>
+    <ellipse cx="56" cy="46" rx="14" ry="22" fill="#fff" opacity=".55" transform="rotate(-24 56 46)"/>
+    <ellipse cx="150" cy="122" rx="50" ry="58" fill="#35a8dc"/>
+    <path d="M142 176l7 7 7-7z" fill="#1f7fae"/>
+    <ellipse cx="132" cy="94" rx="11" ry="17" fill="#fff" opacity=".55" transform="rotate(-24 132 94)"/>
+  </symbol>
+  <symbol id="balao" viewBox="0 0 16 22"><ellipse cx="8" cy="8" rx="7" ry="8" fill="currentColor"/><path d="M6.5 16l1.5 1.6 1.5-1.6z" fill="currentColor"/><path d="M8 17.6c-1 1.5 1 2.4 0 4" stroke="currentColor" fill="none" stroke-width="1"/></symbol>
+  <symbol id="cartola" viewBox="0 0 26 22"><rect x="5" y="1" width="16" height="15" rx="2" fill="#1d1b20"/><rect x="5" y="11" width="16" height="3" fill="#e63b2e"/><ellipse cx="13" cy="17.5" rx="12.5" ry="3.5" fill="#1d1b20"/></symbol>
+</svg>
+
+<div class="demo">Modelo demonstrativo feito por Daniel para Buffet New Balloon. Ainda não é o site oficial.</div>
+
+<header>
+  <div class="wrap topo">
+    <a class="marca" href="#inicio" aria-label="Buffet New Balloon, início"><img src="logo.jpg" alt="Logo do Buffet New Balloon" width="188" height="188"></a>
+    <nav aria-label="Seções">
+      <ul>
+        <li><a href="#kidplay">Kid Play</a></li>
+        <li><a href="#cardapio">Cardápio</a></li>
+        <li><a href="#galeria">Fotos</a></li>
+        <li><a href="#avaliacoes">Avaliações</a></li>
+        <li><a href="#onde">Onde estamos</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-wa" href="https://wa.me/5511917355312?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20festa%20no%20Buffet%20New%20Balloon." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg><span>Pedir orçamento</span></a>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- HERO -->
+  <section class="hero" aria-label="Apresentação" style="padding:0">
+    <img class="foto" src="fotos/hero.jpg" alt="Escorregadores coloridos descendo até uma piscina de bolinhas" fetchpriority="high">
+    <div class="veu" aria-hidden="true"></div>
+    <div class="wrap">
+      <div>
+        <p class="chapeu"><svg aria-hidden="true"><use href="#cartola"/></svg>Buffet infantil na Vila Ianni · Itu - SP</p>
+        <h1>Você sonha, e nós <span class="arco"><span>r</span><span>e</span><span>a</span><span>l</span><span>i</span><span>z</span><span>a</span><span>m</span><span>o</span><span>s</span><span>!</span></span></h1>
+        <p class="lead">Kid Play de 2 andares com o Looping e o Tornado, cardápio com mais de 40 opções doces e salgadas e uma equipe de monitores cuidando da criançada enquanto a família curte a festa.</p>
+        <div class="acoes">
+          <a class="btn btn-wa" href="https://wa.me/5511917355312?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20se%20tem%20data%20livre%20para%20uma%20festa%20no%20Buffet%20New%20Balloon." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Ver data no WhatsApp</a>
+          <a class="btn btn-claro" href="#kidplay">Conhecer o Kid Play</a>
+        </div>
+        <ul class="provas">
+          <li><b>4,5 <span class="est" aria-hidden="true">★★★★★</span></b>224 avaliações no Google</li>
+          <li><b>5,6 mil</b>seguidores no Instagram</li>
+          <li><b>2 andares</b>de Kid Play</li>
+        </ul>
+      </div>
+      <div class="baloes">
+        <svg class="par" viewBox="0 0 220 300" aria-hidden="true"><use href="#par"/></svg>
+        <div class="etiqueta js-status" role="status">
+          <small>ATENDIMENTO NO WHATSAPP</small>
+          <strong><span class="ponto"></span><span class="js-status-txt">Horário de atendimento</span></strong>
+          <em class="js-status-sub">Seg 12h–21h · Ter a Sáb 10h–21h</em>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="arcoiris" aria-hidden="true"></div>
+  <!-- NÚMEROS -->
+  <div class="numeros" aria-label="Números do Buffet New Balloon">
+    <div class="wrap">
+      <div class="num"><b>4,5</b><p>nota no Google</p></div>
+      <div class="num"><b>224</b><p>avaliações de famílias</p></div>
+      <div class="num"><b>40+</b><p>opções doces e salgadas no cardápio</p></div>
+      <div class="num"><b>5,6 mil</b><p>seguidores no Instagram</p></div>
+    </div>
+  </div>
+
+  <!-- KID PLAY -->
+  <section id="kidplay">
+    <div class="wrap">
+      <div class="kid">
+        <figure>
+          <img src="fotos/kidplay.jpg" alt="Espaço de brincar coberto com escorregador, túnel e casinhas coloridas" loading="lazy">
+          <figcaption class="andares"><b>2</b>andares de<br>brincadeira</figcaption>
+        </figure>
+        <div>
+          <span class="pre"><svg aria-hidden="true" style="color:var(--vermelho)"><use href="#balao"/></svg>O QUERIDINHO DA CRIANÇADA</span>
+          <h2>Um <span class="arco"><span>K</span><span>i</span><span>d</span><span class="esp"> </span><span>P</span><span>l</span><span>a</span><span>y</span></span> de 2 andares</h2>
+          <p>É lá que a festa acontece: sobe, escorrega, escala e cai na piscina de bolinhas. E tem as duas atrações que todo mundo quer repetir, o <strong>Looping</strong> e o <strong>Tornado</strong>.</p>
+          <ul aria-label="No Kid Play">
+            <li>Looping</li><li>Tornado</li><li>Escorregador</li><li>Parede de escalada</li><li>Piscina de bolinhas</li><li>Campinho de futebol</li>
+          </ul>
+          <a class="btn btn-wa" href="https://wa.me/5511917355312?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20o%20Kid%20Play%20de%202%20andares." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Perguntar sobre o Kid Play</a>
+        </div>
+      </div>
+
+      <div class="titulo">
+        <span class="pre"><svg aria-hidden="true" style="color:var(--azul)"><use href="#balao"/></svg>TUDO QUE TEM NA FESTA</span>
+        <h2>Diversão <em>do começo ao parabéns</em></h2>
+        <p>Toque no que quer saber e chame no WhatsApp. A mensagem já vai pronta.</p>
+      </div>
+      <div class="vitrine">
+        <a class="item" href="https://wa.me/5511917355312?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20o%20Kid%20Play%20de%202%20andares." target="_blank" rel="noopener">
+          <figure><img src="fotos/kidplay.jpg" alt="Estrutura de brinquedo coberta com escorregador verde e túnel vermelho" loading="lazy"></figure>
+          <div class="corpo"><h3>Kid Play de 2 andares</h3><p>A estrutura grande, cheia de caminhos pra explorar.</p><span class="chamar"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Perguntar</span></div>
+        </a>
+        <a class="item" href="https://wa.me/5511917355312?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20o%20Looping." target="_blank" rel="noopener">
+          <figure><img src="fotos/looping.jpg" alt="Escorregador vermelho visto de baixo, contra o céu azul" loading="lazy"></figure>
+          <div class="corpo"><h3>Looping</h3><p>Uma das atrações que a criançada mais elogia.</p><span class="chamar"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Perguntar</span></div>
+        </a>
+        <a class="item" href="https://wa.me/5511917355312?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20o%20Tornado." target="_blank" rel="noopener">
+          <figure><img src="fotos/tornado.jpg" alt="Escorregador amarelo em espiral" loading="lazy"></figure>
+          <div class="corpo"><h3>Tornado</h3><p>Pra quem quer descer rodando e voltar correndo.</p><span class="chamar"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Perguntar</span></div>
+        </a>
+        <a class="item" href="https://wa.me/5511917355312?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20a%20parede%20de%20escalada." target="_blank" rel="noopener">
+          <figure><img src="fotos/escalada.jpg" alt="Menina pequena subindo numa parede de escalada colorida" loading="lazy"></figure>
+          <div class="corpo"><h3>Parede de escalada</h3><p>Desafio na medida dos pequenos aventureiros.</p><span class="chamar"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Perguntar</span></div>
+        </a>
+        <a class="item" href="https://wa.me/5511917355312?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20a%20piscina%20de%20bolinhas." target="_blank" rel="noopener">
+          <figure><img src="fotos/bolinhas.jpg" alt="Menino sentado no meio de uma piscina de bolinhas" loading="lazy"></figure>
+          <div class="corpo"><h3>Piscina de bolinhas</h3><p>O mergulho preferido, de todas as idades.</p><span class="chamar"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Perguntar</span></div>
+        </a>
+        <a class="item" href="https://wa.me/5511917355312?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20o%20campinho%20de%20futebol." target="_blank" rel="noopener">
+          <figure><img src="fotos/campinho.jpg" alt="Menina chutando uma bola de futebol verde" loading="lazy"></figure>
+          <div class="corpo"><h3>Campinho de futebol</h3><p>Pra turma que não larga a bola nem no aniversário.</p><span class="chamar"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Perguntar</span></div>
+        </a>
+        <a class="item" href="https://wa.me/5511917355312?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20os%20monitores%20e%20a%20recrea%C3%A7%C3%A3o." target="_blank" rel="noopener">
+          <figure><img src="fotos/recreacao.jpg" alt="Duas meninas sorrindo com chapéus de aniversário" loading="lazy"></figure>
+          <div class="corpo"><h3>Monitores e recreação</h3><p>Equipe de olho na criançada o tempo todo.</p><span class="chamar"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Perguntar</span></div>
+        </a>
+        <a class="item" href="https://wa.me/5511917355312?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20conhecer%20o%20card%C3%A1pio%20do%20buffet." target="_blank" rel="noopener">
+          <figure><img src="fotos/cardapio.jpg" alt="Docinhos de festa com confeitos coloridos em forminhas" loading="lazy"></figure>
+          <div class="corpo"><h3>Cardápio do buffet</h3><p>Mais de 40 opções doces e salgadas.</p><span class="chamar"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Perguntar</span></div>
+        </a>
+      </div>
+      <p class="nota">Fotos ilustrativas. No site final entram fotos reais do Kid Play, do Looping e do Tornado, direto do Instagram do buffet.</p>
+    </div>
+  </section>
+
+  <!-- CARDÁPIO -->
+  <section class="roxo" id="cardapio">
+    <div class="wrap cardapio">
+      <div>
+        <span class="pre"><svg aria-hidden="true" style="color:var(--amarelo)"><use href="#balao"/></svg>CARDÁPIO</span>
+        <span class="grande">40+</span>
+        <h2>opções <em>doces e salgadas</em></h2>
+        <p>Do salgadinho quentinho ao docinho da mesa do bolo, tem opção pra agradar a criançada e os adultos. Peça o cardápio completo pelo WhatsApp.</p>
+        <a class="btn btn-wa" href="https://wa.me/5511917355312?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20receber%20o%20card%C3%A1pio%20do%20Buffet%20New%20Balloon." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Receber o cardápio</a>
+        <p class="nota">Texto de exemplo. No site final entram os itens e pacotes reais do cardápio.</p>
+      </div>
+      <div class="fotos">
+        <img src="fotos/doces.jpg" alt="Brigadeiros de chocolate em forminhas" loading="lazy">
+        <img src="fotos/cardapio.jpg" alt="Docinhos com confeitos coloridos e coco ralado" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA -->
+  <section id="galeria">
+    <div class="wrap">
+      <div class="titulo">
+        <span class="pre"><svg aria-hidden="true" style="color:var(--verde)"><use href="#balao"/></svg>CLIMA DE FESTA</span>
+        <h2>Balão, cor e <em>criança feliz</em></h2>
+      </div>
+      <div class="galeria">
+        <figure class="g1"><img src="fotos/g-parabens.jpg" alt="Crianças com chapéu de festa em volta do bolo na hora do parabéns" loading="lazy"></figure>
+        <figure><img src="fotos/g-baloes.jpg" alt="Balões coloridos presos no teto" loading="lazy"></figure>
+        <figure><img src="fotos/g-ponte.jpg" alt="Criança sorrindo dentro de um brinquedo com rede" loading="lazy"></figure>
+        <figure class="g4"><img src="fotos/g-bolas.jpg" alt="Bolinhas coloridas de perto" loading="lazy"></figure>
+      </div>
+      <p class="nota">Fotos ilustrativas. No site final entram fotos reais das festas no Buffet New Balloon.</p>
+    </div>
+  </section>
+
+  <!-- COMO FUNCIONA -->
+  <section style="padding-top:0" id="como">
+    <div class="wrap">
+      <div class="titulo">
+        <span class="pre"><svg aria-hidden="true" style="color:var(--laranja)"><use href="#balao"/></svg>ORÇAMENTO SÓ PELO WHATSAPP</span>
+        <h2>Do sonho <em>à festa</em></h2>
+      </div>
+      <ol class="passos">
+        <li><span class="n"><svg aria-hidden="true" style="color:var(--vermelho)"><use href="#balao"/></svg></span><h3>1. Chame no WhatsApp</h3><p>Conte a data, a idade do aniversariante e quantos convidados.</p></li>
+        <li><span class="n"><svg aria-hidden="true" style="color:var(--azul)"><use href="#balao"/></svg></span><h3>2. Conheça o espaço</h3><p>Venha ver o Kid Play de perto e tire as dúvidas.</p></li>
+        <li><span class="n"><svg aria-hidden="true" style="color:var(--roxo)"><use href="#balao"/></svg></span><h3>3. É só curtir</h3><p>No dia, a criançada brinca e você aproveita a festa.</p></li>
+      </ol>
+      <p class="nota">Texto de exemplo. No site final entram os detalhes dos pacotes do Buffet New Balloon.</p>
+    </div>
+  </section>
+
+  <!-- AVALIAÇÕES -->
+  <section style="padding-top:0" id="avaliacoes">
+    <div class="wrap prova">
+      <div class="cartao google">
+        <span class="grande">4,5</span>
+        <span class="estrelas" aria-label="4,5 de 5 estrelas">★★★★★</span>
+        <h3>224 avaliações no Google</h3>
+        <p>Muitas famílias de Itu já fizeram a festa aqui e voltaram pra contar. No site final entram trechos das avaliações reais.</p>
+        <a class="btn btn-roxo" href="https://www.google.com/search?q=Buffet+New+Balloon+Itu" target="_blank" rel="noopener">Ver avaliações no Google</a>
+      </div>
+      <div class="cartao ig">
+        <span class="grande">5,6 mil</span>
+        <h3>@buffetballoon</h3>
+        <p>As festas, os temas e as novidades do buffet, toda semana no Instagram.</p>
+        <a class="btn btn-claro" style="background:var(--azul);color:#fff;box-shadow:0 6px 0 #1f7fae" href="https://www.instagram.com/buffetballoon/" target="_blank" rel="noopener">Seguir no Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ONDE -->
+  <section class="roxo" id="onde">
+    <div class="wrap onde">
+      <div>
+        <div class="titulo" style="margin-bottom:18px">
+          <span class="pre"><svg aria-hidden="true" style="color:var(--amarelo)"><use href="#balao"/></svg>ONDE ESTAMOS</span>
+          <h2>Vem conhecer <em>o Balloon</em></h2>
+        </div>
+        <div class="status js-status" style="color:var(--tinta)"><span class="ponto"></span><span class="js-status-txt">Horário de atendimento</span></div>
+        <table class="horas" aria-label="Horário de atendimento">
+          <tbody>
+            <tr data-dia="1"><th>Segunda</th><td>12h às 21h</td></tr>
+            <tr data-dia="2"><th>Terça</th><td>10h às 12h · 13h às 21h</td></tr>
+            <tr data-dia="3"><th>Quarta</th><td>10h às 12h · 13h às 21h</td></tr>
+            <tr data-dia="4"><th>Quinta</th><td>10h às 12h · 13h às 21h</td></tr>
+            <tr data-dia="5"><th>Sexta</th><td>10h às 12h · 13h às 21h</td></tr>
+            <tr data-dia="6"><th>Sábado</th><td>10h às 12h · 13h às 21h</td></tr>
+            <tr data-dia="0"><th>Domingo</th><td>10h às 13h · 14h às 18h</td></tr>
+          </tbody>
+        </table>
+        <dl>
+          <div><dt>ENDEREÇO</dt><dd>R. Maestro Isaías São Belcufiné, 6<br>Vila Ianni · Itu - SP · 13313-103</dd></div>
+          <div><dt>WHATSAPP</dt><dd>(11) 91735-5312</dd></div>
+          <div><dt>E-MAIL</dt><dd><a href="mailto:buffetnewballoonitu@gmail.com">buffetnewballoonitu@gmail.com</a></dd></div>
+        </dl>
+      </div>
+      <div class="mapa">
+        <iframe title="Mapa: R. Maestro Isaías São Belcufiné, 6, Vila Ianni, Itu - SP" src="https://www.google.com/maps?q=R.%20Maestro%20Isa%C3%ADas%20S%C3%A3o%20Belcufin%C3%A9%2C%206%20-%20Vila%20Ianni%2C%20Itu%20-%20SP%2C%2013313-103&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="acoes">
+          <a class="btn btn-claro" href="https://www.google.com/maps/dir/?api=1&destination=R.%20Maestro%20Isa%C3%ADas%20S%C3%A3o%20Belcufin%C3%A9%2C%206%20-%20Vila%20Ianni%2C%20Itu%20-%20SP%2C%2013313-103" target="_blank" rel="noopener">Traçar rota</a>
+          <a class="btn btn-wa" href="https://wa.me/5511917355312?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20visita%20no%20Buffet%20New%20Balloon." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Agendar visita</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL -->
+  <section class="final">
+    <div class="wrap">
+      <svg class="par" viewBox="0 0 220 300" aria-hidden="true"><use href="#par"/></svg>
+      <h2>Bora encher a festa de <span class="arco"><span>b</span><span>a</span><span>l</span><span>õ</span><span>e</span><span>s</span><span>?</span></span></h2>
+      <p>Conte a data e quantos convidados. O orçamento é feito direto pelo WhatsApp.</p>
+      <div class="acoes"><a class="btn btn-wa" href="https://wa.me/5511917355312?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20festa%20no%20Buffet%20New%20Balloon." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Buffet New Balloon</b><br>R. Maestro Isaías São Belcufiné, 6 · Vila Ianni · Itu - SP</div>
+    <div>Fotos ilustrativas: Unsplash. Modelo feito por Daniel.</div>
+  </div>
+</footer>
+
+<a class="flutuante" href="https://wa.me/5511917355312?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Buffet%20New%20Balloon." target="_blank" rel="noopener" aria-label="Conversar com o Buffet New Balloon no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+
+<script>
+(function(){
+  // horário de atendimento do perfil do WhatsApp Business (minutos desde 0h)
+  var H = {
+    0:[[600,780],[840,1080]],
+    1:[[720,1260]],
+    2:[[600,720],[780,1260]],3:[[600,720],[780,1260]],4:[[600,720],[780,1260]],
+    5:[[600,720],[780,1260]],6:[[600,720],[780,1260]]
+  };
+  var NOMES=['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  function hora(m){var h=Math.floor(m/60),mi=m%60;return h+'h'+(mi?String(mi).padStart(2,'0'):'');}
+  var p=new Intl.DateTimeFormat('en-US',{timeZone:'America/Sao_Paulo',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+  var g={};p.forEach(function(x){g[x.type]=x.value;});
+  var dia=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(g.weekday);
+  var agora=(parseInt(g.hour,10)%24)*60+parseInt(g.minute,10);
+  var aberto=false,ate=null,prox=null;
+  (H[dia]||[]).forEach(function(f){ if(agora>=f[0]&&agora<f[1]){aberto=true;ate=f[1];} });
+  if(!aberto){
+    for(var i=0;i<8&&!prox;i++){
+      var d=(dia+i)%7;
+      (H[d]||[]).some(function(f){ if(i>0||f[0]>agora){prox={d:d,i:i,m:f[0]};return true;} return false; });
+    }
+  }
+  var txt,sub;
+  if(aberto){ txt='Aberto agora'; sub='Atendendo até as '+hora(ate); }
+  else { txt='Fechado agora'; sub='Abre '+(prox.i===0?'hoje':prox.i===1?'amanhã':NOMES[prox.d])+' às '+hora(prox.m); }
+  document.querySelectorAll('.js-status').forEach(function(el){
+    el.classList.add(aberto?'aberto':'fechado');
+    var t=el.querySelector('.js-status-txt'); if(t) t.textContent = el.querySelector('.js-status-sub') ? txt : txt+' · '+sub.charAt(0).toLowerCase()+sub.slice(1);
+    var s=el.querySelector('.js-status-sub'); if(s) s.textContent=sub;
+  });
+  var tr=document.querySelector('.horas tr[data-dia="'+dia+'"]'); if(tr) tr.classList.add('hoje');
+})();
+</script>
+</body>
+</html>
