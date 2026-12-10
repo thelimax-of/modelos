@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Modelos de site · 9</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--fundo:#f6f4ef;--texto:#1d1b18;--fraco:#6d675e;--linha:#dcd6cb;--real:#c2410c}
+  @media (prefers-color-scheme:dark){:root{--fundo:#141311;--texto:#ece8e1;--fraco:#9c958a;--linha:#2d2a26;--real:#fb923c}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--fundo);color:var(--texto);font:16px/1.5 Inter,system-ui,sans-serif}
+  main{max-width:860px;margin:0 auto;padding:56px 20px 80px}
+  h1{font:600 clamp(2rem,5vw,3rem)/1.1 Fraunces,Georgia,serif;margin:0 0 6px}
+  .sub{color:var(--fraco);margin:0 0 32px}
+  .sub b{color:var(--real);font-weight:500}
+  .filtros{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+  input,select{font:inherit;color:inherit;background:transparent;border:1px solid var(--linha);border-radius:8px;padding:10px 12px}
+  input{flex:1;min-width:200px}
+  input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--real);outline-offset:2px}
+  ul{list-style:none;margin:0;padding:0}
+  li a{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:16px 4px;border-bottom:1px solid var(--linha);color:inherit;text-decoration:none}
+  li a:hover .nome{color:var(--real)}
+  .nome{font-weight:500;font-size:1.05rem}
+  .info{color:var(--fraco);font-size:.92rem;grid-column:1}
+  time{color:var(--fraco);font-size:.85rem;grid-column:2;grid-row:1/3;align-self:center;font-variant-numeric:tabular-nums}
+  .vazio{color:var(--fraco);padding:24px 4px;display:none}
+</style>
+</head>
+<body>
+<main>
+  <h1>Modelos de site</h1>
+  <p class="sub"><b id="total">9</b> sites criados, do mais novo para o mais antigo.</p>
+  <div class="filtros">
+    <input type="search" id="busca" placeholder="Buscar por nome, nicho ou cidade" aria-label="Buscar">
+    <select id="cidade" aria-label="Filtrar por cidade"><option value="">Todas as cidades</option><option>São José do Rio Preto</option></select>
+  </div>
+  <ul id="lista">
+    <li data-busca="buffet new balloon  " data-cidade="">
+      <a href="./buffet-new-balloon/">
+        <span class="nome">Buffet New Balloon</span>
+        <span class="info"></span>
+        <time datetime="2026-12-04T10:36:16-03:00">04/12/2026</time>
+      </a>
+    </li>
+    <li data-busca="diverkids locação de brinquedos  " data-cidade="">
+      <a href="./diverkids/">
+        <span class="nome">Diverkids Locação de Brinquedos</span>
+        <span class="info"></span>
+        <time datetime="2026-12-04T10:29:17-03:00">04/12/2026</time>
+      </a>
+    </li>
+    <li data-busca="giga kids buffet infantil  " data-cidade="">
+      <a href="./giga-kids/">
+        <span class="nome">Giga Kids Buffet Infantil</span>
+        <span class="info"></span>
+        <time datetime="2026-12-03T18:41:39-03:00">03/12/2026</time>
+      </a>
+    </li>
+    <li data-busca="buffet big party · buffet e salão de festas em ourinhos/sp  " data-cidade="">
+      <a href="./buffet-big-party/">
+        <span class="nome">Buffet Big Party · Buffet e salão de festas em Ourinhos/SP</span>
+        <span class="info"></span>
+        <time datetime="2026-12-03T17:10:24-03:00">03/12/2026</time>
+      </a>
+    </li>
+    <li data-busca="terê buffet festa e cia  " data-cidade="">
+      <a href="./tere-buffet/">
+        <span class="nome">Terê Buffet Festa e Cia</span>
+        <span class="info"></span>
+        <time datetime="2026-12-03T17:09:10-03:00">03/12/2026</time>
+      </a>
+    </li>
+    <li data-busca="espaço luleli · chácara com buffet completo em tupã/sp  " data-cidade="">
+      <a href="./espaco-luleli/">
+        <span class="nome">Espaço LuLeLi · Chácara com buffet completo em Tupã/SP</span>
+        <span class="info"></span>
+        <time datetime="2026-12-03T16:16:23-03:00">03/12/2026</time>
+      </a>
+    </li>
+    <li data-busca="insigne festas · pegue e monte em sorocaba/sp  " data-cidade="">
+      <a href="./insigne-festas/">
+        <span class="nome">Insigne Festas · Pegue e Monte em Sorocaba/SP</span>
+        <span class="info"></span>
+        <time datetime="2026-12-03T16:10:29-03:00">03/12/2026</time>
+      </a>
+    </li>
+    <li data-busca="espaço mima's fest  " data-cidade="">
+      <a href="./espaco-mimas-fest/">
+        <span class="nome">Espaço Mima's Fest</span>
+        <span class="info"></span>
+        <time datetime="2026-12-03T13:41:35-03:00">03/12/2026</time>
+      </a>
+    </li>
+    <li data-busca="sufest decorações (susi santos) pegue e monte / decoração montada são josé do rio preto" data-cidade="São José do Rio Preto">
+      <a href="./sufest-decoracoes/">
+        <span class="nome">SuFest Decorações (Susi Santos)</span>
+        <span class="info">Pegue e monte / decoração montada · São José do Rio Preto</span>
+        <time datetime="2026-12-02T11:58:46-03:00">02/12/2026</time>
+      </a>
+    </li>
+  </ul>
+  <p class="vazio" id="vazio">Nenhum site encontrado.</p>
+</main>
+<script>
+  const busca = document.getElementById('busca'), cidade = document.getElementById('cidade');
+  const itens = [...document.querySelectorAll('#lista li')];
+  function filtrar() {
+    const q = busca.value.trim().toLowerCase(), c = cidade.value;
+    let n = 0;
+    for (const li of itens) {
+      const ok = (!q || li.dataset.busca.includes(q)) && (!c || li.dataset.cidade === c);
+      li.hidden = !ok; if (ok) n++;
+    }
+    document.getElementById('total').textContent = n;
+    document.getElementById('vazio').style.display = n ? 'none' : 'block';
+  }
+  busca.addEventListener('input', filtrar); cidade.addEventListener('change', filtrar);
+</script>
+</body>
+</html>

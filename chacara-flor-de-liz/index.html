@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="modelo" content="sob-medida">
+<title>Chácara Flor de Liz · Espaço para festas e eventos em Anápolis (GO)</title>
+<meta name="description" content="Chácara Flor de Liz em Anápolis (GO): salão de 500 m² todo em blindex no meio do verde, terraço de 450 m² e espaços para festas de 30 a 300 pessoas. Peça seu orçamento no WhatsApp.">
+<meta name="theme-color" content="#1f3a2a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Albert+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --folha:#1f3a2a;      /* verde-folha escuro */
+  --mata:#3f6b34;       /* verde vivo */
+  --broto:#a9c97a;      /* verde-claro */
+  --lis:#6a4a9c;        /* lilás da flor de lis */
+  --lis-claro:#e9e1f5;
+  --vidro:#eef5f1;
+  --papel:#fbfbf7;
+  --tinta:#18221c;
+  --cinza:#55615a;
+  --metal:#9aa6a0;
+  --wa:#1fa855;
+  --raio:6px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Albert Sans",system-ui,sans-serif;color:var(--tinta);background:var(--papel);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.12;margin:0;letter-spacing:-.01em}
+p{margin:0}
+:focus-visible{outline:3px solid var(--lis);outline-offset:3px;border-radius:4px}
+.wrap{width:min(var(--max),100% - 40px);margin-inline:auto}
+.ico{width:1.25em;height:1.25em;fill:currentColor;flex:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* faixa demo */
+.demo{background:var(--tinta);color:#e9efe9;font-size:13.5px;text-align:center;padding:7px 14px;line-height:1.4}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:16px;text-decoration:none;padding:14px 22px;border-radius:var(--raio);border:2px solid transparent;transition:transform .15s,background .15s,box-shadow .15s;line-height:1.2}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 8px 22px -10px rgba(31,168,85,.8)}
+.btn-wa:hover{background:#178f47}
+.btn-linha{border-color:currentColor;color:var(--folha);background:transparent}
+.btn-claro{background:#fff;color:var(--folha)}
+
+/* topo */
+.topo{position:sticky;top:0;z-index:40;background:rgba(251,251,247,.82);backdrop-filter:blur(12px) saturate(1.4);-webkit-backdrop-filter:blur(12px) saturate(1.4);border-bottom:1px solid rgba(31,58,42,.1)}
+.topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:66px}
+.marca{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--folha)}
+.marca svg{width:30px;height:36px;fill:var(--lis)}
+.marca b{font-family:"Young Serif",serif;font-weight:400;font-size:22px;line-height:1}
+.marca small{display:block;font-size:12px;color:var(--cinza);font-weight:600;letter-spacing:.02em;margin-top:3px}
+.menu{display:flex;gap:26px;font-weight:600;font-size:15px}
+.menu a{text-decoration:none;color:var(--folha)}
+.menu a:hover{color:var(--lis)}
+.topo .btn{padding:10px 16px;font-size:15px}
+@media (max-width:900px){.menu{display:none}}
+@media (max-width:480px){.topo .btn span{display:none}.topo .btn{padding:10px 12px}}
+
+/* HERO: vidraça */
+.hero{position:relative;min-height:max(620px,calc(100svh - 100px));display:flex;align-items:flex-end;overflow:hidden;color:var(--tinta)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 55%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,30,20,0) 55%,rgba(15,30,20,.35))}
+.hero .wrap{position:relative;z-index:2;padding:80px 0 48px}
+/* painel de vidro com fixadores (aranhas) */
+.vidraca{position:relative;max-width:660px;padding:34px 40px 30px;background:rgba(248,252,249,.66);backdrop-filter:blur(16px) saturate(1.35);-webkit-backdrop-filter:blur(16px) saturate(1.35);border:1px solid rgba(255,255,255,.8);box-shadow:0 30px 60px -30px rgba(10,30,18,.55),inset 0 0 0 1px rgba(255,255,255,.35);border-radius:3px;overflow:hidden}
+.vidraca::before{content:"";position:absolute;top:-40%;left:-30%;width:42%;height:180%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.32),transparent);transform:rotate(18deg);pointer-events:none;animation:brilho 2.4s ease-in-out .4s 1 both}
+@keyframes brilho{from{left:-45%}to{left:125%}}
+.fix{position:absolute;width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#b9c3bd 45%,#6f7c75);box-shadow:0 1px 2px rgba(0,0,0,.35)}
+.fix.a{top:12px;left:12px}.fix.b{top:12px;right:12px}.fix.c{bottom:12px;left:12px}.fix.d{bottom:12px;right:12px}
+.selo-lis{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14.5px;color:var(--lis);margin-bottom:14px}
+.selo-lis svg{width:18px;height:22px;fill:currentColor}
+.hero h1{font-size:clamp(36px,4.6vw,58px);color:var(--folha)}
+.hero h1 em{font-style:normal;color:var(--mata);display:block}
+.hero .sub{margin-top:16px;font-size:18.5px;color:#26332b;max-width:30em}
+.hero .sub strong{color:var(--folha)}
+.hero .acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.hero .btn-linha{background:rgba(255,255,255,.5)}
+.medidas{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;padding-top:18px;border-top:1px solid rgba(31,58,42,.18);font-size:14.5px;color:#2b3a31}
+.medidas b{font-family:"Young Serif",serif;font-weight:400;font-size:20px;color:var(--folha);margin-right:4px}
+.legenda-foto{position:absolute;right:16px;top:12px;z-index:2;font-size:12px;color:#fff;background:rgba(15,30,20,.45);padding:2px 8px;border-radius:3px}
+
+/* faixa de prova */
+.prova{background:var(--folha);color:#eaf2ea}
+.prova .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+.prova div{padding:26px 18px;border-left:1px solid rgba(255,255,255,.12)}
+.prova div:first-child{border-left:0}
+.prova b{display:block;font-family:"Young Serif",serif;font-weight:400;font-size:clamp(26px,3vw,36px);color:#fff;line-height:1.1}
+.prova span{font-size:14.5px;color:#c4d6c4}
+.prova a{color:var(--broto)}
+@media (max-width:860px){.prova .wrap{grid-template-columns:repeat(2,1fr)}.prova div{border-left:0;border-top:1px solid rgba(255,255,255,.12)}.prova div:last-child{grid-column:1/-1}.prova div:nth-child(-n+2){border-top:0}}
+
+/* seções */
+section{scroll-margin-top:70px}
+.sec{padding:96px 0}
+.olho{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;color:var(--lis);margin-bottom:12px}
+.olho::before{content:"";width:26px;height:2px;background:currentColor}
+.sec h2{font-size:clamp(32px,4.2vw,50px);color:var(--folha);max-width:16em}
+.lead{font-size:19px;color:var(--cinza);margin-top:14px;max-width:38em}
+.nota{font-size:13.5px;color:var(--cinza);font-style:italic;margin-top:14px}
+
+/* salão de vidro */
+.salao{background:linear-gradient(180deg,var(--papel),var(--vidro))}
+.salao-grade{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.mosaico{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:560px}
+.mosaico figure{margin:0;position:relative;overflow:hidden;border-radius:3px;background:#dfe8e2}
+.mosaico figure:first-child{grid-row:1/3}
+.mosaico img{width:100%;height:100%;object-fit:cover}
+.mosaico figcaption{position:absolute;left:10px;bottom:10px;background:rgba(248,252,249,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);font-size:13px;font-weight:600;color:var(--folha);padding:5px 10px;border-radius:3px}
+.fichas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:30px 0 30px}
+.ficha{position:relative;background:rgba(255,255,255,.7);border:1px solid #cfdcd3;border-radius:3px;padding:20px 20px 18px}
+.ficha b{display:block;font-family:"Young Serif",serif;font-weight:400;font-size:38px;line-height:1;color:var(--folha)}
+.ficha b small{font-size:20px}
+.ficha span{font-size:15px;color:var(--cinza)}
+.ficha .fix{width:9px;height:9px}
+.ficha .fix.a{top:7px;left:7px}.ficha .fix.b{top:7px;right:7px}.ficha .fix.c{bottom:7px;left:7px}.ficha .fix.d{bottom:7px;right:7px}
+.lista-v{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:10px}
+.lista-v li{display:flex;gap:12px;align-items:flex-start}
+.lista-v svg{width:18px;height:22px;fill:var(--lis);flex:none;margin-top:2px}
+@media (max-width:980px){.salao-grade{grid-template-columns:1fr;gap:40px}.mosaico{height:440px}}
+@media (max-width:560px){.mosaico{height:auto;grid-template-columns:1fr 1fr;grid-template-rows:240px 150px}.mosaico figure:first-child{grid-row:auto;grid-column:1/-1}}
+
+/* espaços 30 a 300 */
+.espacos{background:var(--folha);color:#eef4ee;position:relative;overflow:hidden}
+.espacos h2{color:#fff}
+.espacos .lead{color:#c4d6c4}
+.espacos .olho{color:var(--broto)}
+.regua{margin:54px 0 18px;position:relative;padding-top:44px}
+.regua .trilho{height:14px;border-radius:2px;background:linear-gradient(90deg,var(--broto),#7fae5a 45%,#b79fe0);position:relative}
+.regua .marcas{display:flex;justify-content:space-between;margin-top:12px;font-size:14.5px;color:#c4d6c4}
+.regua .marcas span{width:0;white-space:nowrap;display:flex;justify-content:center}
+.regua .marcas span:first-child{justify-content:flex-start}
+.regua .marcas span:last-child{justify-content:flex-end}
+.regua .pontas{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;font-family:"Young Serif",serif;font-size:30px;color:#fff;line-height:1}
+.regua .pontas small{font-family:"Albert Sans",sans-serif;font-size:14px;color:#c4d6c4;margin-left:6px}
+.paineis{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:46px;max-width:900px}
+.painel{position:relative;padding:30px 24px 26px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.22);border-radius:3px;min-height:200px;display:flex;flex-direction:column}
+.painel::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.07) 45%,transparent 60%);pointer-events:none}
+.painel .num{font-family:"Young Serif",serif;font-size:54px;line-height:1;color:var(--broto)}
+.painel h3{font-size:22px;color:#fff;margin:10px 0 8px}
+.painel p{font-size:15px;color:#c4d6c4}
+.painel .fix{width:10px;height:10px}
+.painel .fix.a{top:9px;left:9px}.painel .fix.b{top:9px;right:9px}.painel .fix.c{bottom:9px;left:9px}.painel .fix.d{bottom:9px;right:9px}
+.espacos .acoes{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:38px}
+.espacos .nota{color:#a9bfa9}
+@media (max-width:980px){.paineis{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.regua .marcas span:nth-child(2),.regua .marcas span:nth-child(4){visibility:hidden}.painel{min-height:0}.paineis{gap:10px}.painel{padding:24px 16px 20px}.painel .num{font-size:42px}.painel h3{font-size:19px}}
+
+/* eventos */
+.eventos-cab{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:22px 18px;margin-top:44px}
+.card{display:flex;flex-direction:column;background:#fff;border-radius:3px;overflow:hidden;box-shadow:0 1px 0 rgba(31,58,42,.08),0 14px 30px -22px rgba(31,58,42,.45)}
+.card .ft{aspect-ratio:4/3;overflow:hidden;background:#dfe8e2}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.04)}
+.card .tx{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:21px;color:var(--folha)}
+.card p{font-size:15px;color:var(--cinza);flex:1}
+.card a{display:inline-flex;align-items:center;gap:8px;margin-top:8px;font-weight:700;font-size:15px;color:#13863f;text-decoration:none}
+.card a:hover{text-decoration:underline}
+@media (max-width:980px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:420px){.cards{gap:14px 10px}.card .tx{padding:12px 12px 14px}.card h3{font-size:18px}.card p{font-size:14px}.card a{font-size:14px}}
+
+/* galeria */
+.galeria{background:var(--vidro)}
+.grade-fotos{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:10px;margin-top:40px}
+.grade-fotos button{all:unset;cursor:zoom-in;position:relative;overflow:hidden;border-radius:3px;background:#dfe8e2}
+.grade-fotos button:focus-visible{outline:3px solid var(--lis);outline-offset:3px}
+.grade-fotos img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.grade-fotos button:hover img{transform:scale(1.05)}
+.grade-fotos .l{grid-column:span 2;grid-row:span 2}
+.grade-fotos .w{grid-column:span 2}
+@media (max-width:860px){.grade-fotos{grid-template-columns:repeat(2,1fr);grid-auto-rows:170px}}
+.insta{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin-top:28px}
+.insta a.btn{color:var(--folha)}
+dialog{border:0;padding:0;background:transparent;max-width:min(1100px,94vw)}
+dialog::backdrop{background:rgba(12,22,16,.88)}
+dialog img{max-height:84vh;width:auto;border-radius:3px}
+dialog button{position:absolute;top:8px;right:8px;background:#fff;border:0;border-radius:3px;font:700 15px "Albert Sans",sans-serif;padding:8px 12px;cursor:pointer}
+
+/* onde fica */
+.onde-grade{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:stretch}
+.onde-info{display:flex;flex-direction:column;gap:22px}
+.endereco{font-size:20px;color:var(--folha);font-weight:600;line-height:1.45}
+.pontos{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.pontos li{display:flex;gap:14px;align-items:baseline}
+.pontos b{font-family:"Young Serif",serif;font-weight:400;font-size:28px;color:var(--lis);min-width:92px;line-height:1;white-space:nowrap}
+.onde-info .acoes{display:flex;flex-wrap:wrap;gap:12px}
+.mapa{position:relative;min-height:420px;border-radius:3px;overflow:hidden;border:1px solid #cfdcd3}
+.mapa iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media (max-width:900px){.onde-grade{grid-template-columns:1fr}.mapa{min-height:340px}}
+
+/* chamada final */
+.final{position:relative;padding:120px 0;color:#fff;overflow:hidden}
+.final>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.final::before{content:"";position:absolute;inset:0;background:rgba(18,36,24,.58);z-index:1}
+.final .wrap{position:relative;z-index:2;text-align:center;display:flex;flex-direction:column;align-items:center;gap:18px}
+.final svg.lis{width:34px;height:40px;fill:#d9c9f3}
+.final h2{font-size:clamp(34px,5vw,60px);max-width:14em}
+.final p{font-size:19px;color:#e2ece2;max-width:32em}
+.final .btn{font-size:18px;padding:17px 28px;margin-top:6px}
+
+footer{background:var(--tinta);color:#b9c6bd;font-size:14.5px;padding:40px 0 100px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+footer b{color:#fff;font-family:"Young Serif",serif;font-weight:400;font-size:20px}
+footer a{color:#dfe9e1}
+
+/* flutuante */
+.flutua{position:fixed;right:18px;bottom:18px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px -8px rgba(0,0,0,.45);transition:transform .2s}
+.flutua:hover{transform:scale(1.07)}
+.flutua svg{width:34px;height:34px;fill:#fff}
+
+.revela{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
+.revela.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .revela{opacity:1;transform:none}
+}
+@media (max-width:860px){
+  .sec{padding:72px 0}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .hero{min-height:0}
+  .hero .wrap{padding:220px 0 22px}
+  .hero>img{object-position:58% 40%}
+  .vidraca{padding:30px 22px 24px}
+  .hero .sub{font-size:16.5px}
+  .hero .acoes .btn{width:100%;justify-content:center}
+  .medidas{gap:6px 16px}
+  .fichas{grid-template-columns:1fr 1fr;gap:10px}
+  .ficha b{font-size:30px}
+  .regua .pontas{font-size:24px}
+  .prova b{font-size:24px}
+  .prova div{padding:20px 12px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 32 32"><path d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.75A12.96 12.96 0 0 0 16.04 29C23.2 29 29 23.18 29 16S23.2 3 16.04 3Zm0 23.8c-1.95 0-3.86-.52-5.53-1.51l-.4-.24-3.96 1.04 1.06-3.86-.26-.4A10.76 10.76 0 0 1 5.23 16c0-5.96 4.85-10.8 10.81-10.8 5.95 0 10.78 4.84 10.78 10.8 0 5.96-4.83 10.8-10.78 10.8Zm5.92-8.08c-.32-.16-1.92-.95-2.22-1.06-.3-.11-.51-.16-.73.16-.21.32-.84 1.06-1.03 1.27-.19.22-.38.24-.7.08-.32-.16-1.37-.5-2.6-1.6-.96-.86-1.61-1.92-1.8-2.24-.19-.32-.02-.5.14-.66.15-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.57-.08-.16-.73-1.75-1-2.4-.26-.63-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.69 0 1.58 1.16 3.12 1.32 3.33.16.22 2.28 3.48 5.53 4.88.77.33 1.37.53 1.84.68.77.25 1.48.21 2.04.13.62-.09 1.92-.78 2.19-1.54.27-.76.27-1.41.19-1.54-.08-.14-.3-.22-.62-.38Z"/></symbol>
+  <symbol id="lis" viewBox="0 0 40 48"><path d="M20 1c5.6 6.3 7.4 13.6 2.4 26.5h-4.8C12.6 14.6 14.4 7.3 20 1Z"/><path d="M16.2 27.5C9.6 29.8 2.4 26.7 2.1 19.6 1.9 14.4 7.6 12 10.6 15.6c-3.1-.2-4 3.6-1.6 5.6 2.2 1.9 5.2 2.6 7.6 2.4l-.4 3.9Z"/><path d="M23.8 27.5c6.6 2.3 13.8-.8 14.1-7.9.2-5.2-5.5-7.6-8.5-4c3.1-.2 4 3.6 1.6 5.6-2.2 1.9-5.2 2.6-7.6 2.4l.4 3.9Z"/><rect x="9" y="28.5" width="22" height="4.2" rx="1.2"/><path d="M17.6 33.6h4.8c.6 5 2.6 9.6 6.4 12.4H11.2c3.8-2.8 5.8-7.4 6.4-12.4Z"/></symbol>
+  <symbol id="pino" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4ZM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4ZM12 2c-2.7 0-3 0-4.1.1-1 0-1.8.2-2.4.5-.7.3-1.2.6-1.8 1.2-.6.6-.9 1.1-1.2 1.8-.3.6-.5 1.4-.5 2.4C2 9 2 9.3 2 12s0 3 .1 4.1c0 1 .2 1.8.5 2.4.3.7.6 1.2 1.2 1.8.6.6 1.1.9 1.8 1.2.6.3 1.4.5 2.4.5 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c1 0 1.8-.2 2.4-.5.7-.3 1.2-.6 1.8-1.2.6-.6.9-1.1 1.2-1.8.3-.6.5-1.4.5-2.4.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c0-1-.2-1.8-.5-2.4-.3-.7-.6-1.2-1.2-1.8-.6-.6-1.1-.9-1.8-1.2-.6-.3-1.4-.5-2.4-.5C15 2 14.7 2 12 2Zm0 1.8c2.7 0 3 0 4 .1.9 0 1.4.2 1.8.3.4.2.8.4 1.1.7.3.3.6.7.7 1.1.1.3.3.8.3 1.8.1 1 .1 1.3.1 4s0 3-.1 4c0 .9-.2 1.4-.3 1.8-.2.4-.4.8-.7 1.1-.3.3-.7.6-1.1.7-.3.1-.8.3-1.8.3-1 .1-1.3.1-4 .1s-3 0-4-.1c-.9 0-1.4-.2-1.8-.3-.4-.2-.8-.4-1.1-.7-.3-.3-.6-.7-.7-1.1-.1-.3-.3-.8-.3-1.8C3.8 15 3.8 14.7 3.8 12s0-3 .1-4c0-.9.2-1.4.3-1.8.2-.4.4-.8.7-1.1.3-.3.7-.6 1.1-.7.3-.1.8-.3 1.8-.3 1-.1 1.3-.1 4-.1Z"/></symbol>
+</svg>
+
+<div class="demo">Modelo demonstrativo feito por Daniel para Chácara Flor de Liz. Ainda não é o site oficial.</div>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Chácara Flor de Liz, início">
+      <svg aria-hidden="true"><use href="#lis"/></svg>
+      <span><b>Flor de Liz</b><small>Chácara · Anápolis (GO)</small></span>
+    </a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#salao">Salão de vidro</a>
+      <a href="#espacos">Espaços</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#fotos">Fotos</a>
+      <a href="#onde">Onde fica</a>
+    </nav>
+    <a class="btn btn-wa" href="https://wa.me/5562993330229?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento%20na%20Ch%C3%A1cara%20Flor%20de%20Liz." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg><span>Orçamento</span></a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <img src="fotos/hero.jpg" alt="Salão envidraçado no meio das plantas, com mesa posta para uma festa" fetchpriority="high">
+  <div class="wrap">
+    <div class="vidraca">
+      <i class="fix a"></i><i class="fix b"></i><i class="fix c"></i><i class="fix d"></i>
+      <div class="selo-lis"><svg aria-hidden="true"><use href="#lis"/></svg>Chácara Flor de Liz · Anápolis (GO)</div>
+      <h1>Um salão de vidro <em>no meio do verde.</em></h1>
+      <p class="sub">Festas e eventos de <strong>30 a 300 pessoas</strong>, às margens da BR-153, a 7 minutos do Parque da Jaiara.</p>
+      <div class="acoes">
+        <a class="btn btn-wa" href="https://wa.me/5562993330229?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento%20na%20Ch%C3%A1cara%20Flor%20de%20Liz." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento no WhatsApp</a>
+        <a class="btn btn-linha" href="#salao">Conhecer o salão</a>
+      </div>
+      <div class="medidas">
+        <span><b>500 m²</b>de salão em blindex</span>
+        <span><b>450 m²</b>de terraço</span>
+      </div>
+    </div>
+  </div>
+  <span class="legenda-foto">Foto ilustrativa</span>
+</section>
+
+<div class="prova" aria-label="Números da chácara">
+  <div class="wrap">
+    <div><b>500 m²</b><span>de salão todo em blindex</span></div>
+    <div><b>450 m²</b><span>de terraço ao ar livre</span></div>
+    <div><b>7 min</b><span>do Parque da Jaiara</span></div>
+    <div><b>30 a 300</b><span>pessoas por festa</span></div>
+    <div><b>1,9 mil</b><span>seguidores no <a href="https://www.instagram.com/chacaraflordelizanapolis/" target="_blank" rel="noopener">Instagram</a></span></div>
+  </div>
+</div>
+
+<section class="sec salao" id="salao">
+  <div class="wrap salao-grade">
+    <div class="mosaico revela">
+      <figure><img src="fotos/salao.jpg" alt="Salão com paredes de vidro, mesas postas e plantas ao redor" loading="lazy"><figcaption>Salão em blindex</figcaption></figure>
+      <figure><img src="fotos/terraco.jpg" alt="Terraço coberto com paredes de vidro e luz do fim de tarde" loading="lazy"><figcaption>Terraço</figcaption></figure>
+      <figure><img src="fotos/casa-mata.jpg" alt="Construção de vidro cercada de árvores" loading="lazy"><figcaption>No meio do verde</figcaption></figure>
+    </div>
+    <div class="revela">
+      <span class="olho">O salão</span>
+      <h2>Parede de vidro, verde do lado de fora e luz natural o dia todo.</h2>
+      <p class="lead">O salão da Flor de Liz tem 500 m² todo em blindex. De qualquer mesa o convidado vê as árvores, e a festa ganha um cenário que nenhuma decoração consegue imitar.</p>
+      <div class="fichas">
+        <div class="ficha"><i class="fix a"></i><i class="fix b"></i><i class="fix c"></i><i class="fix d"></i><b>500<small> m²</small></b><span>de salão todo envidraçado</span></div>
+        <div class="ficha"><i class="fix a"></i><i class="fix b"></i><i class="fix c"></i><i class="fix d"></i><b>450<small> m²</small></b><span>de terraço para a festa respirar</span></div>
+      </div>
+      <ul class="lista-v">
+        <li><svg aria-hidden="true"><use href="#lis"/></svg><span>De dia, a luz entra pelo vidro e as fotos saem claras e bonitas.</span></li>
+        <li><svg aria-hidden="true"><use href="#lis"/></svg><span>À noite, o salão aceso vira uma caixa de luz no meio das árvores.</span></li>
+        <li><svg aria-hidden="true"><use href="#lis"/></svg><span>Na natureza, mas pertinho da cidade: às margens da BR-153.</span></li>
+      </ul>
+      <a class="btn btn-wa" href="https://wa.me/5562993330229?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20conhecer%20o%20sal%C3%A3o%20de%20vidro%20da%20Ch%C3%A1cara%20Flor%20de%20Liz." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero conhecer o salão</a>
+      <p class="nota">Fotos ilustrativas. No site final entram as fotos reais do salão e do terraço.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec espacos" id="espacos">
+  <div class="wrap">
+    <span class="olho">Os espaços</span>
+    <h2>Espaços para festas de 30 a 300 pessoas.</h2>
+    <p class="lead">Do almoço em família ao casamento com a cidade inteira convidada: tem espaço do tamanho certo para a sua festa. Diga quantos convidados e a gente indica o ideal.</p>
+    <div class="regua revela" aria-label="Capacidade de 30 a 300 pessoas">
+      <div class="pontas"><span>30<small>pessoas</small></span><span>300<small>pessoas</small></span></div>
+      <div class="trilho"></div>
+      <div class="marcas" aria-hidden="true"><span>almoço em família</span><span>aniversário</span><span>15 anos</span><span>casamento</span></div>
+    </div>
+    <div class="paineis">
+      <article class="painel revela"><i class="fix a"></i><i class="fix b"></i><i class="fix c"></i><i class="fix d"></i><span class="num">1</span><h3>Espaço 1</h3><p>Texto de exemplo. No site final entram a capacidade e o que tem neste espaço.</p></article>
+      <article class="painel revela"><i class="fix a"></i><i class="fix b"></i><i class="fix c"></i><i class="fix d"></i><span class="num">2</span><h3>Espaço 2</h3><p>Texto de exemplo. No site final entram a capacidade e o que tem neste espaço.</p></article>
+    </div>
+    <div class="acoes">
+      <a class="btn btn-wa" href="https://wa.me/5562993330229?text=Ol%C3%A1!%20Vim%20pelo%20site.%20Minha%20festa%20vai%20ter%20cerca%20de%20___%20pessoas.%20Qual%20espa%C3%A7o%20voc%C3%AAs%20indicam%3F" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Dizer quantos convidados</a>
+      <span class="nota">Disponibilidade de datas e valores pelo WhatsApp.</span>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="eventos">
+  <div class="wrap">
+    <div class="eventos-cab">
+      <div>
+        <span class="olho">Festas e eventos</span>
+        <h2>Que festa vai acontecer aqui?</h2>
+        <p class="lead">Casamento, aniversário, confraternização ou um dia de lazer: escolha a sua e fale direto com a chácara.</p>
+      </div>
+    </div>
+    <div class="cards">
+      <article class="card revela"><div class="ft"><img src="fotos/casamento.jpg" alt="Noivos se beijando na cerimônia ao ar livre, com arco de flores" loading="lazy"></div><div class="tx"><h3>Casamento</h3><p>Cerimônia e festa no mesmo lugar, com o verde de cenário.</p><a href="https://wa.me/5562993330229?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20casamento%20na%20Ch%C3%A1cara%20Flor%20de%20Liz." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a></div></article>
+      <article class="card revela"><div class="ft"><img src="fotos/aniversario.jpg" alt="Salão decorado para aniversário com flores e balões" loading="lazy"></div><div class="tx"><h3>Aniversário</h3><p>Do intimista ao festão, com espaço para todo mundo.</p><a href="https://wa.me/5562993330229?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20festa%20de%20anivers%C3%A1rio%20na%20Ch%C3%A1cara%20Flor%20de%20Liz." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a></div></article>
+      <article class="card revela"><div class="ft"><img src="fotos/quinze.jpg" alt="Debutante com vestido bordado segurando um buquê" loading="lazy"></div><div class="tx"><h3>15 anos</h3><p>A noite da debutante num salão que já é cenário de foto.</p><a href="https://wa.me/5562993330229?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20festa%20de%2015%20anos%20na%20Ch%C3%A1cara%20Flor%20de%20Liz." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a></div></article>
+      <article class="card revela"><div class="ft"><img src="fotos/noivado.jpg" alt="Casal brindando com champanhe numa festa no gramado" loading="lazy"></div><div class="tx"><h3>Noivado e bodas</h3><p>Para comemorar o começo ou os muitos anos juntos.</p><a href="https://wa.me/5562993330229?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20noivado%20ou%20bodas%20na%20Ch%C3%A1cara%20Flor%20de%20Liz." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a></div></article>
+      <article class="card revela"><div class="ft"><img src="fotos/confra.jpg" alt="Pessoas brindando numa confraternização" loading="lazy"></div><div class="tx"><h3>Confraternização</h3><p>Festa de fim de ano e encontro da empresa longe do escritório.</p><a href="https://wa.me/5562993330229?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20confraterniza%C3%A7%C3%A3o%20de%20empresa%20na%20Ch%C3%A1cara%20Flor%20de%20Liz." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a></div></article>
+      <article class="card revela"><div class="ft"><img src="fotos/cha.jpg" alt="Família comemorando chá revelação com confete rosa ao ar livre" loading="lazy"></div><div class="tx"><h3>Chá de bebê e revelação</h3><p>A família reunida para o momento da surpresa.</p><a href="https://wa.me/5562993330229?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20ch%C3%A1%20de%20beb%C3%AA%20ou%20ch%C3%A1%20revela%C3%A7%C3%A3o%20na%20Ch%C3%A1cara%20Flor%20de%20Liz." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a></div></article>
+      <article class="card revela"><div class="ft"><img src="fotos/lazer.jpg" alt="Amigos reunidos ao redor da piscina no fim de tarde" loading="lazy"></div><div class="tx"><h3>Dia de lazer</h3><p>Reunir a turma num dia inteiro na natureza, perto da cidade.</p><a href="https://wa.me/5562993330229?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20alugar%20a%20Ch%C3%A1cara%20Flor%20de%20Liz%20para%20um%20dia%20de%20lazer." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a></div></article>
+      <article class="card revela"><div class="ft"><img src="fotos/retiro.jpg" alt="Grupo reunido em roda numa clareira com árvores" loading="lazy"></div><div class="tx"><h3>Encontros e retiros</h3><p>Grupos de igreja, família ou amigos com espaço e sossego.</p><a href="https://wa.me/5562993330229?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20encontro%20ou%20retiro%20na%20Ch%C3%A1cara%20Flor%20de%20Liz." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a></div></article>
+    </div>
+    <p class="nota">Fotos ilustrativas.</p>
+  </div>
+</section>
+
+<section class="sec galeria" id="fotos">
+  <div class="wrap">
+    <span class="olho">Clientes e casamentos</span>
+    <h2>Festas que já aconteceram por aqui.</h2>
+    <p class="lead">No Instagram, os destaques Clientes e Casamentos mostram como cada festa fica no salão de vidro.</p>
+    <div class="grade-fotos">
+      <button class="l" data-src="fotos/g1.jpg" aria-label="Ampliar: mesa posta em salão envidraçado"><img src="fotos/g1.jpg" alt="Mesa posta em salão envidraçado com plantas" loading="lazy"></button>
+      <button data-src="fotos/g2.jpg" aria-label="Ampliar: recepção de casamento no gramado"><img src="fotos/g2.jpg" alt="Recepção de casamento no gramado com tecido sobre as mesas" loading="lazy"></button>
+      <button data-src="fotos/g5.jpg" aria-label="Ampliar: bolo de festa com flores lilases"><img src="fotos/g5.jpg" alt="Bolo de festa decorado com flores lilases" loading="lazy"></button>
+      <button data-src="fotos/g3.jpg" aria-label="Ampliar: festa à noite sob as árvores iluminadas"><img src="fotos/g3.jpg" alt="Festa à noite sob árvores com luzes penduradas" loading="lazy"></button>
+      <button data-src="fotos/g6.jpg" aria-label="Ampliar: convidados dançando na pista"><img src="fotos/g6.jpg" alt="Convidados dançando na pista" loading="lazy"></button>
+      <button data-src="fotos/g4.jpg" aria-label="Ampliar: mesa de casamento ao ar livre entre árvores"><img src="fotos/g4.jpg" alt="Mesa de casamento ao ar livre entre árvores" loading="lazy"></button>
+      <button data-src="fotos/g7.jpg" aria-label="Ampliar: decoração com flores e velas no jardim"><img src="fotos/g7.jpg" alt="Decoração com flores e velas no jardim" loading="lazy"></button>
+      <button class="w" data-src="fotos/g8.jpg" aria-label="Ampliar: mesa longa no gramado com cadeiras transparentes"><img src="fotos/g8.jpg" alt="Mesa longa no gramado com cadeiras transparentes" loading="lazy"></button>
+    </div>
+    <div class="insta">
+      <p class="nota" style="margin:0">Fotos ilustrativas. No site final entram as fotos reais dos destaques Clientes e Casamentos.</p>
+      <a class="btn btn-linha" href="https://www.instagram.com/chacaraflordelizanapolis/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#ig"/></svg>@chacaraflordelizanapolis</a>
+    </div>
+  </div>
+  <dialog id="zoom"><img src="" alt=""><button type="button" aria-label="Fechar foto">Fechar</button></dialog>
+</section>
+
+<section class="sec" id="onde">
+  <div class="wrap onde-grade">
+    <div class="onde-info revela">
+      <div>
+        <span class="olho">Onde fica</span>
+        <h2>Na natureza, pertinho da cidade.</h2>
+      </div>
+      <p class="endereco">Às margens da BR-153, região do Jaiara<br>Anápolis (GO)</p>
+      <ul class="pontos">
+        <li><b>7 min</b><span>do Parque da Jaiara</span></li>
+        <li><b>BR-153</b><span>acesso fácil para convidados de Anápolis e região</span></li>
+      </ul>
+      <div class="acoes">
+        <a class="btn btn-linha" href="https://www.google.com/maps/dir/?api=1&amp;destination=Ch%C3%A1cara%20Flor%20de%20Liz%2C%20BR-153%2C%20Jaiara%2C%20An%C3%A1polis%20-%20GO" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#pino"/></svg>Traçar rota</a>
+        <a class="btn btn-wa" href="https://wa.me/5562993330229?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20visita%20na%20Ch%C3%A1cara%20Flor%20de%20Liz." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Agendar visita</a>
+      </div>
+      <p class="nota" style="margin:0">O ponto exato no mapa é confirmado pela chácara no WhatsApp.</p>
+    </div>
+    <div class="mapa revela">
+      <iframe src="https://www.google.com/maps?q=Ch%C3%A1cara%20Flor%20de%20Liz%2C%20BR-153%2C%20Jaiara%2C%20An%C3%A1polis%20-%20GO&amp;output=embed" loading="lazy" title="Mapa: Chácara Flor de Liz, BR-153, Jaiara, Anápolis (GO)" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="final" aria-labelledby="final-t">
+  <img src="fotos/g3.jpg" alt="" loading="lazy">
+  <div class="wrap">
+    <svg class="lis" aria-hidden="true"><use href="#lis"/></svg>
+    <h2 id="final-t">Sua festa no salão de vidro da Flor de Liz.</h2>
+    <p>Mande a data e quantos convidados. A resposta com valores e disponibilidade vem direto no WhatsApp.</p>
+    <a class="btn btn-wa" href="https://wa.me/5562993330229?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento%20na%20Ch%C3%A1cara%20Flor%20de%20Liz.%20Data%3A%20___%20Convidados%3A%20___" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento no WhatsApp</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Chácara Flor de Liz</b><br>Espaço para festas e eventos · BR-153, região do Jaiara · Anápolis (GO)<br>WhatsApp (62) 99333-0229 · <a href="https://www.instagram.com/chacaraflordelizanapolis/" target="_blank" rel="noopener">@chacaraflordelizanapolis</a></div>
+    <div>Fotos ilustrativas: Unsplash. Modelo feito por Daniel.</div>
+  </div>
+</footer>
+
+<a class="flutua" href="https://wa.me/5562993330229?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20or%C3%A7amento%20na%20Ch%C3%A1cara%20Flor%20de%20Liz." target="_blank" rel="noopener" aria-label="Pedir orçamento no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.revela');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(el){io.observe(el);});
+  }else{els.forEach(function(el){el.classList.add('on');});}
+  var d=document.getElementById('zoom');
+  if(d&&d.showModal){
+    var im=d.querySelector('img');
+    document.querySelectorAll('.grade-fotos button').forEach(function(b){
+      b.addEventListener('click',function(){im.src=b.dataset.src;im.alt=b.querySelector('img').alt;d.showModal();});
+    });
+    d.querySelector('button').addEventListener('click',function(){d.close();});
+    d.addEventListener('click',function(e){if(e.target===d)d.close();});
+  }
+})();
+</script>
+</body>
+</html>
