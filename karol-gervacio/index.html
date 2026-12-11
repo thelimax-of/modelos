@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="modelo" content="sob-medida">
+<title>Karol Gervacio | Assessoria e Cerimonial de Casamentos e 15 Anos em Piracicaba</title>
+<meta name="description" content="Assessoria e cerimonial de casamentos e festas de 15 anos em Piracicaba e região. Nota 4,9 no Google com 114 avaliações. Consulte sua data pelo WhatsApp.">
+<meta property="og:title" content="Karol Gervacio · Assessoria e Cerimonial">
+<meta property="og:description" content="Você vive o seu dia. A Karol cuida de cada minuto. Casamentos e 15 anos em Piracicaba.">
+<meta property="og:image" content="fotos/hero-cerimonia.jpg">
+<meta name="theme-color" content="#FBF8F9">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* Conceito: O ROTEIRO DO GRANDE DIA. O trabalho de uma cerimonialista vive num
+     cronograma minuto a minuto. O hero é um "cartão de programa" (como o de um
+     convite) pousado sobre a foto da cerimônia, e o elemento memorável da página
+     é o próprio roteiro: horários grandes em itálico, uma linha fina magenta e a
+     foto ao lado trocando conforme o dia avança.
+     Cores: magenta da roupa da Karol na foto do perfil + azul-névoa do fundo dela. */
+  :root{
+    --tinta:#231A20;        /* texto */
+    --tinta-2:#5E5059;
+    --papel:#FBF8F9;        /* fundo */
+    --branco:#FFFFFF;
+    --magenta:#B0246A;      /* destaque (roupa da Karol) */
+    --magenta-esc:#8C1B54;
+    --rosa:#F5E7EE;         /* tom claro do magenta */
+    --nevoa:#E4E9F0;        /* azul-névoa do fundo da foto */
+    --linha:#E3D6DD;
+    --wa:#1F9D55;
+    --serif:"Bodoni Moda",Didot,Georgia,serif;
+    --sans:"Jost",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:var(--sans);font-weight:400;font-size:1.02rem;color:var(--tinta);background:var(--papel);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  :focus-visible{outline:2px solid var(--magenta);outline-offset:3px}
+  .wrap{width:min(1180px,100% - 48px);margin-inline:auto}
+  svg.ico{width:1.15em;height:1.15em;flex:none;fill:currentColor}
+  .rotulo{font-family:var(--sans);font-size:.74rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--magenta);margin:0 0 14px}
+  h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.12;margin:0;letter-spacing:-.005em}
+  h2{font-size:clamp(1.95rem,3.8vw,3.1rem)}
+  h2 em,h1 em{font-style:italic;font-weight:400;color:var(--magenta)}
+  h1,h2,h3,.marca b,.numeros b,.passo time,.serv .num,.rot-foto figcaption,.sobre blockquote,.aval .grande,.deb li i{font-variation-settings:"opsz" 28}
+  .exemplo{font-size:.82rem;color:var(--tinta-2);font-style:italic}
+
+  /* botões: retângulos finos, nada de pílula */
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:2px;font:500 .95rem/1.2 var(--sans);text-decoration:none;letter-spacing:.02em;transition:background .2s,color .2s,border-color .2s}
+  .btn-wa{background:var(--magenta);color:#fff}
+  .btn-wa:hover{background:var(--magenta-esc)}
+  .btn-linha{border:1px solid var(--tinta);color:var(--tinta)}
+  .btn-linha:hover{background:var(--tinta);color:#fff}
+  .link{color:var(--tinta);text-decoration:none;border-bottom:1px solid var(--magenta);padding-bottom:2px;font-weight:500}
+  .link:hover{color:var(--magenta)}
+
+  /* faixa de modelo */
+  .demo{background:var(--tinta);color:#fff;font-size:.8rem;text-align:center;padding:7px 14px;letter-spacing:.02em}
+
+  /* topo */
+  .topo{position:sticky;top:0;z-index:40;background:rgba(251,248,249,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--linha)}
+  .topo .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+  .marca{text-decoration:none;display:flex;flex-direction:column;line-height:1}
+  .marca b{font-family:var(--serif);font-weight:400;font-size:1.5rem;letter-spacing:.01em}
+  .marca small{font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--tinta-2);margin-top:5px}
+  .menu{display:flex;gap:28px;font-size:.92rem}
+  .menu a{text-decoration:none;color:var(--tinta-2)}
+  .menu a:hover{color:var(--magenta)}
+  .topo .btn{padding:11px 18px;font-size:.88rem}
+  @media (max-width:980px){.menu{display:none}}
+  @media (max-width:520px){.topo .btn span{display:none}.topo .btn{padding:11px 12px}.marca b{font-size:1.4rem}}
+
+  /* HERO: foto grande + cartão de programa */
+  .hero{position:relative;height:calc(100svh - 104px);min-height:600px;max-height:900px;overflow:hidden}
+  .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+  .cartao{position:absolute;left:clamp(24px,4vw,64px);bottom:clamp(24px,5vh,56px);width:min(440px,34vw);background:var(--papel);padding:40px 38px 34px;box-shadow:0 30px 60px -30px rgba(35,26,32,.45)}
+  .cartao::before{content:"";position:absolute;inset:9px;border:1px solid var(--magenta);opacity:.45;pointer-events:none}
+  .cartao h1{font-size:clamp(2rem,2.9vw,2.7rem)}
+  .cartao p{margin:16px 0 24px;color:var(--tinta-2)}
+  .cartao .acoes{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;position:relative}
+  .cartao .nota{margin-top:24px;padding-top:16px;border-top:1px solid var(--linha);display:flex;gap:10px;align-items:center;font-size:.88rem;color:var(--tinta-2);position:relative}
+  .estrelas{color:var(--magenta);letter-spacing:2px}
+  @media (max-width:1100px){
+    .hero{height:auto;min-height:0;max-height:none;overflow:visible}
+    .hero>img{position:relative;height:58svh;min-height:330px;max-height:620px}
+    .cartao{position:relative;left:auto;bottom:auto;width:auto;max-width:600px;margin:-80px auto 0;margin-inline:24px}
+  }
+  @media (min-width:700px) and (max-width:1100px){.cartao{margin-inline:auto}}
+  @media (max-width:520px){
+    .hero>img{height:46svh;min-height:300px;object-position:48% 50%}
+    .cartao{margin:-56px 14px 0;padding:32px 24px 26px}
+    .cartao .acoes .btn{width:100%;justify-content:center}
+  }
+
+  /* números reais */
+  .numeros{padding:64px 0 24px}
+  .numeros ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr)}
+  .numeros li{padding:6px 24px;border-left:1px solid var(--linha)}
+  .numeros li:first-child{border-left:0;padding-left:0}
+  .numeros b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(2.1rem,3.6vw,3rem);line-height:1}
+  .numeros b i{color:var(--magenta);font-style:normal}
+  .numeros span{display:block;margin-top:8px;font-size:.9rem;color:var(--tinta-2)}
+  @media (max-width:760px){
+    .numeros ul{grid-template-columns:1fr 1fr;gap:28px 0}
+    .numeros li:nth-child(3){border-left:0;padding-left:0}
+  }
+
+  section{scroll-margin-top:80px}
+  .bloco{padding:clamp(72px,10vw,128px) 0}
+  .cabeca{display:grid;grid-template-columns:1.1fr .9fr;gap:24px 64px;align-items:end;margin-bottom:48px}
+  .cabeca p{margin:0;color:var(--tinta-2)}
+  @media (max-width:860px){.cabeca{grid-template-columns:1fr}}
+
+  /* serviços: vitrine */
+  .servicos{display:grid;grid-template-columns:repeat(4,1fr);gap:32px 24px}
+  .serv{display:flex;flex-direction:column}
+  .serv figure{margin:0;aspect-ratio:4/5;overflow:hidden;background:var(--nevoa)}
+  .serv img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+  .serv:hover img{transform:scale(1.03)}
+  .serv .num{font-family:var(--serif);font-style:italic;color:var(--magenta);font-size:1.15rem;margin:18px 0 2px}
+  .serv h3{font-size:1.4rem}
+  .serv p:not(.num){margin:8px 0 16px;color:var(--tinta-2);font-size:.95rem;flex:1}
+  .serv a{display:inline-flex;align-items:center;gap:8px;font-size:.9rem;font-weight:500;text-decoration:none;color:var(--tinta);align-self:flex-start;border-bottom:1px solid var(--magenta);padding-bottom:3px}
+  .serv a svg{color:var(--wa)}
+  .serv a:hover{color:var(--magenta)}
+  @media (max-width:1000px){.servicos{grid-template-columns:1fr 1fr}.serv figure{aspect-ratio:4/3.6}}
+  @media (max-width:520px){.serv figure{aspect-ratio:4/5}}
+  @media (max-width:520px){.servicos{gap:28px 14px}.serv h3{font-size:1.15rem}.serv p{font-size:.88rem}.serv a{font-size:.84rem}}
+
+  /* O ROTEIRO (elemento memorável) */
+  .roteiro{background:var(--branco);border-block:1px solid var(--linha)}
+  .rot-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:start}
+  .rot-foto{position:sticky;top:104px;height:calc(100vh - 150px);max-height:720px;overflow:hidden;background:var(--nevoa)}
+  .rot-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s ease}
+  .rot-foto img.on{opacity:1}
+  .rot-foto figcaption{position:absolute;left:0;bottom:0;background:var(--papel);padding:12px 18px;font-family:var(--serif);font-style:italic;font-size:1.1rem}
+  .rot-lista{list-style:none;margin:0;padding:0;position:relative}
+  .rot-lista::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:1px;background:var(--magenta);opacity:.5}
+  .passo{position:relative;padding:0 0 54px 40px;transition:opacity .4s}
+  .passo::before{content:"";position:absolute;left:-5px;top:20px;width:11px;height:11px;border-radius:50%;background:var(--papel);border:1px solid var(--magenta)}
+  .passo.on::before{background:var(--magenta)}
+  .passo time{display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(2.3rem,4.4vw,3.6rem);line-height:1;color:var(--magenta)}
+  .passo h3{font-size:1.45rem;margin:8px 0 6px}
+  .passo p{margin:0;color:var(--tinta-2);max-width:46ch}
+  .passo .mini{display:none}
+  .rot-fim{padding-left:40px;margin:0}
+  @media (max-width:900px){
+    .rot-grid{grid-template-columns:1fr;gap:0}
+    .rot-foto{display:none}
+    .passo{padding-left:30px}
+    .passo .mini{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;margin-top:18px}
+    .rot-fim{padding-left:30px}
+  }
+
+  /* debutantes */
+  .deb{display:grid;grid-template-columns:1fr 1fr;min-height:640px;background:var(--nevoa)}
+  .deb figure{margin:0;position:relative;min-height:420px}
+  .deb figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+  .deb .txt{padding:clamp(48px,7vw,104px) clamp(24px,6vw,88px);align-self:center;max-width:620px}
+  .deb .txt p{color:var(--tinta-2)}
+  .deb ul{list-style:none;padding:0;margin:24px 0 32px;border-top:1px solid rgba(35,26,32,.15)}
+  .deb li{padding:12px 0;border-bottom:1px solid rgba(35,26,32,.15);display:flex;gap:14px}
+  .deb li i{font-family:var(--serif);color:var(--magenta);font-size:1.1rem}
+  @media (max-width:860px){.deb{grid-template-columns:1fr}.deb figure{min-height:0;aspect-ratio:4/3.4}}
+
+  /* sobre */
+  .sobre-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px;align-items:center}
+  .retrato{margin:0;position:relative}
+  .retrato img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;background:var(--nevoa)}
+  .retrato figcaption{margin-top:12px;font-size:.85rem;color:var(--tinta-2)}
+  .sobre p{color:var(--tinta-2);max-width:60ch}
+  .sobre blockquote{margin:28px 0;padding:0 0 0 22px;border-left:1px solid var(--magenta);font-family:var(--serif);font-size:1.35rem;line-height:1.35;font-style:italic}
+  .sobre .acoes{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center;margin-top:28px}
+  @media (max-width:860px){.sobre-grid{grid-template-columns:1fr;gap:36px}.retrato{max-width:420px}}
+
+  /* galeria */
+  .galeria{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:clamp(120px,15vw,200px);gap:12px}
+  .galeria figure{margin:0;overflow:hidden;background:var(--nevoa)}
+  .galeria img{width:100%;height:100%;object-fit:cover}
+  .g1{grid-column:span 4;grid-row:span 2}
+  .g2{grid-column:span 2;grid-row:span 2}
+  .g3{grid-column:span 2;grid-row:span 2}
+  .g4{grid-column:span 2;grid-row:span 2}
+  .g5{grid-column:span 2;grid-row:span 2}
+  @media (max-width:700px){
+    .galeria{grid-template-columns:1fr 1fr;grid-auto-rows:150px;gap:8px}
+    .g1{grid-column:span 2;grid-row:span 2}
+    .g2,.g3,.g4,.g5{grid-column:span 1;grid-row:span 2}
+  }
+
+  /* avaliações */
+  .aval{background:var(--tinta);color:#fff;text-align:center}
+  .aval .grande{font-family:var(--serif);font-size:clamp(5rem,12vw,9rem);line-height:.9;font-weight:400}
+  .aval .grande i{color:#E58AB6;font-style:normal}
+  .aval .estrelas{color:#E58AB6;font-size:1.3rem;letter-spacing:6px;margin:14px 0 6px}
+  .aval p{color:rgba(255,255,255,.78);max-width:58ch;margin:16px auto 30px}
+  .aval .btn-linha{border-color:rgba(255,255,255,.6);color:#fff}
+  .aval .btn-linha:hover{background:#fff;color:var(--tinta)}
+  .aval .acoes{display:flex;justify-content:center;flex-wrap:wrap;gap:14px}
+
+  /* contato */
+  .contato-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:stretch}
+  .contato dl{margin:28px 0 32px;display:grid;grid-template-columns:auto 1fr;gap:14px 24px;border-top:1px solid var(--linha);padding-top:24px}
+  .contato dt{font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--magenta);font-weight:500;padding-top:3px}
+  .contato dd{margin:0}
+  .contato dd a{text-decoration:none;border-bottom:1px solid var(--linha)}
+  .contato dd a:hover{border-color:var(--magenta)}
+  .contato .acoes{display:flex;flex-wrap:wrap;gap:12px}
+  .mapa{min-height:420px;border:1px solid var(--linha);background:var(--nevoa)}
+  .mapa iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+  @media (max-width:860px){.contato-grid{grid-template-columns:1fr}.contato dl{grid-template-columns:1fr;gap:4px}.contato dd{margin-bottom:12px}}
+  @media (max-width:520px){.contato .acoes .btn{width:100%;justify-content:center}}
+
+  footer{border-top:1px solid var(--linha);padding:40px 0 110px;font-size:.88rem;color:var(--tinta-2)}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+  footer .marca b{font-size:1.4rem;color:var(--tinta)}
+
+  /* WhatsApp flutuante */
+  .fab{position:fixed;right:18px;bottom:18px;z-index:50;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 12px 28px -8px rgba(0,0,0,.4);transition:transform .2s}
+  .fab:hover{transform:scale(1.06)}
+  .fab svg{width:32px;height:32px;fill:currentColor}
+
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 32 32"><path d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.75A12.96 12.96 0 0 0 16.04 29C23.2 29 29 23.18 29 16S23.2 3 16.04 3Zm0 23.8c-1.95 0-3.86-.52-5.53-1.51l-.4-.24-3.96 1.04 1.06-3.86-.26-.4A10.76 10.76 0 0 1 5.23 16c0-5.96 4.85-10.8 10.81-10.8 5.95 0 10.78 4.84 10.78 10.8 0 5.96-4.83 10.8-10.78 10.8Zm5.92-8.08c-.32-.16-1.92-.95-2.22-1.06-.3-.11-.51-.16-.73.16-.21.32-.84 1.06-1.03 1.27-.19.22-.38.24-.7.08-.32-.16-1.37-.5-2.6-1.6-.96-.86-1.61-1.92-1.8-2.24-.19-.32-.02-.5.14-.66.15-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.57-.08-.16-.73-1.75-1-2.4-.26-.63-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.69 0 1.58 1.16 3.12 1.32 3.33.16.22 2.28 3.48 5.53 4.88.77.33 1.37.53 1.84.68.77.25 1.48.21 2.04.13.62-.09 1.92-.78 2.19-1.54.27-.76.27-1.41.19-1.54-.08-.14-.3-.22-.62-.38Z"/></symbol>
+</svg>
+
+<div class="demo">Modelo demonstrativo feito por Daniel para Karol Gervacio. Ainda não é o site oficial.</div>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio" aria-label="Karol Gervacio, início"><b>Karol Gervacio</b><small>Assessoria &amp; Cerimonial</small></a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#servicos">Serviços</a>
+      <a href="#roteiro">O roteiro do dia</a>
+      <a href="#debutantes">15 anos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-wa" href="https://wa.me/5519995372626?text=Ol%C3%A1%2C%20Karol!%20Vim%20pelo%20site%20e%20quero%20saber%20se%20voc%C3%AA%20tem%20disponibilidade.%0AData%20do%20evento%3A%20%0ATipo%3A%20casamento%20ou%2015%20anos%0ALocal%20(se%20j%C3%A1%20tiver)%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg><span>Consultar data</span></a>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero" aria-label="Apresentação">
+    <img src="fotos/hero-cerimonia.jpg" alt="Cerimônia de casamento ao ar livre ao pôr do sol, com corredor de flores brancas e convidados" fetchpriority="high">
+    <div class="cartao">
+      <p class="rotulo">Casamentos &amp; 15 anos · Piracicaba</p>
+      <h1>Você vive o seu dia. <em>A Karol cuida de cada minuto.</em></h1>
+      <p>Assessoria e cerimonial do primeiro contato com os fornecedores até o último convidado se despedir. Sem correria, sem improviso, sem você precisar olhar o relógio.</p>
+      <div class="acoes">
+        <a class="btn btn-wa" href="https://wa.me/5519995372626?text=Ol%C3%A1%2C%20Karol!%20Vim%20pelo%20site%20e%20quero%20saber%20se%20voc%C3%AA%20tem%20disponibilidade.%0AData%20do%20evento%3A%20%0ATipo%3A%20casamento%20ou%2015%20anos%0ALocal%20(se%20j%C3%A1%20tiver)%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Consultar minha data</a>
+        <a class="link" href="#roteiro">Ver o roteiro do dia</a>
+      </div>
+      <div class="nota"><span class="estrelas" aria-hidden="true">★★★★★</span><span><b>4,9</b> no Google · 114 avaliações</span></div>
+    </div>
+  </section>
+
+  <section class="numeros" aria-label="Números">
+    <div class="wrap">
+      <ul>
+        <li><b>4<i>,</i>9</b><span>de nota no Google, com 114 avaliações</span></li>
+        <li><b>2019</b><span>o ano em que tudo começou: 7 anos de cerimonial</span></li>
+        <li><b>5<i>,</i>4 mil</b><span>pessoas acompanhando no Instagram</span></li>
+        <li><b>1.160</b><span>posts de casamentos, 15 anos e bastidores</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="bloco" id="servicos">
+    <div class="wrap">
+      <div class="cabeca">
+        <div>
+          <p class="rotulo">Serviços</p>
+          <h2>Do “sim” ao último brinde, <em>alguém cuidando de tudo.</em></h2>
+        </div>
+        <p>Escolha o quanto de apoio você quer. Toque em um serviço e mande pelo WhatsApp a data, o tipo de festa e o local, se já tiver.<br><span class="exemplo">Texto de exemplo. No site final entram os pacotes e detalhes de cada serviço da Karol.</span></p>
+      </div>
+      <div class="servicos">
+        <article class="serv">
+          <figure><img src="fotos/assessoria-completa.jpg" alt="Mesa de recepção de casamento com flores brancas e velas" loading="lazy"></figure>
+          <p class="num">01</p>
+          <h3>Assessoria completa</h3>
+          <p>Planejamento desde o começo: orçamento, escolha de fornecedores, contratos e cronograma.</p>
+          <a href="https://wa.me/5519995372626?text=Ol%C3%A1%2C%20Karol!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20a%20assessoria%20completa.%0AData%20do%20evento%3A%20%0ATipo%3A%20casamento%20ou%2015%20anos%0ALocal%20(se%20j%C3%A1%20tiver)%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero a assessoria completa</a>
+        </article>
+        <article class="serv">
+          <figure><img src="fotos/assessoria-do-dia.jpg" alt="Noivos saindo da cerimônia sob aplausos dos convidados" loading="lazy"></figure>
+          <p class="num">02</p>
+          <h3>Assessoria do dia</h3>
+          <p>Você já planejou tudo. A Karol assume semanas antes e conduz o grande dia.</p>
+          <a href="https://wa.me/5519995372626?text=Ol%C3%A1%2C%20Karol!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20a%20assessoria%20do%20dia.%0AData%20do%20evento%3A%20%0ATipo%3A%20casamento%20ou%2015%20anos%0ALocal%20(se%20j%C3%A1%20tiver)%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero a assessoria do dia</a>
+        </article>
+        <article class="serv">
+          <figure><img src="fotos/cerimonial.jpg" alt="Corredor de cerimônia decorado com arranjos de flores brancas e rosas" loading="lazy"></figure>
+          <p class="num">03</p>
+          <h3>Cerimonial</h3>
+          <p>Cortejo, entrada, músicas, fornecedores e recepção no tempo certo, do altar à pista.</p>
+          <a href="https://wa.me/5519995372626?text=Ol%C3%A1%2C%20Karol!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20o%20cerimonial.%0AData%20do%20evento%3A%20%0ATipo%3A%20casamento%20ou%2015%20anos%0ALocal%20(se%20j%C3%A1%20tiver)%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero o cerimonial</a>
+        </article>
+        <article class="serv">
+          <figure><img src="fotos/debutante.jpg" alt="Debutante de vestido longo diante de uma igreja iluminada" loading="lazy"></figure>
+          <p class="num">04</p>
+          <h3>Festa de 15 anos</h3>
+          <p>Valsa, entrada, homenagens e surpresas organizadas para a debutante só aproveitar.</p>
+          <a href="https://wa.me/5519995372626?text=Ol%C3%A1%2C%20Karol!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20assessoria%20para%20festa%20de%2015%20anos.%0AData%20do%20evento%3A%20%0ATipo%3A%2015%20anos%0ALocal%20(se%20j%C3%A1%20tiver)%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero para os 15 anos</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco roteiro" id="roteiro">
+    <div class="wrap">
+      <div class="cabeca">
+        <div>
+          <p class="rotulo">O roteiro do dia</p>
+          <h2>Um casamento, <em>minuto a minuto.</em></h2>
+        </div>
+        <p>Por trás de um dia leve existe um roteiro. Veja como a assessoria acompanha cada etapa enquanto você só vive o momento.<br><span class="exemplo">Horários de exemplo. Cada roteiro é montado junto com o casal.</span></p>
+      </div>
+      <div class="rot-grid">
+        <figure class="rot-foto" aria-hidden="true">
+          <img src="fotos/rot-alianca.jpg" alt="" class="on" data-k="a">
+          <img src="fotos/rot-cerimonia.jpg" alt="" data-k="c">
+          <img src="fotos/rot-brinde.jpg" alt="" data-k="b">
+          <img src="fotos/rot-pista.jpg" alt="" data-k="p">
+          <figcaption id="rot-legenda">Os detalhes</figcaption>
+        </figure>
+        <ol class="rot-lista">
+          <li class="passo on" data-k="a" data-leg="Os detalhes">
+            <time>09h</time>
+            <h3>Conferência final</h3>
+            <p>Confirmação com cada fornecedor, horários de chegada, checklist do espaço e das alianças.</p>
+            <img class="mini" src="fotos/rot-alianca.jpg" alt="Alianças de ouro sobre tecido branco" loading="lazy">
+          </li>
+          <li class="passo" data-k="a" data-leg="Os detalhes">
+            <time>15h30</time>
+            <h3>Making of e recepção</h3>
+            <p>Buquê, padrinhos, fotógrafo e convidados recebidos e posicionados, sem ninguém procurando ninguém.</p>
+          </li>
+          <li class="passo" data-k="c" data-leg="A cerimônia">
+            <time>17h</time>
+            <h3>A cerimônia</h3>
+            <p>O cortejo entra no tempo da música. A Karol dá o sinal, organiza as entradas e cuida para o momento acontecer do jeito que foi ensaiado.</p>
+            <img class="mini" src="fotos/rot-cerimonia.jpg" alt="Corredor de cerimônia iluminado à noite com luzes e cadeiras brancas" loading="lazy">
+          </li>
+          <li class="passo" data-k="b" data-leg="A recepção">
+            <time>18h30</time>
+            <h3>Recepção e brinde</h3>
+            <p>Entrada dos noivos no salão, discursos, buffet liberado na hora combinada.</p>
+            <img class="mini" src="fotos/rot-brinde.jpg" alt="Convidados brindando à mesa da recepção" loading="lazy">
+          </li>
+          <li class="passo" data-k="b" data-leg="A recepção">
+            <time>21h</time>
+            <h3>Valsa e bolo</h3>
+            <p>Primeira dança, corte do bolo e momentos com a família: tudo avisado ao fotógrafo e ao DJ antes.</p>
+          </li>
+          <li class="passo" data-k="p" data-leg="A festa">
+            <time>22h</time>
+            <h3>Pista aberta</h3>
+            <p>A festa segue e os bastidores continuam com a assessoria: atrasos, imprevistos e fornecedores resolvidos longe dos noivos.</p>
+            <img class="mini" src="fotos/rot-pista.jpg" alt="Noivos e convidados dançando na pista" loading="lazy">
+          </li>
+          <li class="passo" data-k="p" data-leg="A festa">
+            <time>02h</time>
+            <h3>Despedida</h3>
+            <p>Presentes, lembranças e objetos da família conferidos e entregues. Vocês só se despedem.</p>
+          </li>
+        </ol>
+      </div>
+      <p class="rot-fim" style="margin-top:8px"><a class="btn btn-wa" href="https://wa.me/5519995372626?text=Ol%C3%A1%2C%20Karol!%20Vim%20pelo%20site%20e%20quero%20um%20roteiro%20completo%20para%20o%20meu%20dia.%0AData%20do%20evento%3A%20%0ATipo%3A%20casamento%20ou%2015%20anos%0ALocal%20(se%20j%C3%A1%20tiver)%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero um roteiro assim para o meu dia</a></p>
+    </div>
+  </section>
+
+  <section class="deb" id="debutantes" aria-labelledby="deb-t">
+    <figure><img src="fotos/debutante-2.jpg" alt="Debutante de vestido azul e tiara com flores" loading="lazy"></figure>
+    <div class="txt">
+      <p class="rotulo">15 anos</p>
+      <h2 id="deb-t">Uma noite de debutante <em>que corre no tempo certo.</em></h2>
+      <p>Festa de 15 anos tem muita emoção em poucos minutos: a entrada, a valsa, as homenagens. A assessoria cuida para cada uma delas acontecer na hora, com a família tranquila e a aniversariante só brilhando.</p>
+      <ul>
+        <li><i>i.</i>Roteiro da noite: entrada, valsas, troca de sapato e homenagens</li>
+        <li><i>ii.</i>Contato com buffet, decoração, DJ, foto e vídeo</li>
+        <li><i>iii.</i>Ensaio com a debutante e a corte</li>
+      </ul>
+      <p class="exemplo">Texto de exemplo. No site final entra como a Karol conduz as festas de 15 anos.</p>
+      <a class="btn btn-wa" href="https://wa.me/5519995372626?text=Ol%C3%A1%2C%20Karol!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20assessoria%20para%20festa%20de%2015%20anos.%0AData%20do%20evento%3A%20%0ATipo%3A%2015%20anos%0ALocal%20(se%20j%C3%A1%20tiver)%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Consultar data para 15 anos</a>
+    </div>
+  </section>
+
+  <section class="bloco sobre" id="sobre">
+    <div class="wrap sobre-grid">
+      <figure class="retrato">
+        <img src="fotos/karol.jpg" alt="Karol Gervacio, assessora e cerimonialista" loading="lazy">
+        <figcaption>Karol Gervacio · Piracicaba - SP</figcaption>
+      </figure>
+      <div>
+        <p class="rotulo">Quem cuida do seu dia</p>
+        <h2>Prazer, <em>Karol Gervacio.</em></h2>
+        <p>Desde 2019 a Karol assessora casamentos e festas de 15 anos em Piracicaba e região. São 7 anos acompanhando noivas, debutantes e famílias, com nota 4,9 no Google em 114 avaliações. Ela também é a idealizadora do <a class="link" href="https://www.instagram.com/kit.dossonhos/" target="_blank" rel="noopener">@kit.dossonhos</a>.</p>
+        <blockquote>Um dos casamentos mais recentes: Maju e Matheus, no Espaço Canaã.</blockquote>
+        <p class="exemplo">Texto de exemplo. No site final entra a história da Karol contada por ela, com fotos dos eventos que ela assessorou.</p>
+        <div class="acoes">
+          <a class="btn btn-wa" href="https://wa.me/5519995372626?text=Ol%C3%A1%2C%20Karol!%20Vim%20pelo%20site%20e%20quero%20saber%20se%20voc%C3%AA%20tem%20disponibilidade.%0AData%20do%20evento%3A%20%0ATipo%3A%20casamento%20ou%2015%20anos%0ALocal%20(se%20j%C3%A1%20tiver)%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Conversar com a Karol</a>
+          <a class="link" href="https://www.instagram.com/orgeventos.karolgervacio/" target="_blank" rel="noopener">Ver o Instagram @orgeventos.karolgervacio</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco" id="galeria" style="padding-top:0">
+    <div class="wrap">
+      <div class="cabeca">
+        <div>
+          <p class="rotulo">Galeria</p>
+          <h2>Dias que <em>aconteceram leves.</em></h2>
+        </div>
+        <p class="exemplo">Fotos ilustrativas. No site final entram fotos dos casamentos e 15 anos assessorados pela Karol.</p>
+      </div>
+      <div class="galeria">
+        <figure class="g1"><img src="fotos/gal-saida.jpg" alt="Noivos se beijando na saída da cerimônia entre os convidados" loading="lazy"></figure>
+        <figure class="g2"><img src="fotos/gal-noiva.jpg" alt="Noiva dançando com os convidados na festa" loading="lazy"></figure>
+        <figure class="g3"><img src="fotos/gal-salao.jpg" alt="Salão de recepção com mesas e lustres de cristal" loading="lazy"></figure>
+        <figure class="g4"><img src="fotos/gal-altar.jpg" alt="Altar com arco de flores e passarela branca" loading="lazy"></figure>
+        <figure class="g5"><img src="fotos/gal-mesas.jpg" alt="Mesas de jantar arrumadas para a recepção" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco aval" aria-labelledby="aval-t">
+    <div class="wrap">
+      <p class="rotulo" style="color:#E58AB6">Avaliações no Google</p>
+      <div class="grande" id="aval-t">4<i>,</i>9</div>
+      <div class="estrelas" aria-label="Nota 4,9 de 5">★★★★★</div>
+      <p>114 noivas, debutantes e famílias avaliaram a Karol Gervacio Organização de Eventos no Google. Leia o que elas contam e depois mande a sua data.</p>
+      <div class="acoes">
+        <a class="btn btn-linha" href="https://www.google.com/maps/search/?api=1&amp;query=Karol%20Gervacio%20Organiza%C3%A7%C3%A3o%20de%20Eventos%20Piracicaba" target="_blank" rel="noopener">Ler as avaliações</a>
+        <a class="btn btn-wa" href="https://wa.me/5519995372626?text=Ol%C3%A1%2C%20Karol!%20Vim%20pelo%20site%20e%20quero%20saber%20se%20voc%C3%AA%20tem%20disponibilidade.%0AData%20do%20evento%3A%20%0ATipo%3A%20casamento%20ou%2015%20anos%0ALocal%20(se%20j%C3%A1%20tiver)%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Consultar minha data</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloco contato" id="contato">
+    <div class="wrap contato-grid">
+      <div>
+        <p class="rotulo">Contato</p>
+        <h2>Vamos ver <em>se a sua data está livre?</em></h2>
+        <p style="color:var(--tinta-2)">Mande no WhatsApp a data do evento, se é casamento ou 15 anos e o local, se já tiver. A Karol responde com a disponibilidade.</p>
+        <dl>
+          <dt>WhatsApp</dt><dd><a href="https://wa.me/5519995372626?text=Ol%C3%A1%2C%20Karol!%20Vim%20pelo%20site%20e%20quero%20saber%20se%20voc%C3%AA%20tem%20disponibilidade.%0AData%20do%20evento%3A%20%0ATipo%3A%20casamento%20ou%2015%20anos%0ALocal%20(se%20j%C3%A1%20tiver)%3A%20" target="_blank" rel="noopener">(19) 99537-2626</a></dd>
+          <dt>Instagram</dt><dd><a href="https://www.instagram.com/orgeventos.karolgervacio/" target="_blank" rel="noopener">@orgeventos.karolgervacio</a></dd>
+          <dt>Base</dt><dd>Santa Terezinha, Piracicaba - SP<br><span style="color:var(--tinta-2);font-size:.92rem">Atende eventos em espaços de Piracicaba e região.</span></dd>
+        </dl>
+        <div class="acoes">
+          <a class="btn btn-wa" href="https://wa.me/5519995372626?text=Ol%C3%A1%2C%20Karol!%20Vim%20pelo%20site%20e%20quero%20saber%20se%20voc%C3%AA%20tem%20disponibilidade.%0AData%20do%20evento%3A%20%0ATipo%3A%20casamento%20ou%2015%20anos%0ALocal%20(se%20j%C3%A1%20tiver)%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Consultar minha data</a>
+          <a class="btn btn-linha" href="https://www.google.com/maps/dir/?api=1&amp;destination=Santa%20Terezinha%2C%20Piracicaba%20-%20SP" target="_blank" rel="noopener">Traçar rota</a>
+        </div>
+      </div>
+      <div class="mapa">
+        <iframe title="Mapa: Santa Terezinha, Piracicaba - SP" src="https://www.google.com/maps?q=Santa%20Terezinha%2C%20Piracicaba%20-%20SP&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="marca"><b>Karol Gervacio</b><small>Organização de Eventos · Piracicaba - SP</small></div>
+    <div>Fotos ilustrativas: Unsplash. Modelo feito por Daniel.</div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/5519995372626?text=Ol%C3%A1%2C%20Karol!%20Vim%20pelo%20site%20e%20quero%20saber%20se%20voc%C3%AA%20tem%20disponibilidade.%0AData%20do%20evento%3A%20%0ATipo%3A%20casamento%20ou%2015%20anos%0ALocal%20(se%20j%C3%A1%20tiver)%3A%20" target="_blank" rel="noopener" aria-label="Falar com a Karol no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+
+<script>
+  // Roteiro: a foto ao lado acompanha o horário que está no meio da tela
+  (function(){
+    var passos=[].slice.call(document.querySelectorAll('.passo'));
+    var fotos=[].slice.call(document.querySelectorAll('.rot-foto img'));
+    var leg=document.getElementById('rot-legenda');
+    if(!('IntersectionObserver' in window)||!fotos.length) return;
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting) return;
+        var p=e.target, k=p.getAttribute('data-k');
+        passos.forEach(function(x){x.classList.toggle('on',x===p)});
+        fotos.forEach(function(f){f.classList.toggle('on',f.getAttribute('data-k')===k)});
+        if(leg) leg.textContent=p.getAttribute('data-leg');
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    passos.forEach(function(p){io.observe(p)});
+  })();
+</script>
+</body>
+</html>
