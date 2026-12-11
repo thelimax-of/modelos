@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="modelo" content="sob-medida">
+<title>Pula Feliz Locações | Aluguel de brinquedos para festas em Rio Verde - GO</title>
+<meta name="description" content="Pula Feliz Locações: aluguel de cama elástica, piscina de bolinhas e infláveis para festas em Rio Verde - GO. Nota 5,0 no Google com 22 avaliações.">
+<link rel="icon" href="logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rammetto+One&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --uva:#2E1660;       /* roxo escuro da borda da piscina */
+    --roxo:#6C3FC4;      /* roxo do logo */
+    --lilas:#EFE6FF;
+    --creme:#FFF8EC;     /* fundo do logo */
+    --tinta:#24123F;
+    --suave:#5B4D72;
+    --rosa:#FF4F9A; --amarelo:#FFC93C; --azul:#22B8E0; --laranja:#FF7A2E; --verde:#3CCB7F;
+    --wa:#17964A; --wa-hover:#127A3C;
+    --raio:22px;
+    --disp:'Rammetto One', 'Arial Black', sans-serif;
+    --txt:'Outfit', system-ui, sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:84px}
+  body{margin:0;font-family:var(--txt);font-size:17px;line-height:1.55;color:var(--tinta);background:var(--creme);overflow-x:hidden}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--amarelo);outline-offset:3px;border-radius:6px}
+  .wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+  .ico{width:1.2em;height:1.2em;fill:currentColor;flex:none}
+  h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:1.08;margin:0;letter-spacing:-.01em}
+
+  .demo{background:var(--tinta);color:#F3EAFF;font-size:13.5px;text-align:center;padding:8px 14px;line-height:1.4}
+
+  /* topo */
+  .topo{position:sticky;top:0;z-index:40;background:rgba(255,248,236,.94);backdrop-filter:blur(8px);border-bottom:1px solid #EADFCB}
+  .topo .wrap{display:flex;align-items:center;gap:18px;min-height:68px}
+  .marca{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .marca img{width:46px;height:46px;border-radius:50%}
+  .marca b{font-family:var(--disp);font-weight:400;font-size:19px;color:var(--roxo);line-height:1}
+  .marca small{display:block;font-size:12.5px;font-weight:600;color:var(--suave);letter-spacing:.04em;margin-top:3px}
+  .menu{display:flex;gap:22px;margin-left:auto;font-weight:600;font-size:15.5px}
+  .menu a{text-decoration:none}
+  .menu a:hover{color:var(--roxo)}
+  .btn{display:inline-flex;align-items:center;gap:9px;font:700 16.5px/1.2 var(--txt);text-decoration:none;padding:14px 22px;border-radius:14px;border:2px solid transparent;transition:transform .15s,background .15s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-wa{background:var(--wa);color:#fff}
+  .btn-wa:hover{background:var(--wa-hover)}
+  .btn-linha{border-color:currentColor;color:#fff}
+  .topo .btn{padding:10px 16px;font-size:15px;margin-left:4px}
+  @media (max-width:900px){.menu{display:none}.topo .btn{margin-left:auto}}
+  @media (max-width:420px){.topo .btn span{display:none}.topo .btn{padding:11px}.topo .btn .ico{width:22px;height:22px}}
+
+  /* hero */
+  .hero{position:relative;background:var(--uva);color:#fff;overflow:hidden;min-height:min(760px,calc(100svh - 100px));display:flex;align-items:center}
+  .hero-foto{position:absolute;top:0;bottom:0;right:0;left:32%;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 24%);mask-image:linear-gradient(90deg,transparent 0,#000 24%)}
+  .hero-foto img{width:100%;height:100%;object-fit:cover;object-position:70% 45%}
+  .hero-txt{position:relative;z-index:2;padding:64px 0 150px;max-width:min(500px,40vw)}
+  .olho{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:15px;letter-spacing:.02em;margin:0 0 18px}
+  .olho::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--amarelo);box-shadow:16px 0 0 var(--rosa),32px 0 0 var(--azul);margin-right:34px}
+  .hero h1{font-size:clamp(40px,4.6vw,64px)}
+  .hero h1 em{font-style:normal;color:var(--amarelo)}
+  .hero p.sub{font-size:19px;margin:20px 0 28px;color:#EDE4FF;max-width:27em}
+  .acoes{display:flex;flex-wrap:wrap;gap:12px}
+  .prova{display:flex;align-items:center;gap:14px;margin-top:28px;font-size:15px;color:#E4D8FF}
+  .prova b{font-family:var(--disp);font-weight:400;font-size:34px;color:#fff;line-height:1}
+  .estrelas{color:var(--amarelo);letter-spacing:2px;font-size:17px;display:block}
+
+  /* piscina de bolinhas no pé do hero */
+  .pit{position:absolute;left:0;right:0;bottom:0;height:90px;z-index:1;pointer-events:none}
+  .pit i{position:absolute;width:var(--s);height:var(--s);margin-left:calc(var(--s) / -2);border-radius:50%;
+    background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.85) 0 9%,rgba(255,255,255,0) 30%),var(--c);
+    box-shadow:inset -5px -7px 0 rgba(0,0,0,.14);animation:cai .9s cubic-bezier(.3,1.5,.5,1) var(--d) both}
+  @keyframes cai{from{transform:translateY(-140px);opacity:0}60%{opacity:1}to{transform:none}}
+  .borda{position:relative;z-index:3;background:var(--uva);border-top:12px solid #8A5BE0;box-shadow:0 -4px 0 #B696F0}
+  .numeros{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding:26px 0 30px;color:#fff}
+  .numeros div{padding:0 22px;border-left:2px dashed rgba(255,255,255,.22)}
+  .numeros div:first-child{border-left:0;padding-left:0}
+  .numeros b{display:block;font-family:var(--disp);font-weight:400;font-size:clamp(28px,3.2vw,40px);line-height:1.1}
+  .numeros b.menor{font-size:clamp(22px,2.3vw,30px);padding-top:.18em}
+  .numeros span{font-size:15px;color:#D9CCF5}
+  .numeros .estrelas{display:inline;font-size:18px;margin-left:6px}
+
+  @media (max-width:1120px) and (min-width:901px){.hero-foto{left:38%}}
+  @media (max-width:900px){
+    .hero{flex-direction:column;align-items:stretch;min-height:0}
+    .hero-foto{position:relative;left:0;height:min(52vh,430px);-webkit-mask-image:linear-gradient(180deg,#000 62%,transparent);mask-image:linear-gradient(180deg,#000 62%,transparent)}
+    .hero-foto img{object-position:68% 40%}
+    .hero-txt{max-width:none;padding:0 0 120px;margin-top:-56px}
+    .numeros{grid-template-columns:repeat(2,1fr);row-gap:20px}
+    .numeros div:nth-child(3){border-left:0;padding-left:0}
+  }
+  @media (max-width:520px){
+    .hero p.sub{font-size:17.5px}
+    .hero-txt{padding-bottom:96px}
+    .pit{height:70px}
+    .pit i{width:calc(var(--s) * .72);height:calc(var(--s) * .72);margin-left:calc(var(--s) * -.36)}
+    .numeros div{padding:0 0 0 14px}
+    .acoes .btn{width:100%;justify-content:center}
+  }
+
+  /* seções */
+  section{padding:88px 0}
+  .cab{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:40px;flex-wrap:wrap}
+  .cab > div:first-child{flex:1 1 520px}
+  .cab h2{font-size:clamp(30px,3.6vw,46px);color:var(--uva);max-width:15em}
+  .cab h2 em{font-style:normal;color:var(--rosa)}
+  .cab p{margin:14px 0 0;color:var(--suave);max-width:36em}
+  .rotulo{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;letter-spacing:.06em;color:var(--roxo);margin:0 0 12px}
+  .rotulo::before{content:"";width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 32% 28%,#fff 0 12%,transparent 34%),var(--rosa)}
+  .nota{font-size:14px;color:var(--suave);font-style:italic;margin-top:26px}
+
+  /* catálogo */
+  .preco{background:#fff;border:2px dashed #D6C4F5;border-radius:var(--raio);padding:18px 22px;display:flex;align-items:center;gap:16px;max-width:430px}
+  .preco p{margin:0;font-size:15.5px;color:var(--tinta)}
+  .preco strong{display:block;font-size:17px}
+  .preco .btn{padding:11px 16px;font-size:15px;white-space:nowrap}
+  .grade{display:grid;grid-template-columns:repeat(4,1fr);gap:26px 22px}
+  .brinq{display:flex;flex-direction:column}
+  .brinq-foto{position:relative;border-radius:var(--raio);overflow:hidden;aspect-ratio:4/5;background:var(--lilas)}
+  .brinq-foto img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .brinq:hover .brinq-foto img{transform:scale(1.04)}
+  .bola{position:absolute;right:14px;bottom:14px;width:30px;height:30px;border-radius:50%;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.9) 0 10%,transparent 32%),var(--c);box-shadow:inset -3px -4px 0 rgba(0,0,0,.15)}
+  .b0{--c:var(--rosa)}.b1{--c:var(--amarelo)}.b2{--c:var(--azul)}.b3{--c:var(--laranja)}.b4{--c:var(--verde)}
+  .brinq h3{font-size:20px;color:var(--uva);margin:16px 0 6px}
+  .brinq p{margin:0 0 12px;font-size:15.5px;color:var(--suave);flex:1}
+  .link-wa{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;font-weight:700;font-size:15.5px;color:var(--wa);text-decoration:none;padding:8px 0;border-bottom:2px solid currentColor}
+  .link-wa:hover{color:var(--wa-hover)}
+  @media (max-width:900px){.grade{grid-template-columns:repeat(2,1fr)}.brinq-foto{aspect-ratio:1/1}}
+  @media (max-width:520px){.brinq-foto{aspect-ratio:4/5}}
+  @media (max-width:520px){.grade{gap:22px 14px}.brinq h3{font-size:16.5px}.brinq p{font-size:14.5px}.link-wa{font-size:14.5px}.preco{flex-direction:column;align-items:flex-start}}
+
+  /* como funciona: o pulo da bolinha */
+  #como-funciona{background:var(--lilas)}
+  .pulos{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:30px;padding-top:30px}
+  .trajeto{position:absolute;left:0;top:0;height:80px;width:100%;overflow:visible}
+  .passo{position:relative;text-align:left}
+  .passo .num{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;font-family:var(--disp);font-size:30px;color:#fff;
+    background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.8) 0 9%,transparent 30%),var(--c);box-shadow:inset -6px -8px 0 rgba(0,0,0,.15);margin:0 0 20px}
+  .passo h3{font-size:22px;color:var(--uva);margin-bottom:8px}
+  .passo p{margin:0;color:var(--suave)}
+  @media (max-width:900px){.pulos{grid-template-columns:1fr;gap:26px}.trajeto{display:none}.passo{display:grid;grid-template-columns:76px 1fr;column-gap:18px}.passo .num{grid-row:span 2;margin:0}}
+
+  /* clientes */
+  #clientes{background:var(--uva);color:#fff}
+  #clientes .cab h2{color:#fff}
+  #clientes .cab h2 em{color:var(--amarelo)}
+  #clientes .cab p,#clientes .rotulo{color:#D9CCF5}
+  .cli{display:grid;grid-template-columns:1.7fr 1fr;gap:24px;align-items:start}
+  .mosaico{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:190px;gap:10px}
+  .mosaico img{width:100%;height:100%;object-fit:cover;border-radius:16px}
+  .mosaico .g{grid-column:span 2;grid-row:span 2}
+    .provas{display:grid;gap:18px}
+  .cartao{background:#fff;color:var(--tinta);border-radius:var(--raio);padding:26px}
+  .cartao .grande{font-family:var(--disp);font-size:64px;line-height:1;color:var(--uva)}
+  .cartao .estrelas{font-size:22px;margin:6px 0 4px;color:#F5A500}
+  .cartao p{margin:6px 0 16px;color:var(--suave)}
+  .cartao.ig{background:var(--amarelo)}
+  .cartao.ig p{color:var(--tinta)}
+  .btn-escuro{background:var(--uva);color:#fff}
+  .btn-escuro:hover{background:var(--tinta)}
+  #clientes .nota{color:#C9B8EE}
+  @media (max-width:900px){.cli{grid-template-columns:1fr}.provas{grid-template-columns:1fr 1fr}}
+  @media (max-width:600px){.mosaico{grid-template-columns:1fr 1fr;grid-auto-rows:150px}.mosaico .g{grid-column:span 2;grid-row:span 2}.mosaico .l{grid-column:span 2}.provas{grid-template-columns:1fr}.cartao .grande{font-size:54px}}
+
+  /* onde */
+  .onde{display:grid;grid-template-columns:1fr 1.2fr;gap:36px;align-items:stretch}
+  .dados dl{margin:24px 0 28px;display:grid;gap:16px}
+  .dados dt{font-weight:700;font-size:13.5px;letter-spacing:.06em;color:var(--roxo)}
+  .dados dd{margin:2px 0 0;font-size:17.5px}
+  .dados .acoes .btn-linha{color:var(--uva)}
+  .mapa{border-radius:var(--raio);overflow:hidden;min-height:380px;border:3px solid var(--uva)}
+  .mapa iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+  @media (max-width:900px){.onde{grid-template-columns:1fr}}
+
+  /* chamada final */
+  .final{position:relative;background:var(--roxo);color:#fff;text-align:center;overflow:hidden;padding:96px 0 120px}
+  .final h2{font-size:clamp(32px,4.4vw,56px);max-width:14em;margin:0 auto}
+  .final p{font-size:19px;color:#EFE6FF;margin:18px auto 30px;max-width:32em}
+  .final .wrap{position:relative;z-index:2}
+  .final .pit{height:70px}
+
+  footer{background:var(--tinta);color:#CFC2E8;font-size:14.5px;padding:30px 0}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  footer b{color:#fff}
+
+  .flutua{position:fixed;right:18px;bottom:18px;z-index:50;width:60px;height:60px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.25)}
+  .flutua .ico{width:32px;height:32px}
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+  }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 32 32"><path d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.75A12.96 12.96 0 0 0 16.04 29C23.2 29 29 23.18 29 16S23.2 3 16.04 3Zm0 23.8c-1.95 0-3.86-.52-5.53-1.51l-.4-.24-3.96 1.04 1.06-3.86-.26-.4A10.76 10.76 0 0 1 5.23 16c0-5.96 4.85-10.8 10.81-10.8 5.95 0 10.78 4.84 10.78 10.8 0 5.96-4.83 10.8-10.78 10.8Zm5.92-8.08c-.32-.16-1.92-.95-2.22-1.06-.3-.11-.51-.16-.73.16-.21.32-.84 1.06-1.03 1.27-.19.22-.38.24-.7.08-.32-.16-1.37-.5-2.6-1.6-.96-.86-1.61-1.92-1.8-2.24-.19-.32-.02-.5.14-.66.15-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.57-.08-.16-.73-1.75-1-2.4-.26-.63-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.69 0 1.58 1.16 3.12 1.32 3.33.16.22 2.28 3.48 5.53 4.88.77.33 1.37.53 1.84.68.77.25 1.48.21 2.04.13.62-.09 1.92-.78 2.19-1.54.27-.76.27-1.41.19-1.54-.08-.14-.3-.22-.62-.38Z"/></symbol></svg>
+
+<div class="demo">Modelo demonstrativo feito por Daniel para Pula Feliz Locações. Ainda não é o site oficial.</div>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio"><img src="logo.jpg" alt="Logo da Pula Feliz Locações" width="46" height="46"><span><b>Pula Feliz</b><small>LOCAÇÕES · RIO VERDE</small></span></a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#brinquedos">Brinquedos</a><a href="#como-funciona">Como funciona</a><a href="#clientes">Clientes</a><a href="#onde">Onde estamos</a>
+    </nav>
+    <a class="btn btn-wa" href="https://wa.me/5564992128282?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Pula%20Feliz%20e%20quero%20reservar%20brinquedos%20pra%20minha%20festa.%0AData%20da%20festa%3A%20%0ABairro%2Flocal%3A%20%0ABrinquedos%3A%20" target="_blank" rel="noopener" aria-label="Reservar pelo WhatsApp"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg><span>Reservar</span></a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero" style="padding:0">
+  <div class="hero-foto"><img src="fotos/hero.jpg" alt="Brinquedo inflável vermelho montado no gramado de uma festa ao ar livre" fetchpriority="high"></div>
+  <div class="wrap">
+    <div class="hero-txt">
+      <p class="olho">Aluguel de brinquedos para festas em Rio Verde - GO</p>
+      <h1>A diversão que o seu evento <em>merece.</em></h1>
+      <p class="sub">Cama elástica, piscina de bolinhas e infláveis pra festa de aniversário, confraternização e evento. Manda a data e o bairro que a gente confere o que está livre.</p>
+      <div class="acoes">
+        <a class="btn btn-wa" href="https://wa.me/5564992128282?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Pula%20Feliz%20e%20quero%20reservar%20brinquedos%20pra%20minha%20festa.%0AData%20da%20festa%3A%20%0ABairro%2Flocal%3A%20%0ABrinquedos%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Ver minha data no WhatsApp</a>
+        <a class="btn btn-linha" href="#brinquedos">Ver brinquedos</a>
+      </div>
+      <div class="prova"><b>5,0</b><span><span class="estrelas" aria-hidden="true">★★★★★</span>22 avaliações no Google · 766 seguidores no Instagram</span></div>
+    </div>
+  </div>
+  <div class="pit" aria-hidden="true"><i style="left:-0.0%;--s:49px;bottom:-11px;--c:#FF4F9A;--d:0.40s"></i><i style="left:3.0%;--s:36px;bottom:-27px;--c:#FF4F9A;--d:0.37s"></i><i style="left:5.3%;--s:54px;bottom:-22px;--c:#3CCB7F;--d:0.45s"></i><i style="left:8.1%;--s:51px;bottom:-11px;--c:#3CCB7F;--d:0.44s"></i><i style="left:10.9%;--s:35px;bottom:-29px;--c:#3CCB7F;--d:0.11s"></i><i style="left:14.6%;--s:59px;bottom:-12px;--c:#22B8E0;--d:0.50s"></i><i style="left:18.1%;--s:41px;bottom:-12px;--c:#22B8E0;--d:0.40s"></i><i style="left:19.9%;--s:48px;bottom:-15px;--c:#9B6BFF;--d:0.70s"></i><i style="left:23.1%;--s:43px;bottom:-10px;--c:#FF4F9A;--d:0.21s"></i><i style="left:27.5%;--s:46px;bottom:-13px;--c:#3CCB7F;--d:0.36s"></i><i style="left:30.1%;--s:51px;bottom:-11px;--c:#22B8E0;--d:0.41s"></i><i style="left:31.3%;--s:35px;bottom:-17px;--c:#FF7A2E;--d:0.58s"></i><i style="left:36.5%;--s:42px;bottom:-18px;--c:#FFC93C;--d:0.39s"></i><i style="left:39.1%;--s:46px;bottom:-18px;--c:#9B6BFF;--d:0.21s"></i><i style="left:41.8%;--s:37px;bottom:-14px;--c:#FF4F9A;--d:0.77s"></i><i style="left:45.3%;--s:58px;bottom:-27px;--c:#9B6BFF;--d:0.58s"></i><i style="left:47.2%;--s:35px;bottom:-15px;--c:#FF7A2E;--d:0.19s"></i><i style="left:49.7%;--s:52px;bottom:-24px;--c:#FFC93C;--d:0.86s"></i><i style="left:51.7%;--s:43px;bottom:-21px;--c:#FFC93C;--d:0.08s"></i><i style="left:57.2%;--s:46px;bottom:-27px;--c:#FF4F9A;--d:0.42s"></i><i style="left:57.8%;--s:55px;bottom:-28px;--c:#3CCB7F;--d:0.02s"></i><i style="left:60.9%;--s:52px;bottom:-23px;--c:#3CCB7F;--d:0.78s"></i><i style="left:64.0%;--s:56px;bottom:-12px;--c:#22B8E0;--d:0.07s"></i><i style="left:66.4%;--s:48px;bottom:-26px;--c:#FF7A2E;--d:0.13s"></i><i style="left:70.6%;--s:35px;bottom:-14px;--c:#FFC93C;--d:0.06s"></i><i style="left:73.2%;--s:40px;bottom:-15px;--c:#FFC93C;--d:0.12s"></i><i style="left:75.6%;--s:34px;bottom:-22px;--c:#3CCB7F;--d:0.36s"></i><i style="left:78.4%;--s:46px;bottom:-17px;--c:#FF7A2E;--d:0.68s"></i><i style="left:82.2%;--s:53px;bottom:-15px;--c:#3CCB7F;--d:0.65s"></i><i style="left:85.7%;--s:41px;bottom:-16px;--c:#FFC93C;--d:0.79s"></i><i style="left:87.2%;--s:36px;bottom:-12px;--c:#FF4F9A;--d:0.03s"></i><i style="left:91.4%;--s:45px;bottom:-16px;--c:#FF4F9A;--d:0.82s"></i><i style="left:94.2%;--s:45px;bottom:-11px;--c:#FF4F9A;--d:0.60s"></i><i style="left:97.1%;--s:58px;bottom:-23px;--c:#3CCB7F;--d:0.87s"></i></div>
+</section>
+
+<div class="borda">
+  <div class="wrap numeros">
+    <div><b>5,0<span class="estrelas" aria-hidden="true">★★★★★</span></b><span>nota no Google</span></div>
+    <div><b>22</b><span>avaliações no Google</span></div>
+    <div><b>766</b><span>seguidores no Instagram</span></div>
+    <div><b class="menor">Toda semana</b><span>festa nova postada no Instagram</span></div>
+  </div>
+</div>
+
+<section id="brinquedos">
+  <div class="wrap">
+    <div class="cab">
+      <div>
+        <p class="rotulo">CATÁLOGO</p>
+        <h2>Escolha os brinquedos da <em>sua festa</em></h2>
+        <p>Toque em “Quero esse” e a mensagem já vai pronta, só completar com a data, o bairro e os outros brinquedos que quiser.</p>
+      </div>
+      <div class="preco">
+        <p><strong>Tabela de preços pelo WhatsApp</strong>Valores de cada brinquedo e combos pra sua data.</p>
+        <a class="btn btn-wa" href="https://wa.me/5564992128282?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Pula%20Feliz%20e%20quero%20a%20tabela%20de%20pre%C3%A7os.%0AData%20da%20festa%3A%20%0ABairro%2Flocal%3A%20%0ABrinquedos%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir tabela</a>
+      </div>
+    </div>
+    <div class="grade">
+      <article class="brinq">
+        <div class="brinq-foto"><img src="fotos/cama-elastica.jpg" alt="Menina pulando de braços pra cima numa cama elástica com rede no quintal" loading="lazy" style="object-position:50% 30%"><span class="bola b0" aria-hidden="true"></span></div>
+        <h3>Cama elástica</h3>
+        <p>Com rede de proteção em volta, pra pular alto com segurança.</p>
+        <a class="link-wa" href="https://wa.me/5564992128282?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Pula%20Feliz%20e%20quero%20saber%20do%20brinquedo%3A%20Cama%20el%C3%A1stica.%0AData%20da%20festa%3A%20%0ABairro%2Flocal%3A%20%0AOutros%20brinquedos%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero esse</a>
+      </article>
+      <article class="brinq">
+        <div class="brinq-foto"><img src="fotos/piscina-bolinhas.jpg" alt="Criança pequena brincando no meio de uma piscina de bolinhas" loading="lazy" style="object-position:50% 50%"><span class="bola b1" aria-hidden="true"></span></div>
+        <h3>Piscina de bolinhas</h3>
+        <p>A queridinha dos pequenos: mergulho colorido do começo ao fim da festa.</p>
+        <a class="link-wa" href="https://wa.me/5564992128282?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Pula%20Feliz%20e%20quero%20saber%20do%20brinquedo%3A%20Piscina%20de%20bolinhas.%0AData%20da%20festa%3A%20%0ABairro%2Flocal%3A%20%0AOutros%20brinquedos%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero esse</a>
+      </article>
+      <article class="brinq">
+        <div class="brinq-foto"><img src="fotos/castelo-inflavel.jpg" alt="Pés de um menino pulando dentro de um castelo inflável colorido" loading="lazy" style="object-position:50% 50%"><span class="bola b2" aria-hidden="true"></span></div>
+        <h3>Castelo inflável</h3>
+        <p>Pula-pula inflável pra criançada gastar energia a festa inteira.</p>
+        <a class="link-wa" href="https://wa.me/5564992128282?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Pula%20Feliz%20e%20quero%20saber%20do%20brinquedo%3A%20Castelo%20infl%C3%A1vel.%0AData%20da%20festa%3A%20%0ABairro%2Flocal%3A%20%0AOutros%20brinquedos%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero esse</a>
+      </article>
+      <article class="brinq">
+        <div class="brinq-foto"><img src="fotos/toboga-inflavel.jpg" alt="Menina descendo sorrindo num tobogã inflável laranja" loading="lazy" style="object-position:35% 50%"><span class="bola b3" aria-hidden="true"></span></div>
+        <h3>Tobogã inflável</h3>
+        <p>Sobe pela escadinha, desce no escorregador gigante.</p>
+        <a class="link-wa" href="https://wa.me/5564992128282?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Pula%20Feliz%20e%20quero%20saber%20do%20brinquedo%3A%20Tobog%C3%A3%20infl%C3%A1vel.%0AData%20da%20festa%3A%20%0ABairro%2Flocal%3A%20%0AOutros%20brinquedos%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero esse</a>
+      </article>
+      <article class="brinq">
+        <div class="brinq-foto"><img src="fotos/toboga-aquatico.jpg" alt="Crianças brincando num tobogã inflável com água num quintal ensolarado" loading="lazy" style="object-position:50% 50%"><span class="bola b4" aria-hidden="true"></span></div>
+        <h3>Tobogã aquático</h3>
+        <p>Pro calorão de Rio Verde: escorregador com água no quintal.</p>
+        <a class="link-wa" href="https://wa.me/5564992128282?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Pula%20Feliz%20e%20quero%20saber%20do%20brinquedo%3A%20Tobog%C3%A3%20aqu%C3%A1tico.%0AData%20da%20festa%3A%20%0ABairro%2Flocal%3A%20%0AOutros%20brinquedos%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero esse</a>
+      </article>
+      <article class="brinq">
+        <div class="brinq-foto"><img src="fotos/playground.jpg" alt="Escorregadores coloridos descendo para uma piscina de bolinhas" loading="lazy" style="object-position:50% 50%"><span class="bola b0" aria-hidden="true"></span></div>
+        <h3>Playground com escorregador</h3>
+        <p>Escorregadores coloridos que terminam na piscina de bolinhas.</p>
+        <a class="link-wa" href="https://wa.me/5564992128282?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Pula%20Feliz%20e%20quero%20saber%20do%20brinquedo%3A%20Playground%20com%20escorregador.%0AData%20da%20festa%3A%20%0ABairro%2Flocal%3A%20%0AOutros%20brinquedos%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero esse</a>
+      </article>
+      <article class="brinq">
+        <div class="brinq-foto"><img src="fotos/pula-pula.jpg" alt="Menino sorrindo em cima de um brinquedo inflável" loading="lazy" style="object-position:50% 40%"><span class="bola b1" aria-hidden="true"></span></div>
+        <h3>Pula-pula infantil</h3>
+        <p>Tamanho certo pros menores brincarem sem disputar espaço.</p>
+        <a class="link-wa" href="https://wa.me/5564992128282?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Pula%20Feliz%20e%20quero%20saber%20do%20brinquedo%3A%20Pula-pula%20infantil.%0AData%20da%20festa%3A%20%0ABairro%2Flocal%3A%20%0AOutros%20brinquedos%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero esse</a>
+      </article>
+      <article class="brinq">
+        <div class="brinq-foto"><img src="fotos/inflavel-gigante.jpg" alt="Inflável grande vermelho e verde montado no gramado de uma casa" loading="lazy" style="object-position:50% 60%"><span class="bola b2" aria-hidden="true"></span></div>
+        <h3>Inflável gigante</h3>
+        <p>Pra festa grande, com muita criança brincando ao mesmo tempo.</p>
+        <a class="link-wa" href="https://wa.me/5564992128282?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Pula%20Feliz%20e%20quero%20saber%20do%20brinquedo%3A%20Infl%C3%A1vel%20gigante.%0AData%20da%20festa%3A%20%0ABairro%2Flocal%3A%20%0AOutros%20brinquedos%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero esse</a>
+      </article>
+    </div>
+    <p class="nota">Brinquedos e fotos ilustrativos. No site final entram os brinquedos reais da Pula Feliz, dos destaques "Brinquedos" e "Preços" do Instagram.</p>
+  </div>
+</section>
+
+<section id="como-funciona">
+  <div class="wrap">
+    <div class="cab">
+      <div>
+        <p class="rotulo">COMO FUNCIONA</p>
+        <h2>Do “Manda aí” à criançada <em>pulando</em></h2>
+      </div>
+    </div>
+    <div class="pulos">
+      <svg class="trajeto" viewBox="0 0 1180 80" preserveAspectRatio="none" aria-hidden="true"><path d="M38 30 Q 240 -46 441 30 Q 642 -46 844 30 Q 1010 -40 1170 62" fill="none" stroke="#B9A0EA" stroke-width="3" stroke-dasharray="2 12" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
+      <div class="passo"><div class="num" style="--c:var(--rosa)">1</div><h3>Manda os dados</h3><p>No WhatsApp: data da festa, bairro ou local e quais brinquedos você quer.</p></div>
+      <div class="passo"><div class="num" style="--c:var(--azul)">2</div><h3>Confirma a reserva</h3><p>A gente confere a disponibilidade, passa a tabela de preços e garante a sua data.</p></div>
+      <div class="passo"><div class="num" style="--c:var(--amarelo)">3</div><h3>Dia de festa</h3><p>Brinquedo limpo e conferido no local combinado. Consulte a entrega e a montagem pro seu endereço.</p></div>
+    </div>
+    <p class="nota">Texto de exemplo. No site final entra o passo a passo real de reserva, entrega e montagem da Pula Feliz.</p>
+  </div>
+</section>
+
+<section id="clientes">
+  <div class="wrap">
+    <div class="cab">
+      <div>
+        <p class="rotulo">CLIENTES</p>
+        <h2>Festa montada <em>de verdade</em></h2>
+        <p>Toda semana tem festa nova no Instagram da Pula Feliz. No destaque "Clientes" estão os eventos que já passaram por aqui.</p>
+      </div>
+    </div>
+    <div class="cli">
+      <div class="mosaico">
+        <img class="g" src="fotos/festa-1.jpg" alt="Criança brincando em brinquedo inflável numa festa ao ar livre" loading="lazy">
+        <img src="fotos/festa-3.jpg" alt="Dois brinquedos infláveis montados no gramado" loading="lazy">
+        <img src="fotos/festa-4.jpg" alt="Crianças brincando dentro de um pula-pula inflável" loading="lazy">
+        <img src="fotos/festa-2.jpg" alt="Crianças brincando de bambolê numa festa à noite" loading="lazy">
+        <img src="fotos/festa-5.jpg" alt="Família comemorando aniversário de criança com balões" loading="lazy">
+        <img class="l" src="fotos/festa-6.jpg" alt="Criança caminhando para a festa entre balões coloridos" loading="lazy">
+      </div>
+      <div class="provas">
+        <div class="cartao">
+          <div class="grande">5,0</div>
+          <div class="estrelas" aria-label="5 estrelas">★★★★★</div>
+          <p>Nota máxima em 22 avaliações no Google.</p>
+          <a class="btn btn-escuro" href="https://www.google.com/search?q=Pula+Feliz+Loca%C3%A7%C3%B5es+Rio+Verde" target="_blank" rel="noopener">Ver avaliações no Google</a>
+        </div>
+        <div class="cartao ig">
+          <div class="grande">766</div>
+          <p>seguidores acompanham as festas no <b>@pulafelizlocacoes</b>.</p>
+          <a class="btn btn-escuro" href="https://www.instagram.com/pulafelizlocacoes/" target="_blank" rel="noopener">Ver no Instagram</a>
+        </div>
+      </div>
+    </div>
+    <p class="nota">Fotos ilustrativas. No site final entram as fotos das festas reais do destaque "Clientes" e trechos das avaliações do Google.</p>
+  </div>
+</section>
+
+<section id="onde">
+  <div class="wrap onde">
+    <div class="dados">
+      <p class="rotulo">ONDE ESTAMOS</p>
+      <div class="cab" style="margin:0"><h2>No Jardim Floresta, em <em>Rio Verde</em></h2></div>
+      <dl>
+        <div><dt>BAIRRO</dt><dd>Jardim Floresta · Rio Verde - GO</dd></div>
+        <div><dt>WHATSAPP</dt><dd>(64) 99212-8282</dd></div>
+        <div><dt>INSTAGRAM</dt><dd><a href="https://www.instagram.com/pulafelizlocacoes/" target="_blank" rel="noopener">@pulafelizlocacoes</a></dd></div>
+        <div><dt>ENTREGA E MONTAGEM</dt><dd>Consulte pelo WhatsApp para o seu endereço.</dd></div>
+      </dl>
+      <div class="acoes">
+        <a class="btn btn-wa" href="https://wa.me/5564992128282?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Pula%20Feliz%20e%20quero%20reservar%20brinquedos%20pra%20minha%20festa.%0AData%20da%20festa%3A%20%0ABairro%2Flocal%3A%20%0ABrinquedos%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Chamar no WhatsApp</a>
+        <a class="btn btn-linha" href="https://www.google.com/maps/dir/?api=1&amp;destination=Jardim+Floresta%2C+Rio+Verde+-+GO" target="_blank" rel="noopener">Traçar rota</a>
+      </div>
+    </div>
+    <div class="mapa"><iframe src="https://www.google.com/maps?q=Jardim%20Floresta%2C%20Rio%20Verde%20-%20GO&amp;output=embed" loading="lazy" title="Mapa do Jardim Floresta, Rio Verde - GO" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Sua data ainda está livre?</h2>
+    <p>Fim de semana disputado sai rápido. Manda a data, o bairro e os brinquedos que a Pula Feliz responde no WhatsApp.</p>
+    <a class="btn btn-wa" href="https://wa.me/5564992128282?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Pula%20Feliz%20e%20quero%20reservar%20brinquedos%20pra%20minha%20festa.%0AData%20da%20festa%3A%20%0ABairro%2Flocal%3A%20%0ABrinquedos%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Garantir minha data</a>
+  </div>
+  <div class="pit" aria-hidden="true"><i style="left:-0.0%;--s:49px;bottom:-11px;--c:#FF4F9A;--d:0.40s"></i><i style="left:3.0%;--s:36px;bottom:-27px;--c:#FF4F9A;--d:0.37s"></i><i style="left:5.3%;--s:54px;bottom:-22px;--c:#3CCB7F;--d:0.45s"></i><i style="left:8.1%;--s:51px;bottom:-11px;--c:#3CCB7F;--d:0.44s"></i><i style="left:10.9%;--s:35px;bottom:-29px;--c:#3CCB7F;--d:0.11s"></i><i style="left:14.6%;--s:59px;bottom:-12px;--c:#22B8E0;--d:0.50s"></i><i style="left:18.1%;--s:41px;bottom:-12px;--c:#22B8E0;--d:0.40s"></i><i style="left:19.9%;--s:48px;bottom:-15px;--c:#9B6BFF;--d:0.70s"></i><i style="left:23.1%;--s:43px;bottom:-10px;--c:#FF4F9A;--d:0.21s"></i><i style="left:27.5%;--s:46px;bottom:-13px;--c:#3CCB7F;--d:0.36s"></i><i style="left:30.1%;--s:51px;bottom:-11px;--c:#22B8E0;--d:0.41s"></i><i style="left:31.3%;--s:35px;bottom:-17px;--c:#FF7A2E;--d:0.58s"></i><i style="left:36.5%;--s:42px;bottom:-18px;--c:#FFC93C;--d:0.39s"></i><i style="left:39.1%;--s:46px;bottom:-18px;--c:#9B6BFF;--d:0.21s"></i><i style="left:41.8%;--s:37px;bottom:-14px;--c:#FF4F9A;--d:0.77s"></i><i style="left:45.3%;--s:58px;bottom:-27px;--c:#9B6BFF;--d:0.58s"></i><i style="left:47.2%;--s:35px;bottom:-15px;--c:#FF7A2E;--d:0.19s"></i><i style="left:49.7%;--s:52px;bottom:-24px;--c:#FFC93C;--d:0.86s"></i><i style="left:51.7%;--s:43px;bottom:-21px;--c:#FFC93C;--d:0.08s"></i><i style="left:57.2%;--s:46px;bottom:-27px;--c:#FF4F9A;--d:0.42s"></i><i style="left:57.8%;--s:55px;bottom:-28px;--c:#3CCB7F;--d:0.02s"></i><i style="left:60.9%;--s:52px;bottom:-23px;--c:#3CCB7F;--d:0.78s"></i><i style="left:64.0%;--s:56px;bottom:-12px;--c:#22B8E0;--d:0.07s"></i><i style="left:66.4%;--s:48px;bottom:-26px;--c:#FF7A2E;--d:0.13s"></i><i style="left:70.6%;--s:35px;bottom:-14px;--c:#FFC93C;--d:0.06s"></i><i style="left:73.2%;--s:40px;bottom:-15px;--c:#FFC93C;--d:0.12s"></i><i style="left:75.6%;--s:34px;bottom:-22px;--c:#3CCB7F;--d:0.36s"></i><i style="left:78.4%;--s:46px;bottom:-17px;--c:#FF7A2E;--d:0.68s"></i><i style="left:82.2%;--s:53px;bottom:-15px;--c:#3CCB7F;--d:0.65s"></i><i style="left:85.7%;--s:41px;bottom:-16px;--c:#FFC93C;--d:0.79s"></i><i style="left:87.2%;--s:36px;bottom:-12px;--c:#FF4F9A;--d:0.03s"></i><i style="left:91.4%;--s:45px;bottom:-16px;--c:#FF4F9A;--d:0.82s"></i><i style="left:94.2%;--s:45px;bottom:-11px;--c:#FF4F9A;--d:0.60s"></i><i style="left:97.1%;--s:58px;bottom:-23px;--c:#3CCB7F;--d:0.87s"></i></div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><b>Pula Feliz Locações</b> · Aluguel de brinquedos para festas · Jardim Floresta, Rio Verde - GO</span>
+    <span>Fotos ilustrativas: Unsplash. Modelo feito por Daniel.</span>
+  </div>
+</footer>
+
+<a class="flutua" href="https://wa.me/5564992128282?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Pula%20Feliz%20e%20quero%20reservar%20brinquedos%20pra%20minha%20festa.%0AData%20da%20festa%3A%20%0ABairro%2Flocal%3A%20%0ABrinquedos%3A%20" target="_blank" rel="noopener" aria-label="Falar com a Pula Feliz no WhatsApp"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg></a>
+
+</body>
+</html>
