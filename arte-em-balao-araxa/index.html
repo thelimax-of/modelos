@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="modelo" content="sob-medida">
+<title>Arte em Balão | Pegue e Monte em Araxá - MG</title>
+<meta name="description" content="Kits de Pegue e Monte em mais de 250 temas, do básico ao super luxo, e peças avulsas para sua festa em Araxá. Mande a data e o tema pelo WhatsApp.">
+<meta property="og:title" content="Arte em Balão · Pegue e Monte em Araxá">
+<meta property="og:description" content="Escolha o tema, retire o kit e monte sua festa. Orçamento pelo WhatsApp.">
+<meta property="og:image" content="fotos/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Onest:wght@400;500;700;800&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  /* Conceito: a ETIQUETA DE RETIRADA. Todo kit de pegue e monte sai da loja com
+     uma etiqueta de papel kraft amarrada num cordão. O hero é essa etiqueta,
+     pendurada na foto; o "como funciona" é um varal de etiquetas. */
+  :root{
+    --coral:#e4533c;        /* balões coral da decoração */
+    --coral-esc:#b93a26;
+    --ameixa:#2b1430;       /* tinta */
+    --ameixa-2:#4a2a4f;
+    --cinza:#6c5a6e;
+    --kraft:#e6bd8e;        /* papel da etiqueta */
+    --kraft-esc:#b98852;
+    --rosado:#fdf1ec;       /* fundo de seção, tirado do painel rosa da foto */
+    --branco:#fff;
+    --wa:#1fa855;
+    --raio:14px;
+    --sombra:0 22px 44px -22px rgba(43,20,48,.45);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:"Onest",system-ui,sans-serif;color:var(--ameixa);background:var(--branco);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:6px}
+  .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+  .disp{font-family:"Shrikhand",cursive;font-weight:400}
+  svg.ico{width:1.2em;height:1.2em;flex:none;fill:currentColor}
+
+  /* papel kraft da etiqueta */
+  .kraft{
+    background-color:var(--kraft);
+    background-image:
+      repeating-linear-gradient(112deg,rgba(255,255,255,.07) 0 2px,transparent 2px 9px),
+      repeating-linear-gradient(28deg,rgba(120,70,20,.05) 0 1px,transparent 1px 6px),
+      radial-gradient(120% 80% at 20% 10%,rgba(255,240,215,.5),transparent 60%);
+  }
+  .etiqueta{position:relative;clip-path:polygon(16% 0,84% 0,100% 12%,100% 100%,0 100%,0 12%)}
+  /* furo com ilhós */
+  .etiqueta::before{content:"";position:absolute;left:50%;top:16px;width:18px;height:18px;margin-left:-9px;border-radius:50%;
+    background:#3a2333;box-shadow:0 0 0 5px #f6e3c8,0 0 0 6px rgba(120,70,20,.35)}
+
+  /* faixa de modelo */
+  .demo{background:var(--ameixa);color:#fff;font-size:.82rem;text-align:center;padding:7px 14px;font-weight:500}
+
+  /* topo */
+  header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid #f1e1db}
+  .topo{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 0}
+  .marca{text-decoration:none;line-height:1}
+  .marca b{font-family:"Shrikhand",cursive;font-weight:400;font-size:1.65rem;color:var(--coral)}
+  .marca small{display:block;font-weight:700;font-size:.78rem;color:var(--cinza);margin-top:4px}
+  nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+  nav a{text-decoration:none;font-weight:700;color:var(--ameixa-2)}
+  nav a:hover{color:var(--coral)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:800;text-decoration:none;border-radius:10px;padding:13px 20px;font-size:1rem;line-height:1.2;transition:transform .15s ease,background .15s ease;border:0;cursor:pointer}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-wa{background:var(--wa);color:#fff}
+  .btn-wa:hover{background:#178e47}
+  .btn-coral{background:var(--coral);color:#fff}
+  .btn-coral:hover{background:var(--coral-esc)}
+  .btn-linha{background:transparent;color:var(--ameixa);border:2px solid var(--ameixa)}
+  .topo .btn{padding:10px 16px;font-size:.95rem}
+
+  /* ============ HERO: a etiqueta pendurada ============ */
+  .hero{position:relative;min-height:max(640px,calc(100svh - 104px));overflow:hidden;background:#7a5a3e}
+  .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+  .pendurado{position:absolute;left:clamp(20px,4vw,64px);top:0;width:392px;z-index:2;transform-origin:50% 0;transform:rotate(-1.5deg)}
+  .cordao{display:block;width:2px;height:46px;margin:0 auto -34px;background:#fbf4ea;box-shadow:0 0 0 .5px rgba(0,0,0,.15);position:relative;z-index:3}
+  .pendurado .etiqueta{padding:52px 30px 26px;box-shadow:var(--sombra);filter:drop-shadow(0 18px 24px rgba(30,12,20,.35))}
+  .sobre{margin:0 0 8px;font-weight:800;font-size:.86rem;color:var(--ameixa-2);text-align:center}
+  .hero h1{margin:0;font-family:"Shrikhand",cursive;font-weight:400;font-size:clamp(2.1rem,3.3vw,2.6rem);line-height:1.06;color:var(--ameixa);text-align:center}
+  .hero h1 em{font-style:normal;color:var(--coral-esc)}
+  .hero .lead{font-size:1.02rem;margin:12px 0 14px;color:#3d2638;text-align:center}
+  /* campos escritos à mão, como numa etiqueta de reserva (só decoração) */
+  .campos{margin:0 0 16px;padding:12px 0 0;border-top:2px dashed rgba(90,50,20,.35);font-family:"Kalam",cursive;font-size:1.08rem;color:#4b2c1c}
+  .campos p{margin:0 0 4px;display:flex;gap:8px;align-items:baseline}
+  .campos span{flex:1;border-bottom:1.5px dotted rgba(75,44,28,.6);color:var(--coral-esc);font-weight:700;padding-left:4px}
+  .pendurado .acoes{display:flex;flex-direction:column;gap:10px}
+  .pendurado .acoes .btn-linha{border-color:rgba(43,20,48,.55)}
+
+  /* ============ PROVAS ============ */
+  .provas{background:var(--ameixa);color:#fff}
+  .provas ul{list-style:none;margin:0 auto;padding:22px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .provas li{display:flex;flex-direction:column;gap:2px;padding-left:16px;border-left:3px solid var(--coral)}
+  .provas strong{font-family:"Shrikhand",cursive;font-weight:400;font-size:1.7rem;line-height:1.1}
+  .provas span{color:#e6d6e3;font-size:.92rem}
+  .estrelas{color:#ffc54d;letter-spacing:1px}
+
+  section{padding:88px 0}
+  .titulo{max-width:700px;margin-bottom:40px}
+  .titulo .chap{font-family:"Kalam",cursive;font-weight:700;color:var(--coral);font-size:1.3rem;display:block;margin-bottom:2px}
+  .titulo h2{margin:0;font-size:clamp(1.85rem,3.4vw,2.7rem);line-height:1.12;font-weight:800;letter-spacing:-.5px}
+  .titulo p{color:var(--cinza);font-size:1.08rem;margin:12px 0 0}
+  .nota{font-size:.86rem;color:var(--cinza);margin-top:22px;font-style:italic}
+
+  /* ============ COMO FUNCIONA: varal de etiquetas ============ */
+  .varal{position:relative;list-style:none;margin:0;padding:72px 0 0;display:grid;grid-template-columns:repeat(5,1fr);gap:18px;counter-reset:p}
+  .varal::before{content:"";position:absolute;left:-1%;right:-1%;top:0;height:34px;border-bottom:2px solid var(--ameixa-2);border-radius:0 0 50% 50%/0 0 100% 100%}
+  .varal li{position:relative;--y:19px}
+  .varal li:nth-child(2),.varal li:nth-child(4){--y:29px}
+  .varal li:nth-child(3){--y:33px}
+  .varal li::after{content:"";position:absolute;left:50%;width:2px;margin-left:-1px;top:calc(var(--y) - 72px);height:calc(96px - var(--y));background:var(--ameixa-2);z-index:2}
+  .varal .etiqueta{padding:46px 18px 22px;height:100%;text-align:center;box-shadow:var(--sombra)}
+  .varal li:nth-child(odd) .etiqueta{transform:rotate(-2deg)}
+  .varal li:nth-child(even) .etiqueta{transform:rotate(1.6deg)}
+  .varal .etiqueta b{display:block;font-family:"Shrikhand",cursive;font-weight:400;font-size:2rem;line-height:1;color:var(--coral-esc);margin-bottom:6px}
+  .varal h3{margin:0 0 6px;font-size:1.12rem;font-weight:800}
+  .varal p{margin:0;font-size:.93rem;color:#4a3040}
+  .como-fim{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}
+  .como-fim p{margin:0;color:var(--cinza)}
+
+  /* ============ NÍVEIS DE KIT ============ */
+  .niveis{background:var(--rosado)}
+  .tres{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .nivel{background:#fff;border-radius:var(--raio);overflow:hidden;box-shadow:var(--sombra);display:flex;flex-direction:column}
+  .nivel img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .nivel>div{padding:22px 24px 26px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .nivel .baloes{display:flex;align-items:flex-end;gap:3px;height:46px}
+  .nivel .baloes svg{fill:var(--coral)}
+  .nivel h3{margin:0;font-family:"Shrikhand",cursive;font-weight:400;font-size:1.65rem;line-height:1.1}
+  .nivel p{margin:0;color:var(--cinza)}
+  .nivel a{margin-top:auto;padding-top:8px;display:inline-flex;align-items:center;gap:8px;font-weight:800;color:#168a45;text-decoration:none}
+  .nivel a:hover{text-decoration:underline}
+  .escala{display:flex;align-items:center;gap:12px;margin:0 0 30px;font-weight:800;color:var(--ameixa-2)}
+  .escala i{flex:1;height:6px;border-radius:3px;background:linear-gradient(90deg,#f3b4a8,var(--coral))}
+
+  /* ============ TEMAS ============ */
+  .grade{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .tema{border-radius:var(--raio);overflow:hidden;background:#fff;border:1px solid #efdfda;display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease}
+  .tema:hover{transform:translateY(-4px);box-shadow:var(--sombra)}
+  .tema img{aspect-ratio:5/4;object-fit:cover;width:100%}
+  .tema>div{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+  .tema h3{margin:0;font-size:1.08rem;font-weight:800}
+  .tema p{margin:0;font-size:.92rem;color:var(--cinza);flex:1}
+  .tema a{display:inline-flex;align-items:center;gap:7px;margin-top:8px;font-weight:800;color:#168a45;text-decoration:none;font-size:.93rem}
+  .tema a:hover{text-decoration:underline}
+  .temas-fim{margin-top:30px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+
+  /* ============ PEÇAS AVULSAS ============ */
+  .avulsas{background:var(--ameixa);color:#fff}
+  .avulsas .titulo p{color:#e6d6e3}
+  .avulsas .titulo h2{color:#fff}
+  .av{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center}
+  .av img{border-radius:var(--raio);width:100%;aspect-ratio:10/11;object-fit:cover}
+  .pecas{list-style:none;margin:0 0 28px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .pecas li{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:10px;background:rgba(255,255,255,.07);font-weight:700}
+  .pecas li::before{content:"";flex:none;width:14px;height:17px;border-radius:50% 50% 48% 48%;background:var(--coral);box-shadow:inset -3px -3px 0 rgba(0,0,0,.15)}
+  .avulsas .nota{color:#cdb9cb}
+
+  /* ============ INSTAGRAM + GOOGLE ============ */
+  .social{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center}
+  .numeros{display:flex;flex-wrap:wrap;gap:12px 34px;margin:0 0 26px}
+  .numeros div{line-height:1.15}
+  .numeros b{display:block;font-family:"Shrikhand",cursive;font-weight:400;font-size:clamp(2.4rem,5vw,3.4rem);color:var(--coral)}
+  .numeros span{color:var(--cinza);font-weight:700;font-size:.95rem}
+  .google{display:flex;align-items:center;gap:16px;padding:18px 20px;border:2px solid #f0dcd5;border-radius:var(--raio);margin-bottom:24px}
+  .google b{font-family:"Shrikhand",cursive;font-weight:400;font-size:2.6rem;line-height:1}
+  .google p{margin:0;font-weight:700}
+  .google small{display:block;color:var(--cinza);font-weight:500}
+  .social .acoes{display:flex;flex-wrap:wrap;gap:12px}
+  .mosaico{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .mosaico img{border-radius:12px;width:100%;aspect-ratio:1;object-fit:cover}
+
+  /* ============ ONDE ============ */
+  .onde{background:var(--rosado)}
+  .local{display:grid;grid-template-columns:1fr 1.2fr;gap:28px;align-items:stretch}
+  .info{background:#fff;border-radius:var(--raio);padding:30px;box-shadow:var(--sombra);display:flex;flex-direction:column;gap:18px}
+  .info h3{margin:0 0 4px;font-size:.88rem;color:var(--coral-esc);font-weight:800}
+  .info p{margin:0;font-weight:700}
+  .info p small{display:block;font-weight:500;color:var(--cinza);font-size:.92rem;margin-top:2px}
+  .info .acoes{margin-top:auto;display:flex;flex-wrap:wrap;gap:12px}
+  .mapa{border-radius:var(--raio);overflow:hidden;min-height:380px;box-shadow:var(--sombra)}
+  .mapa iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
+
+  /* ============ FINAL ============ */
+  .final{position:relative;text-align:center;color:#fff;background:#3b1f3a url(fotos/arco.jpg) center/cover}
+  .final::before{content:"";position:absolute;inset:0;background:rgba(43,20,48,.74)}
+  .final .wrap{position:relative}
+  .final h2{font-family:"Shrikhand",cursive;font-weight:400;font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.1;margin:0 0 12px}
+  .final p{font-size:1.12rem;margin:0 auto 26px;max-width:560px;color:#f3e4ee}
+
+  footer{background:#1e0d22;color:#cbb6c8;padding:34px 0 96px;font-size:.92rem}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+  footer a{color:#fff}
+
+  .flutuante{position:fixed;right:18px;bottom:18px;z-index:50;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 10px 26px -6px rgba(0,0,0,.45);transition:transform .15s ease}
+  .flutuante:hover{transform:scale(1.07)}
+  .flutuante svg{width:32px;height:32px;fill:#fff}
+
+  @media (max-width:1100px){
+    nav{display:none}
+    /* hero empilhado: a foto em cima e a etiqueta pendurada nela */
+    .hero{min-height:0;background:var(--rosado);padding-bottom:40px}
+    .hero>img{position:relative;height:min(58svh,520px);min-height:300px;object-position:62% 66%}
+    .pendurado{position:relative;left:auto;width:min(560px,100% - 40px);margin:-30px auto 0;transform:rotate(-1deg)}
+    .cordao{position:absolute;left:50%;top:-36px;height:62px;margin:0 0 0 -1px}
+    .pendurado .etiqueta{padding:50px 34px 26px}
+    .pendurado .acoes{flex-direction:row;flex-wrap:wrap}
+    .pendurado .acoes .btn{flex:1 1 200px}
+    .provas ul{grid-template-columns:repeat(2,1fr);gap:20px}
+    .grade{grid-template-columns:repeat(2,1fr)}
+    .varal{grid-template-columns:repeat(5,1fr);gap:12px}
+    .varal .etiqueta{padding:44px 12px 18px}
+    .varal p{font-size:.86rem}
+    .social,.local,.av{grid-template-columns:1fr}
+    .av img{aspect-ratio:16/10}
+  }
+  @media (max-width:860px){
+    /* varal vira cordão vertical */
+    .varal{grid-template-columns:1fr;padding:0 0 0 34px;gap:14px}
+    .varal::before{left:10px;right:auto;top:0;bottom:0;width:2px;height:auto;border:0;border-radius:0;background:var(--ameixa-2)}
+    .varal li::after{left:-24px;top:50%;width:24px;height:2px;margin:0}
+    .varal .etiqueta{clip-path:polygon(0 18%,9% 0,100% 0,100% 100%,9% 100%,0 82%);padding:16px 18px 16px 52px;text-align:left;display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:center}
+    .varal .etiqueta::before{left:22px;top:50%;margin:-9px 0 0 -9px;width:14px;height:14px}
+    .varal li:nth-child(n) .etiqueta{transform:none}
+    .varal .etiqueta b{grid-row:span 2;margin:0}
+    .varal h3{margin:0}
+    .tres{grid-template-columns:1fr}
+    .nivel{display:grid;grid-template-columns:40% 1fr}
+    .nivel img{height:100%;aspect-ratio:auto}
+  }
+  @media (max-width:640px){
+    .wrap{width:min(1160px,100% - 32px)}
+    section{padding:64px 0}
+    .hero>img{height:46svh;min-height:280px}
+    .pendurado{width:calc(100% - 28px);margin-top:-26px}
+    .pendurado .etiqueta{padding:48px 20px 22px}
+    .hero h1{font-size:2rem}
+    .provas strong{font-size:1.45rem}
+    .grade{gap:12px}
+    .tema>div{padding:12px 12px 14px}
+    .tema p,.tema a{font-size:.86rem}
+    .pecas{grid-template-columns:1fr}
+    .nivel{display:flex}
+    .nivel img{aspect-ratio:16/10;height:auto}
+    .topo .btn span{display:none}
+    .marca b{font-size:1.4rem}
+    .google b{font-size:2.1rem}
+    .acoes .btn,.como-fim .btn,.temas-fim .btn{flex:1 1 100%}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .pendurado{animation:balanca 6s ease-in-out infinite}
+    @keyframes balanca{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(.6deg)}}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important;animation:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 32 32"><path d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.29.6 4.53 1.74 6.5L3 29l6.68-1.75A12.96 12.96 0 0 0 16.04 29C23.2 29 29 23.18 29 16S23.2 3 16.04 3Zm0 23.8c-1.95 0-3.86-.52-5.53-1.51l-.4-.24-3.96 1.04 1.06-3.86-.26-.4A10.76 10.76 0 0 1 5.23 16c0-5.96 4.85-10.8 10.81-10.8 5.95 0 10.78 4.84 10.78 10.8 0 5.96-4.83 10.8-10.78 10.8Zm5.92-8.08c-.32-.16-1.92-.95-2.22-1.06-.3-.11-.51-.16-.73.16-.21.32-.84 1.06-1.03 1.27-.19.22-.38.24-.7.08-.32-.16-1.37-.5-2.6-1.6-.96-.86-1.61-1.92-1.8-2.24-.19-.32-.02-.5.14-.66.15-.14.32-.38.48-.57.16-.19.21-.32.32-.54.11-.21.05-.4-.03-.57-.08-.16-.73-1.75-1-2.4-.26-.63-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.13 1.1-1.13 2.69 0 1.58 1.16 3.12 1.32 3.33.16.22 2.28 3.48 5.53 4.88.77.33 1.37.53 1.84.68.77.25 1.48.21 2.04.13.62-.09 1.92-.78 2.19-1.54.27-.76.27-1.41.19-1.54-.08-.14-.3-.22-.62-.38Z"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 1.2.1 1.8.2 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 1.2-.2 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-1.2-.1-1.8-.2-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8c.1-1.2.2-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2Zm0 4.6a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4Zm0 8.6a3.4 3.4 0 1 1 0-6.8 3.4 3.4 0 0 1 0 6.8Zm5.4-9.9a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4Z"/></symbol>
+  <symbol id="pino" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></symbol>
+  <symbol id="balao" viewBox="0 0 20 30"><path d="M10 0C4.5 0 1 4.6 1 9.8 1 15.6 5.6 20.6 9 21.6l-1.4 2.2h4.8L11 21.6c3.4-1 8-6 8-11.8C19 4.6 15.5 0 10 0Z"/><path d="M10 23.8c-.6 2 .9 3.6.2 6.2" stroke="currentColor" fill="none" stroke-width=".9"/></symbol>
+  <symbol id="facebook" viewBox="0 0 24 24"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.400-3.9 4V10.500H7.800v3h2.600V21Z"/></symbol>
+</svg>
+
+<div class="demo">Modelo demonstrativo feito por Daniel para Arte em Balão. Ainda não é o site oficial.</div>
+
+<header>
+  <div class="wrap topo">
+    <a class="marca" href="#inicio" aria-label="Arte em Balão, início">
+      <b>Arte em Balão</b><small>Pegue e Monte · Araxá - MG</small>
+    </a>
+    <nav aria-label="Seções">
+      <ul>
+        <li><a href="#como">Como funciona</a></li>
+        <li><a href="#kits">Kits</a></li>
+        <li><a href="#temas">Temas</a></li>
+        <li><a href="#avulsas">Peças avulsas</a></li>
+        <li><a href="#onde">Onde estamos</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-wa" href="https://wa.me/5534988351321?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20Pegue%20e%20Monte.%0AData%20da%20festa%3A%20%0ATema%3A%20" target="_blank" rel="noopener">
+      <svg class="ico" aria-hidden="true"><use href="#wa"/></svg><span>Orçamento</span>
+    </a>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="hero" style="padding:0" aria-label="Apresentação">
+    <img src="fotos/hero.jpg" alt="Mesa de aniversário com painel rosa, arco de balões coral, branco e prata e bolo" fetchpriority="high">
+    <div class="pendurado">
+      <span class="cordao" aria-hidden="true"></span>
+      <div class="etiqueta kraft">
+        <p class="sobre">Pegue e Monte · Araxá - MG</p>
+        <h1>Sua festa inteira, <em>pronta pra levar.</em></h1>
+        <p class="lead">Mais de 250 temas, kits do básico ao super luxo e peças avulsas. Você retira, monta do seu jeito e devolve.</p>
+        <div class="campos" aria-label="Para o orçamento, mande a data da festa e o tema">
+          <p>Data da festa: <span>a sua</span></p>
+          <p>Tema: <span>um dos +250</span></p>
+        </div>
+        <div class="acoes">
+          <a class="btn btn-wa" href="https://wa.me/5534988351321?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20Pegue%20e%20Monte.%0AData%20da%20festa%3A%20%0ATema%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Mandar data e tema</a>
+          <a class="btn btn-linha" href="#como">Ver como funciona</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="provas">
+    <ul class="wrap">
+      <li><strong>4,9 <span class="estrelas" aria-hidden="true">★★★★★</span></strong><span>32 avaliações no Google</span></li>
+      <li><strong>+250 temas</strong><span>do infantil ao adulto</span></li>
+      <li><strong>4,2 mil</strong><span>seguidores no Instagram</span></li>
+      <li><strong>Até 24h</strong><span>pra responder seu orçamento</span></li>
+    </ul>
+  </div>
+
+  <section id="como">
+    <div class="wrap">
+      <div class="titulo">
+        <span class="chap">Pegue e Monte, passo a passo</span>
+        <h2>Como funciona o aluguel do kit</h2>
+        <p>Você economiza montando a festa você mesmo, com tudo combinando no tema. A gente separa as peças e te explica tudo na retirada.</p>
+      </div>
+      <ol class="varal">
+        <li><div class="etiqueta kraft"><b>1</b><h3>Escolhe o tema</h3><p>Veja as festas no Instagram ou peça sugestões pelo WhatsApp.</p></div></li>
+        <li><div class="etiqueta kraft"><b>2</b><h3>Reserva a data</h3><p>Mande a data e o tema. A gente confere a agenda e passa o valor.</p></div></li>
+        <li><div class="etiqueta kraft"><b>3</b><h3>Retira o kit</h3><p>Busque as peças na loja, no dia e horário combinados.</p></div></li>
+        <li><div class="etiqueta kraft"><b>4</b><h3>Monta a festa</h3><p>Em casa, no salão ou no condomínio, do jeito que quiser.</p></div></li>
+        <li><div class="etiqueta kraft"><b>5</b><h3>Devolve</h3><p>Depois da festa, é só devolver o kit no dia combinado.</p></div></li>
+      </ol>
+      <div class="como-fim">
+        <a class="btn btn-wa" href="https://wa.me/5534988351321?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20reservar%20um%20kit%20Pegue%20e%20Monte.%0AData%20da%20festa%3A%20%0ATema%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Reservar minha data</a>
+        <p>Prazo de atendimento de até 24h no WhatsApp, ou venha direto na loja.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="niveis" id="kits">
+    <div class="wrap">
+      <div class="titulo">
+        <span class="chap">Do seu jeito</span>
+        <h2>Do kit básico ao super luxo</h2>
+        <p>Dá pra montar o kit do jeito que você quiser: começar pelo essencial ou caprichar em cada detalhe. O valor sai pelo WhatsApp, de acordo com a data e o tema.</p>
+      </div>
+      <div class="escala" aria-hidden="true">Básico <i></i> Super luxo</div>
+      <div class="tres">
+        <article class="nivel">
+          <img src="fotos/kit-basico.jpg" alt="Mesa simples com bolo branco e copinhos de doce em suporte amarelo" loading="lazy">
+          <div>
+            <span class="baloes" aria-hidden="true"><svg width="20" height="30"><use href="#balao"/></svg></span>
+            <h3>Básico</h3>
+            <p>O essencial pro tema aparecer: painel, mesa do bolo e as peças principais.</p>
+            <a href="https://wa.me/5534988351321?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20o%20kit%20b%C3%A1sico.%0AData%20da%20festa%3A%20%0ATema%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero o básico</a>
+          </div>
+        </article>
+        <article class="nivel">
+          <img src="fotos/kit-medio.jpg" alt="Mesa com bolo, plantas, quadros e doces em bandejas" loading="lazy">
+          <div>
+            <span class="baloes" aria-hidden="true"><svg width="20" height="30"><use href="#balao"/></svg><svg width="24" height="36"><use href="#balao"/></svg></span>
+            <h3>Completo</h3>
+            <p>Mais peças combinando: bandejas, boleira, enfeites do tema e arranjos.</p>
+            <a href="https://wa.me/5534988351321?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20um%20kit%20completo.%0AData%20da%20festa%3A%20%0ATema%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero o completo</a>
+          </div>
+        </article>
+        <article class="nivel">
+          <img src="fotos/kit-luxo.jpg" alt="Festa de 10 anos com número luminoso, balões amarelos e mesa de doces" loading="lazy">
+          <div>
+            <span class="baloes" aria-hidden="true"><svg width="20" height="30"><use href="#balao"/></svg><svg width="24" height="36"><use href="#balao"/></svg><svg width="30" height="45"><use href="#balao"/></svg></span>
+            <h3>Super luxo</h3>
+            <p>A festa com tudo: painéis, muitas peças, balões e detalhes pras melhores fotos.</p>
+            <a href="https://wa.me/5534988351321?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20saber%20sobre%20o%20kit%20super%20luxo.%0AData%20da%20festa%3A%20%0ATema%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero o super luxo</a>
+          </div>
+        </article>
+      </div>
+      <p class="nota">Texto de exemplo e fotos ilustrativas. No site final entram os itens de cada nível de kit da Arte em Balão.</p>
+    </div>
+  </section>
+
+  <section id="temas">
+    <div class="wrap">
+      <div class="titulo">
+        <span class="chap">Mais de 250 temas</span>
+        <h2>Alguns temas pra começar</h2>
+        <p>Não achou o seu aqui? Pergunta no WhatsApp: são mais de 250 temas pra festa infantil, chá de bebê, 15 anos, formatura e muito mais.</p>
+      </div>
+      <div class="grade">
+        <article class="tema"><img src="fotos/safari.jpg" alt="Bolo com girafa e zebra de enfeite" loading="lazy"><div><h3>Safári</h3><p>Bichinhos da selva, verde e muito clima de aventura.</p><a href="https://wa.me/5534988351321?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20o%20tema%20Saf%C3%A1ri.%0AData%20da%20festa%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero esse tema</a></div></article>
+        <article class="tema"><img src="fotos/dino.jpg" alt="Torre de frutas com plaquinha de dinossauro" loading="lazy"><div><h3>Dinossauros</h3><p>Pra pequenos exploradores, do verde ao laranja.</p><a href="https://wa.me/5534988351321?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20o%20tema%20Dinossauros.%0AData%20da%20festa%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero esse tema</a></div></article>
+        <article class="tema"><img src="fotos/unicornio.jpg" alt="Bolo com unicórnio, arco-íris e nuvens" loading="lazy"><div><h3>Unicórnio</h3><p>Arco-íris, nuvens e tons pastel.</p><a href="https://wa.me/5534988351321?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20o%20tema%20Unic%C3%B3rnio.%0AData%20da%20festa%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero esse tema</a></div></article>
+        <article class="tema"><img src="fotos/fazendinha.jpg" alt="Mesa de festa ao ar livre com toalha xadrez, cerquinha e fardo de feno" loading="lazy"><div><h3>Fazendinha</h3><p>Xadrez, cerquinha e os bichos da fazenda.</p><a href="https://wa.me/5534988351321?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20o%20tema%20Fazendinha.%0AData%20da%20festa%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero esse tema</a></div></article>
+        <article class="tema"><img src="fotos/ursinho.jpg" alt="Bolo com ursinho e balões de ar quente" loading="lazy"><div><h3>Ursinho baloeiro</h3><p>Delicado, perfeito pra mesversário e 1 aninho.</p><a href="https://wa.me/5534988351321?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20o%20tema%20Ursinho%20baloeiro.%0AData%20da%20festa%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero esse tema</a></div></article>
+        <article class="tema"><img src="fotos/cha-bebe.jpg" alt="Letras luminosas formando BABY entre balões rosa e azul" loading="lazy"><div><h3>Chá de bebê</h3><p>Chá de bebê, chá revelação e boas-vindas.</p><a href="https://wa.me/5534988351321?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20decora%C3%A7%C3%A3o%20de%20Ch%C3%A1%20de%20beb%C3%AA.%0AData%20da%20festa%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero esse tema</a></div></article>
+        <article class="tema"><img src="fotos/quinze.jpg" alt="Número 15 luminoso com arranjo de balões e flores" loading="lazy"><div><h3>15 anos</h3><p>Número luminoso, flores e balões na cor da debutante.</p><a href="https://wa.me/5534988351321?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20decora%C3%A7%C3%A3o%20de%2015%20anos.%0AData%20da%20festa%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero esse tema</a></div></article>
+        <article class="tema"><img src="fotos/formatura.jpg" alt="Mesa de formatura com bolo branco e balões nude" loading="lazy"><div><h3>Formatura</h3><p>Elegante e neutra, pra comemorar a conquista.</p><a href="https://wa.me/5534988351321?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20decora%C3%A7%C3%A3o%20de%20Formatura.%0AData%20da%20festa%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Quero esse tema</a></div></article>
+      </div>
+      <p class="nota">Temas de exemplo e fotos ilustrativas. No site final entram as fotos dos kits reais da Arte em Balão.</p>
+      <div class="temas-fim">
+        <a class="btn btn-coral" href="https://www.instagram.com/arteembalaoaraxa/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#ig"/></svg>Ver os temas no Instagram</a>
+        <a class="btn btn-linha" href="https://wa.me/5534988351321?text=Ol%C3%A1!%20Vim%20pelo%20site.%20Voc%C3%AAs%20t%C3%AAm%20o%20tema%20...%3F%20%0AData%20da%20festa%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Perguntar por outro tema</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="avulsas" id="avulsas">
+    <div class="wrap av">
+      <img src="fotos/avulsas.jpg" alt="Arranjo de balões nas cores do arco-íris preso numa fachada de tijolos" loading="lazy">
+      <div>
+        <div class="titulo" style="margin-bottom:26px">
+          <span class="chap">Só falta uma peça?</span>
+          <h2>Também alugamos peças avulsas</h2>
+          <p>Já tem parte da decoração? Alugue só o que falta pra completar a mesa ou o cantinho das fotos.</p>
+        </div>
+        <ul class="pecas">
+          <li>Painéis e fundos</li>
+          <li>Cilindros e mesas</li>
+          <li>Boleiras e bandejas</li>
+          <li>Arranjos de balões</li>
+          <li>Enfeites e bichinhos do tema</li>
+          <li>Tapetes e detalhes</li>
+        </ul>
+        <a class="btn btn-wa" href="https://wa.me/5534988351321?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20alugar%20pe%C3%A7as%20avulsas.%0AData%20da%20festa%3A%20%0APe%C3%A7as%20que%20preciso%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Perguntar por uma peça</a>
+        <p class="nota">Lista de exemplo. No site final entram as peças avulsas que a Arte em Balão aluga.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="instagram">
+    <div class="wrap social">
+      <div>
+        <div class="titulo" style="margin-bottom:24px">
+          <span class="chap">Quem já fez festa com a gente</span>
+          <h2>Tem festa nova toda semana no Instagram</h2>
+        </div>
+        <div class="numeros">
+          <div><b>4,2 mil</b><span>seguidores no Instagram</span></div>
+          <div><b>+630</b><span>posts de festas</span></div>
+          <div><b>1,8 mil</b><span>no Facebook</span></div>
+        </div>
+        <div class="google">
+          <b>4,9</b>
+          <p><span class="estrelas" aria-label="5 estrelas">★★★★★</span><small>32 avaliações no Google</small></p>
+        </div>
+        <div class="acoes">
+          <a class="btn btn-coral" href="https://www.instagram.com/arteembalaoaraxa/" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#ig"/></svg>@arteembalaoaraxa</a>
+          <a class="btn btn-linha" href="https://www.google.com/maps/search/?api=1&query=Arte%20em%20Bal%C3%A3o%20Arax%C3%A1" target="_blank" rel="noopener">Ver avaliações</a>
+        </div>
+      </div>
+      <div class="mosaico">
+        <img src="fotos/ig-1.jpg" alt="Mesa de 70 anos com balões azuis e mesa de madeira" loading="lazy">
+        <img src="fotos/ig-3.jpg" alt="Letras luminosas OH BABY com arco de balões" loading="lazy">
+        <img src="fotos/ig-4.jpg" alt="Mesa cercada de balões brancos e transparentes" loading="lazy">
+        <img src="fotos/ig-2.jpg" alt="Guirlanda de balões coloridos" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="onde" id="onde">
+    <div class="wrap">
+      <div class="titulo">
+        <span class="chap">Retirada e devolução</span>
+        <h2>Onde estamos</h2>
+      </div>
+      <div class="local">
+        <div class="info">
+          <div><h3>Bairro</h3><p>Lot. Novo Pão de Açúcar, Araxá - MG<small>O endereço completo da retirada vai pelo WhatsApp.</small></p></div>
+          <div><h3>Atendimento</h3><p>Resposta em até 24h no WhatsApp<small>Ou venha até a loja ver as peças de perto.</small></p></div>
+          <div><h3>Contato</h3><p>(34) 98835-1321<small>@arteembalaoaraxa no Instagram</small></p></div>
+          <div class="acoes">
+            <a class="btn btn-wa" href="https://wa.me/5534988351321?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20queria%20o%20endere%C3%A7o%20da%20loja%20para%20retirar%20um%20kit." target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Pedir o endereço</a>
+            <a class="btn btn-linha" href="https://www.google.com/maps/dir/?api=1&destination=Loteamento%20Novo%20P%C3%A3o%20de%20A%C3%A7%C3%BAcar%2C%20Arax%C3%A1%20-%20MG" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#pino"/></svg>Traçar rota</a>
+          </div>
+        </div>
+        <div class="mapa">
+          <iframe title="Mapa: bairro Novo Pão de Açúcar, Araxá" src="https://www.google.com/maps?q=Loteamento%20Novo%20P%C3%A3o%20de%20A%C3%A7%C3%BAcar%2C%20Arax%C3%A1%20-%20MG&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <div class="wrap">
+      <h2>Qual é a data e o tema?</h2>
+      <p>Manda pra gente no WhatsApp que a Arte em Balão confere a agenda e te passa o orçamento do kit.</p>
+      <a class="btn btn-wa" href="https://wa.me/5534988351321?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20Pegue%20e%20Monte.%0AData%20da%20festa%3A%20%0ATema%3A%20" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#wa"/></svg>Mandar data e tema</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="ano">2026</span> Arte em Balão · Pegue e Monte · Araxá - MG</span>
+    <span>Fotos ilustrativas: Unsplash. Modelo feito por Daniel.</span>
+  </div>
+</footer>
+
+<a class="flutuante" href="https://wa.me/5534988351321?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20um%20or%C3%A7amento%20de%20Pegue%20e%20Monte.%0AData%20da%20festa%3A%20%0ATema%3A%20" target="_blank" rel="noopener" aria-label="Falar com a Arte em Balão no WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+
+<script>document.getElementById('ano').textContent = new Date().getFullYear();</script>
+</body>
+</html>
